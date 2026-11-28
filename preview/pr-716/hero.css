@@ -172,6 +172,10 @@
 .ph-golden .boat-refl { z-index: 2; }
 .ph-night .boat-refl { display: none; }
 .ph-night .beachprops { filter: brightness(0.5) saturate(0.65); }
+.crabw { position: absolute; left: 8px; bottom: 30px; z-index: 1; pointer-events: none; will-change: transform; animation: auto linear 0s 1 normal forwards running hk_crabL; }
+.crabw.rtl { animation-name: hk_crabR; }
+.crabw.fore { z-index: 2; animation-name: hk_crabLf; }
+.crabw.fore.rtl { animation-name: hk_crabRf; }
 .hero .stars span { position: absolute; border-radius: 50%; background: rgb(234, 242, 251); }
 .hero .stars .bright { box-shadow: rgba(220, 236, 252, 0.7) 0px 0px 5px 1px, rgba(190, 215, 245, 0.22) 0px 0px 12px 3px; }
 .hero .stars .hkn_sheet { position: absolute; left: 0px; top: 0px; width: 1320px; height: 150px; pointer-events: none; will-change: transform; animation: hkn_drift calc(21541s * var(--gca-calm)) linear infinite; }
@@ -437,6 +441,7 @@ html:not(.hk_mo) .sunb::after { content: none; }
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .cln1 { transform: translateX(430px); }}
 .htown .hshim.s1 { left: 16%; width: 42%; bottom: 23px; animation: hk_hshim calc(4.2s * var(--gca-calm)) ease-in-out infinite alternate; }
 .htown .hshim.s2 { right: 14%; width: 30%; bottom: 31px; opacity: 0.7; animation: hk_hshim calc(5.6s * var(--gca-calm)) ease-in-out infinite alternate; }
+.crabf { position: absolute; inset: 0px; overflow: hidden; pointer-events: none; }
 .cosm .cs_shoot.s2 { left: 30%; top: auto; bottom: 6px; width: 46px; animation-duration: calc(23s * var(--gca-calm)); }
 .htown.nite .hshoot.s2 { animation-duration: calc(1.9s * var(--gca-calm)); width: 54px; }
 .htown .hshim.s1 { bottom: 165px; }
@@ -839,6 +844,12 @@ html.hk_diag_nofilt .card, html.hk_diag_nofilt .card *, html.hk_diag_nofilt .dnx
 .hero[data-rip] .hk_nh [id$="rip-plume"] { animation: 9s ease-in-out 0s infinite normal none running nh_ripout; }
 .hero[data-marine] .hk_nh [id$="move-shark"] { display: inline; animation: 26s ease-in-out -6s infinite normal none running nh_shark; }
 @media (prefers-reduced-motion: reduce){.hero[data-rip] .hk_nh [id$="rip-plume"], .hero[data-marine] .hk_nh [id$="move-shark"] { animation: auto ease 0s 1 normal none running none; }}
+.hk_nh .nh_seared, .hk_nh .nh_seapurple { display: none; }
+.hero[data-rip] .hk_nh .nh_seared { display: inline; }
+.hero[data-marine] .hk_nh .nh_seapurple { display: inline; }
+.hero:is([data-rip], [data-marine]) .hk_nh svg[data-golden] [id$="move-paddler"] { display: none; }
+.hero.hk_nhon .adcart { display: none !important; }
+.hero.hk_nhon .hero-title { opacity: 0; }
 .hk_nh [id$="move-dog"], .hk_nh [id$="move-kids"], .hk_nh [id$="move-ball"] { animation: auto ease 0s 1 normal none running none; }
 .hk_nh [id="nhd_move-dog"] > :nth-child(7) { transform-box: view-box; transform-origin: 272.5px 212px; animation: 4.5s ease-in-out 0s infinite normal none running nh_wag; }
 .hk_nh [id="nhd_move-doghead"] { transform-box: view-box; transform-origin: 255.5px 213.5px; animation: 8s ease-in-out 0s infinite normal none running nh_peer; }
@@ -1066,6 +1077,38 @@ html.hk_zoom .hero .grain { display: none; }
 @keyframes hk_refl { 
   0%, 100% { transform: scaleX(1); opacity: 0.85; }
   50% { transform: scaleX(0.9); opacity: 0.62; }
+}
+@keyframes hk_crabL { 
+  0% { transform: translate(0px, 0px); }
+  26% { transform: translate(44px, 4px); }
+  34% { transform: translate(44px, 4px); }
+  62% { transform: translate(98px, 9px); }
+  70% { transform: translate(98px, 9px); }
+  100% { transform: translate(148px, 14px); }
+}
+@keyframes hk_crabR { 
+  0% { transform: translate(148px, 14px); }
+  30% { transform: translate(96px, 9px); }
+  38% { transform: translate(96px, 9px); }
+  66% { transform: translate(42px, 4px); }
+  74% { transform: translate(42px, 4px); }
+  100% { transform: translate(0px, 0px); }
+}
+@keyframes hk_crabLf { 
+  0% { transform: translate(0px, 0px); }
+  26% { transform: translate(66px, 0px); }
+  34% { transform: translate(66px, 0px); }
+  62% { transform: translate(148px, 0px); }
+  70% { transform: translate(148px, 0px); }
+  100% { transform: translate(225px, 0px); }
+}
+@keyframes hk_crabRf { 
+  0% { transform: translate(225px, 0px); }
+  30% { transform: translate(146px, 0px); }
+  38% { transform: translate(146px, 0px); }
+  66% { transform: translate(64px, 0px); }
+  74% { transform: translate(64px, 0px); }
+  100% { transform: translate(0px, 0px); }
 }
 @keyframes hkn_drift { 
   0% { transform: translate3d(-50%, 0px, 0px); }

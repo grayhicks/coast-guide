@@ -19374,6 +19374,14 @@ html .hk .hk_ptile .hk_ptcaltab{ top:1px; }
 @keyframes nh_ripout{ 0%{ translate:0 0; opacity:.55; } 50%{ opacity:1; } 100%{ translate:2px -5px; opacity:.55; } }
 @keyframes nh_shark{ 0%{ translate:-6px 0; opacity:0; } 12%{ opacity:1; } 62%{ opacity:1; } 74%{ translate:26px 0; opacity:0; } 100%{ translate:26px 0; opacity:0; } }
 @media (prefers-reduced-motion:reduce){ .hero[data-rip] .hk_nh [id$="rip-plume"], .hero[data-marine] .hk_nh [id$="move-shark"]{ animation:none; } }
+
+.hk_nh .nh_seared, .hk_nh .nh_seapurple{ display:none; }
+.hero[data-rip] .hk_nh .nh_seared{ display:inline; }
+.hero[data-marine] .hk_nh .nh_seapurple{ display:inline; }
+.hero:is([data-rip], [data-marine]) .hk_nh svg[data-golden] [id$="move-paddler"]{ display:none; }
+
+.hero.hk_nhon .adcart{ display:none !important; }
+.hero.hk_nhon .hero-title{ opacity:0; }
 @keyframes nh_jpulse{ to{ scale:1.06 .86; } }
 @keyframes nh_swell{ to{ transform:translate(-5px, 0.6px); } }
 @keyframes nh_glide{ to{ translate:16px -4px; } }
