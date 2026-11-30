@@ -3086,6 +3086,16 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hero.hk_nhon .adcart { display: none !important; }
 .hero.hero.hk_nhon > .hk_nh.hk_nh::after { content: none; }
 .hero.hk_nhon .hero-title { opacity: 0; }
+.hk_nh .hk_nh_dune_sway { transform-box: view-box; }
+.hk_nh .hk_nh_dune_a { transform-origin: -14px 284.2px; }
+.hk_nh .hk_nh_dune_b { transform-origin: 5.5px 287.6px; }
+.hk_nh .hk_nh_dune_c { transform-origin: 52.6px 290.6px; }
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_dune_a { animation: hk_nh_dune_sway 6.4s ease-in-out calc(0s * var(--gca-calm, 1)) infinite; }}
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_dune_b { animation: hk_nh_dune_sway 7.6s ease-in-out calc(-2.9s * var(--gca-calm, 1)) infinite; }}
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_dune_c { animation: hk_nh_dune_sway 5.6s ease-in-out calc(-4.3s * var(--gca-calm, 1)) infinite; }}
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_pel_ride { animation: hk_nh_pel_air calc(7.5s * var(--gca-calm, 1)) ease-in-out infinite; }}
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_pel_r2 { animation-delay: calc(-2.6s * var(--gca-calm, 1)); }}
+@media (prefers-reduced-motion: no-preference){.hk_nh .hk_nh_pel_r3 { animation-delay: calc(-5.1s * var(--gca-calm, 1)); }}
 .hk_nh [id$="move-dog"], .hk_nh [id$="move-kids"], .hk_nh [id$="move-ball"] { animation: auto ease 0s 1 normal none running none; }
 .hk_nh [id="nhd_move-dog"] > :nth-child(7) { transform-box: view-box; transform-origin: 272.5px 212px; animation: 4.5s ease-in-out 0s infinite normal none running nh_wag; }
 .hk_nh [id="nhd_move-doghead"] { transform-box: view-box; transform-origin: 255.5px 213.5px; animation: 8s ease-in-out 0s infinite normal none running nh_peer; }
@@ -3097,6 +3107,7 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hk_nh [id="nhd_move-kids"] > :nth-child(1) { animation: 2.8s ease-in-out 0s infinite alternate none running nh_ripple; }
 .hk_nh [id="nhd_move-ball"] > :nth-child(n+2) { transform-box: view-box; transform-origin: 222px 186px; animation: 2.4s linear 0s infinite normal none running nh_volley; }
 .hk_nh [id="nhd_move-ball"] > :nth-child(1) { transform-box: view-box; transform-origin: 222px 221px; animation: 2.4s linear 0s infinite normal none running nh_ballshade; }
+.hk_nh svg[data-golden] [id$="move-dog"] *, .hk_nh svg[data-golden] [id$="move-kids"] *, .hk_nh svg[data-golden] [id$="move-ball"], .hk_nh svg[data-golden] [id$="move-ball"] *, .hk_nh svg[data-golden] [id$="move-doghead"] { animation: auto ease 0s 1 normal none running none; }
 @media (prefers-reduced-motion: reduce){.hk_nh * { animation: auto ease 0s 1 normal none running none !important; }}
 .hk_still .hk_nh * { animation: auto ease 0s 1 normal none running none !important; }
 .hk.hk.hk.hk .card.card:not(.hk_sc) :is(.cardweb, .cardshare, .pin:not(.on), .cardrateact:not(.on), .cardphoneact, .hrcall) { --b1: #5AA9DB; --b2: #1E6497; --b3: #123F61; color: rgb(255, 255, 255) !important; border: 1px solid var(--b3) !important; background: linear-gradient(180deg, var(--b1) 0%, var(--b2) 55%, var(--b2) 100%) !important; box-shadow: rgba(255, 255, 255, 0.45) 0px 1px 0px inset, rgba(16, 22, 28, 0.22) 0px 1px 2px !important; }
@@ -4571,6 +4582,14 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
   62% { opacity: 1; }
   74% { translate: 26px; opacity: 0; }
   100% { translate: 26px; opacity: 0; }
+}
+@keyframes hk_nh_dune_sway { 
+  0%, 100% { transform: rotate(-1.5deg); }
+  50% { transform: rotate(2.3deg); }
+}
+@keyframes hk_nh_pel_air { 
+  0%, 100% { transform: translateY(1.6px); }
+  50% { transform: translateY(-1.6px); }
 }
 @keyframes nh_wag { 
   0%, 36%, 58%, 82%, 100% { transform: rotate(0deg); }

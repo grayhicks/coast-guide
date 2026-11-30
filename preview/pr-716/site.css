@@ -1504,6 +1504,8 @@ main > .wrap > section.home-sec:only-child .quick-card:focus-visible .q-t::after
   padding:var(--s-6) var(--s-6);margin-top:var(--s-7);margin-bottom:var(--s-7)}
 .band-cta p{max-width:56em}
 .band-cta .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s-4)}
+
+@media (max-width:599px){ .band-cta .cta .btn{flex:1 1 100%;justify-content:center;text-align:center} }
 section.band-cta.home-sec{padding:var(--s-6)}
 
 
@@ -2937,10 +2939,14 @@ html[data-theme="light"] .dt-photo{
 .gh-plate{margin:0;display:inline-flex;align-items:center;justify-content:center;padding:4px;border:1px solid color-mix(in srgb, var(--gold) 70%, transparent)}
 .gh-plate > span{display:block;padding:8px 16px 7px;border:1px solid color-mix(in srgb, var(--gold) 35%, transparent);
   font:600 11px/1 var(--font-sans);letter-spacing:.26em;text-indent:.26em;text-transform:uppercase;color:var(--gold)}
-.gh-band h1{margin:18px 0 0;font:400 clamp(31px, 3.4vw + 16px, 54px)/1.07 "GH Serif", var(--font-serif);letter-spacing:-.005em;color:var(--ink);text-wrap:balance;max-width:18ch}
-.gh-sub{margin:14px 0 0;max-width:44ch;font:400 16.5px/1.55 var(--font-sans);color:var(--ink-2)}
-.gh-act{margin:26px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%}
-.gh-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border-radius:999px;
+.gh-band h1{margin:18px 0 0;font:400 clamp(31px, 3.4vw + 16px, 54px)/1.07 "GH Serif", var(--font-serif);letter-spacing:-.005em;color:var(--ink);text-wrap:balance;max-width:100%}
+
+@media (max-width:359px){ .gh-band h1{font-size:24px} .gh-plate > span{letter-spacing:.16em;text-indent:.16em;padding:8px 10px 7px} }
+
+.gh-band h1 .gh-nw{white-space:nowrap}
+.gh-sub{margin:14px 0 0;max-width:44ch;text-wrap:pretty;font:400 16.5px/1.55 var(--font-sans);color:var(--ink-2)}
+.gh-act{margin:26px 0 4.5px;  display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%}
+.gh-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px 2.5px; border-radius:999px;
   text-decoration:none;font:400 19px/1 "GH Serif", var(--font-serif);letter-spacing:.012em;color:var(--ink);
   border:1.5px solid var(--ink);background:transparent;transition:transform var(--t-fast) var(--ease)}
 .gh-btn::after{content:"";position:absolute;inset:4px;border-radius:inherit;border:1px solid color-mix(in srgb, var(--gold) 55%, transparent);pointer-events:none}
@@ -2967,3 +2973,6 @@ html[data-theme="light"] .dt-photo{
 .oys-form select{min-height:44px;padding:0 12px;border-radius:10px;border:1px solid color-mix(in srgb, var(--ink) 25%, transparent);background:var(--bg);color:var(--ink);font:500 15px/1 var(--font-sans)}
 .oys-code{white-space:pre-wrap;word-break:break-all;padding:12px 14px;border-radius:10px;border:1px solid color-mix(in srgb, var(--gold) 40%, transparent);background:color-mix(in srgb, var(--ink) 5%, var(--bg));font:13px/1.5 var(--font-mono)}
 .oys-frame{border:1px solid color-mix(in srgb, var(--gold) 40%, transparent);border-radius:12px;overflow:hidden;background:var(--bg)}
+
+
+:is(h1, h2, .page-title):not(.card *, .card){font-family:"GH Serif", var(--font-serif);font-weight:400;letter-spacing:-.005em}
