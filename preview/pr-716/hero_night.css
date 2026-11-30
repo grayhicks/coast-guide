@@ -3085,6 +3085,7 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hero.hk_nhon .adcart { display: none !important; }
 .hero.hero.hk_nhon > .hk_nh.hk_nh::after { content: none; }
 .hero.hk_nhon .hero-title { opacity: 0; }
+.hk_nh svg[data-golden="night"] [id$="whitecaps"] { opacity: 0.28; }
 .hk_nh .hk_nh_dune_sway { transform-box: view-box; }
 .hk_nh .hk_nh_dune_a { transform-origin: -14px 284.2px; }
 .hk_nh .hk_nh_dune_b { transform-origin: 5.5px 287.6px; }
