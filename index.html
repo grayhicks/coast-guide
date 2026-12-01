@@ -31,6 +31,34 @@
 <link rel="stylesheet" href="hero-fit.css">
 
 
+<link rel="manifest" href="app/app.webmanifest">
+<script>(function(){
+var ua=navigator.userAgent||"";
+var ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+var android=/Android/.test(ua);
+var inapp=/FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\/|Snapchat/.test(ua);
+var already=!!(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+try{if(navigator.standalone)already=true;}catch(e){}
+var subs=[],I=window.gcaInstall={ios:ios,android:android,inapp:inapp,already:already,held:null,done:false,
+pane:inapp?"inapp":ios?"ios":android?"android":"desktop",
+on:function(f){subs.push(f);f();},
+prompt:function(){var p=I.held;if(!p)return false;I.held=null;tell();p.prompt();
+if(p.userChoice)p.userChoice.then(function(c){if(c&&c.outcome==="accepted"){I.done=true;tell();}},function(){});return true;}};
+function tell(){for(var i=0;i<subs.length;i++){try{subs[i]();}catch(e){}}}
+addEventListener("beforeinstallprompt",function(e){
+if(document.querySelector("[data-getapp],[data-install]"))e.preventDefault();
+I.held=e;tell();});
+addEventListener("appinstalled",function(){I.held=null;I.done=true;tell();});
+document.addEventListener("click",function(e){
+var a=e.target.closest&&e.target.closest("a[data-getapp-link]");if(!a)return;
+if(I.already){e.preventDefault();location.href=a.getAttribute("data-app");return;}
+if(I.prompt()){e.preventDefault();return;}
+/* 12/01 (Gray: "The add to your home screen and get the app should do the same thing"): with no browser offer in hand,
+   the header button does exactly what the home page's button does, opening the same steps for this phone in place. */
+var b=document.querySelector("[data-getapp] [data-getapp-go]");
+if(b&&b!==a){e.preventDefault();b.click();try{b.scrollIntoView({block:"center",behavior:"smooth"});}catch(x){}}});
+})();</script>
+
 <script>(function(){var D=document.documentElement;function lbl(){var d=D.getAttribute('data-theme')==='dark';var b=document.querySelector('[data-theme-toggle]');if(b){b.setAttribute('aria-label',d?'Switch to the light theme':'Switch to the dark theme');b.setAttribute('aria-pressed',d?'true':'false');}}window.hkNight=function(n){try{var r=Math.PI/180,la=30.357,lo=-87.164,y=n.getUTCFullYear(),d=Math.floor((n-Date.UTC(y,0,0))/864e5),lh=lo/15;function ut(up){var t=d+((up?6:18)-lh)/24,M=.9856*t-3.289,L=(M+1.916*Math.sin(M*r)+.02*Math.sin(2*M*r)+282.634+360)%360,A=(Math.atan(.91764*Math.tan(L*r))/r+360)%360;A=(A+Math.floor(L/90)*90-Math.floor(A/90)*90)/15;var sd=.39782*Math.sin(L*r),cd=Math.cos(Math.asin(sd)),ch=(Math.cos(90.833*r)-sd*Math.sin(la*r))/(cd*Math.cos(la*r)),H=(up?360-Math.acos(ch)/r:Math.acos(ch)/r)/15;return((H+A-.06571*t-6.622-lh)%24+24)%24;}var u=n.getUTCHours()+n.getUTCMinutes()/60,a=ut(1)-1/3,b=ut(0)+.5;if(b<a)b+=24;if(u<a)u+=24;return!(u>=a&&u<=b);}catch(e){return false;}};if(window.hkNight(new Date()))D.setAttribute('data-theme','dark');try{var t=localStorage.getItem('gca-theme');if(t==='dark'||t==='light')D.setAttribute('data-theme',t);}catch(e){}document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-theme-toggle]');if(!b)return;var n=D.getAttribute('data-theme')==='dark'?'light':'dark';D.setAttribute('data-theme',n);try{localStorage.setItem('gca-theme',n);}catch(x){}lbl();});document.addEventListener('DOMContentLoaded',lbl);var nc=document.getElementById('nav-open');if(nc){var nb=document.querySelector('.nav-btn');function nx(){nc.setAttribute('aria-expanded',nc.checked?'true':'false');if(nb)nb.setAttribute('aria-expanded',nc.checked?'true':'false');}nc.addEventListener('change',nx);nx();document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nc.checked){nc.checked=false;nx();if(nb)nb.focus();}});document.addEventListener('click',function(e){if(nc.checked&&!e.target.closest('.site-head')){nc.checked=false;nx();}});}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Coastal Eventures","url":"https://coastaleventures.com/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Coastal Eventures","url":"https://coastaleventures.com/","logo":"https://coastaleventures.com/icon-512.png","description":"A free, verified guide to events and places on the Florida and Alabama Gulf Coast.","sameAs":["https://www.facebook.com/CoastalEventures/","https://www.instagram.com/coastal_eventures/"]}</script>
@@ -43,6 +71,8 @@
     <img class="brand-icon" src="icon.svg" alt="" width="40" height="40">
     <span class="brand-name" aria-hidden="true"></span><span class="sr">Coastal Eventures, home</span>
   </a>
+  
+  <div class="bar-mid"><a class="head-app" href="install.html" data-getapp-link data-app="app/" aria-label="Get the app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10"/><path d="M8 10l4 4 4-4"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg><span class="ha-long" aria-hidden="true">Get the app</span><span class="ha-short" aria-hidden="true">App</span></a></div>
   <div class="bar-end">
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark theme">
       <span class="tt-sun" aria-hidden="true"></span><span class="tt-moon" aria-hidden="true"></span>
@@ -66,7 +96,7 @@
 </div>
 <div class="wrap bar-about">
   <nav aria-label="About this guide" class="nav-about">
-    <a href="install.html">Get the app</a>
+    <a href="install.html" data-getapp-link data-app="app/">Get the app</a>
     <a href="good-to-know.html">Good to know</a>
     <a href="mission.html">Our mission</a>
     <a href="support.html">Support us</a>
@@ -77,7 +107,46 @@
 </div></header>
 
 <main id="main" tabindex="-1"><div class="gh-hero" aria-hidden="true"><img class="gh-art" id="gh-art" src="hero/golden-day-f34051ee5e.svg" width="620" height="298" alt="" fetchpriority="high" decoding="async"></div>
-<script>window.hkNight=function(n){try{var r=Math.PI/180,la=30.357,lo=-87.164,y=n.getUTCFullYear(),d=Math.floor((n-Date.UTC(y,0,0))/864e5),lh=lo/15;function ut(up){var t=d+((up?6:18)-lh)/24,M=.9856*t-3.289,L=(M+1.916*Math.sin(M*r)+.02*Math.sin(2*M*r)+282.634+360)%360,A=(Math.atan(.91764*Math.tan(L*r))/r+360)%360;A=(A+Math.floor(L/90)*90-Math.floor(A/90)*90)/15;var sd=.39782*Math.sin(L*r),cd=Math.cos(Math.asin(sd)),ch=(Math.cos(90.833*r)-sd*Math.sin(la*r))/(cd*Math.cos(la*r)),H=(up?360-Math.acos(ch)/r:Math.acos(ch)/r)/15;return((H+A-.06571*t-6.622-lh)%24+24)%24;}var u=n.getUTCHours()+n.getUTCMinutes()/60,a=ut(1)-1/3,b=ut(0)+.5;if(b<a)b+=24;if(u<a)u+=24;return!(u>=a&&u<=b);}catch(e){return false;}};(function(){try{var i=document.getElementById("gh-art"),n=new Date(),k=window.hkNight&&window.hkNight(n)?"night":(window.hkNight&&window.hkNight(new Date(n.getTime()+60*60*1000))?"dusk":"");if(k)i.src=""+(k==="night"?"hero/golden-night-d3b32bae3b.svg":"hero/golden-dusk-a4d0c01a1d.svg");}catch(e){}})();</script><section class="gh-band" aria-label="What Coastal Eventures is"><div class="wrap gh-in">
+<script>window.hkNight=function(n){try{var r=Math.PI/180,la=30.357,lo=-87.164,y=n.getUTCFullYear(),d=Math.floor((n-Date.UTC(y,0,0))/864e5),lh=lo/15;function ut(up){var t=d+((up?6:18)-lh)/24,M=.9856*t-3.289,L=(M+1.916*Math.sin(M*r)+.02*Math.sin(2*M*r)+282.634+360)%360,A=(Math.atan(.91764*Math.tan(L*r))/r+360)%360;A=(A+Math.floor(L/90)*90-Math.floor(A/90)*90)/15;var sd=.39782*Math.sin(L*r),cd=Math.cos(Math.asin(sd)),ch=(Math.cos(90.833*r)-sd*Math.sin(la*r))/(cd*Math.cos(la*r)),H=(up?360-Math.acos(ch)/r:Math.acos(ch)/r)/15;return((H+A-.06571*t-6.622-lh)%24+24)%24;}var u=n.getUTCHours()+n.getUTCMinutes()/60,a=ut(1)-1/3,b=ut(0)+.5;if(b<a)b+=24;if(u<a)u+=24;return!(u>=a&&u<=b);}catch(e){return false;}};(function(){try{var i=document.getElementById("gh-art"),n=new Date(),k=window.hkNight&&window.hkNight(n)?"night":(window.hkNight&&window.hkNight(new Date(n.getTime()+60*60*1000))?"dusk":"");if(k)i.src=""+(k==="night"?"hero/golden-night-d3b32bae3b.svg":"hero/golden-dusk-a4d0c01a1d.svg");}catch(e){}})();</script><section class="ga" data-getapp aria-labelledby="ga-h"><div class="wrap"><div class="ga-in">
+    <img class="ga-icon" src="icon.svg" alt="" width="56" height="56">
+    <div class="ga-words"><h2 id="ga-h">Get the free app</h2>
+    <p class="ga-why">No app store, and it works with no signal.</p></div>
+    <a class="ga-btn" href="install.html" data-getapp-go data-app="app/"><svg class="ga-btn-g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10"/><path d="M8 10l4 4 4-4"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg><span data-getapp-label>Get the app</span></a>
+    <div class="ga-sheet" id="ga-ios" data-ga-pane="ios" hidden>
+      <p class="ga-sh-h">Two taps in Safari</p>
+      <ol class="ga-steps">
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5 7.5 12l7 7"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg><span class="ga-hit ga-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8.5 6.5 12 3l3.5 3.5"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.7-.9 5.4-.6 8 1 2.6-1.6 5.3-1.9 8-1v13c-2.7-.9-5.4-.6-8 1-2.6-1.6-5.3-1.9-8-1z"/><path d="M12 6.5v13"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="12" height="12" rx="2.5"/><path d="M8.5 4.5h9a2 2 0 0 1 2 2v9"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">1</span>Tap <strong>Share</strong> at the bottom of the screen. If you don't see it, tap the three dots first.</span></li>
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-row ga-hit"><span>Add to Home Screen</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">2</span>Tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>. The icon lands next to your other apps.</span></li>
+      </ol>
+      <button type="button" class="ga-close" data-ga-close>Close</button>
+    </div>
+    <div class="ga-sheet" id="ga-android" data-ga-pane="android" hidden>
+      <p class="ga-sh-h">Two taps in your browser</p>
+      <ol class="ga-steps">
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-tile ga-hit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5.5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="18.5" r="1.7"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">1</span>Tap the <strong>three dots</strong> at the top right.</span></li>
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-row ga-hit"><span>Install app</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10"/><path d="M8 10l4 4 4-4"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">2</span>Tap <strong>Install app</strong> or <strong>Add to Home screen</strong>, then <strong>Install</strong>.</span></li>
+      </ol>
+      <p class="ga-have">Already have it? <a href="app/">Open the app</a></p><button type="button" class="ga-close" data-ga-close>Close</button>
+    </div>
+    <div class="ga-sheet" id="ga-desktop" data-ga-pane="desktop" hidden>
+      <p class="ga-sh-h">One click in your browser</p>
+      <ol class="ga-steps">
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-url"><span class="ga-url-t">coastaleventures.com</span><span class="ga-hit ga-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20h7"/><path d="M12 7v6.2"/><path d="M9.2 10.6 12 13.4l2.8-2.8"/></svg></span></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">1</span>In Chrome or Edge, click the <strong>install icon</strong> at the right end of the address bar.</span></li>
+      </ol>
+      <p class="ga-fine">Safari on a Mac: <strong>File</strong>, then <strong>Add to Dock</strong>.</p>
+      <p class="ga-have">Already have it? <a href="app/">Open the app</a></p><button type="button" class="ga-close" data-ga-close>Close</button>
+    </div>
+    <div class="ga-sheet" id="ga-inapp" data-ga-pane="inapp" hidden>
+      <p class="ga-sh-h">First, open this page in your real browser</p>
+      <p class="ga-fine">Facebook and Instagram open links in their own browser, and it can't add anything to a home screen.</p>
+      <ol class="ga-steps">
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-tile ga-hit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5.5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="18.5" r="1.7"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">1</span>Tap the <strong>three dots</strong>. Some phones put them at the top, others at the bottom.</span></li>
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-row ga-hit"><span>Open in browser</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">2</span>Tap <strong>Open in Safari</strong>, or <strong>Open in Chrome</strong> on an Android phone.</span></li>
+        <li><span class="ga-pic" aria-hidden="true"><span class="ga-mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10"/><path d="M8 10l4 4 4-4"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg><span>Add to your home screen</span></span></span><span class="ga-t"><span class="ga-n" aria-hidden="true">3</span>Tap this same button again in your browser.</span></li>
+      </ol>
+      <button type="button" class="ga-close" data-ga-close>Close</button>
+    </div>
+  </div></div></section><section class="gh-band" aria-label="What Coastal Eventures is"><div class="wrap gh-in">
     <p class="gh-plate"><span>The free local guide</span></p>
     <h1>Every verified <span class="gh-nw">thing to do</span> on the Gulf Coast.</h1>
     <p class="gh-sub">Dates and prices come straight from each venue's own page. Mobile to Destin, free to everybody.</p>
@@ -278,6 +347,30 @@
 
 
 
+<script>(function(){
+  var root=document.querySelector("[data-getapp]"),I=window.gcaInstall;if(!root||!I)return;
+  var go=root.querySelector("[data-getapp-go]"),lab=go.querySelector("[data-getapp-label]"),app=go.getAttribute("data-app");
+  var phone=I.ios||I.android||I.inapp,open=null;
+  var sheets=root.querySelectorAll("[data-ga-pane]");
+  function show(k){ open=k; for(var i=0;i<sheets.length;i++)sheets[i].hidden=sheets[i].getAttribute("data-ga-pane")!==k;
+    go.setAttribute("aria-expanded",k?"true":"false"); if(k)go.setAttribute("aria-controls","ga-"+k); }
+  function paint(){
+    if(I.already||I.done){ lab.textContent="Open the app"; go.setAttribute("href",app); go.removeAttribute("role");
+      show(null); go.removeAttribute("aria-expanded"); go.removeAttribute("aria-controls"); return; }
+    lab.textContent="Install";
+    go.setAttribute("role","button"); if(open===null)go.setAttribute("aria-expanded","false");
+  }
+  I.on(paint);
+  go.addEventListener("click",function(e){
+    if(I.already||I.done)return;
+    e.preventDefault();
+    if(I.prompt()){ show(null); return; }
+    show(open===I.pane?null:I.pane);
+  });
+  root.addEventListener("keydown",function(e){ if(e.key==="Escape"&&open){ show(null); go.focus(); } });
+  var shut=root.querySelectorAll("[data-ga-close]");
+  for(var j=0;j<shut.length;j++)shut[j].addEventListener("click",function(){ show(null); go.focus(); });
+})();</script>
 <script>
 (function(){
   var saves=[].slice.call(document.querySelectorAll(".ev-act .ea-save"));
@@ -391,7 +484,7 @@
       <a href="pensacola-marine-forecast.html">Marine forecast</a>
       <a href="pensacola-wildlife.html">Wildlife</a>
       <a href="app/">Open the app</a>
-      <a href="install.html">Get the app</a></div>
+      <a href="install.html" data-getapp-link data-app="app/">Get the app</a></div>
     <div><p class="foot-h">About</p>
       <a href="mission.html">Our mission</a>
       <a href="good-to-know.html">Good to know</a>

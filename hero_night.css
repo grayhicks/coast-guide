@@ -2980,6 +2980,44 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hero.hk_nhon > .hk_nh [id$="_shade"] { display: none; }
 .hero.hk_nhon > .hk_nhfront { position: absolute; inset: 0px; z-index: 3; overflow: hidden; pointer-events: none; }
 .hero.hk_nhon > .hk_nhfront > svg { display: block; width: 100%; height: 100%; }
+.hero.hk_nhon > .hk_nhaldi { position: absolute; inset: 0px; z-index: 5; overflow: hidden; pointer-events: none; }
+.hero.hk_nhon > .hk_nhaldi > svg { display: block; width: 100%; height: 100%; }
+.hk_nhaldi .ga-at { transform: translate(138px, 112px) scale(1.6); }
+.hk_nhaldi.ga-night .ga-at { transform: translate(196px, 138px) scale(1.6); }
+.hero.hk_nhon > .hk_nhaldi .ga-go { pointer-events: auto; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
+.hero.hk_nhon > .hk_nhaldi .ga-go rect { fill: transparent; pointer-events: all; }
+.hero.hk_nhon > .hk_nhaldi .ga-go:focus-visible rect { stroke: rgb(255, 246, 220); stroke-width: 2; }
+.hk_nhaldi .ga-hero { --ga-wing: #7C6A58; --ga-dark: #4A3A2C; --ga-lite: #B9BFC8; --ga-head: #F6EAD2; --ga-nape: #8A5639; --ga-pouch: #684630; --ga-eye: #2A2019; --ga-tote: #F8F0DE; --ga-tote-sh: #D8C6A4; --ga-strap: #B2946A; --ga-motif: #2E8C8A; --ga-gold: #F2B93B; --ga-gold-hi: #FFE08A; --ga-gold-lo: #B47A16; --ga-glint: #FFFFFF; --ga-halo: #FFE9A8; --ga-halo-o: .38; }
+.hk_nhaldi.ga-dusk .ga-hero { --ga-wing: #785646; --ga-dark: #4C3329; --ga-lite: #EBA67C; --ga-head: #E8BC9F; --ga-nape: #844731; --ga-pouch: #673C2B; --ga-eye: #2B1A16; --ga-tote: #F3D3B8; --ga-tote-sh: #C99A84; --ga-strap: #9A6C56; --ga-motif: #3C7C82; --ga-gold: #FFC24A; --ga-gold-hi: #FFE9A6; --ga-gold-lo: #B8721C; --ga-glint: #FFF6DC; --ga-halo: #FFD98A; --ga-halo-o: .55; }
+.hk_nhaldi.ga-night .ga-hero { --ga-wing: #2C3852; --ga-dark: #19223A; --ga-lite: #7E8BA3; --ga-head: #6F7A8E; --ga-nape: #363D50; --ga-pouch: #2B3142; --ga-eye: #0C1222; --ga-tote: #7C879E; --ga-tote-sh: #525D75; --ga-strap: #525D75; --ga-motif: #2C4658; --ga-gold: #F6C552; --ga-gold-hi: #FFF2BE; --ga-gold-lo: #A9791F; --ga-glint: #FFF8DA; --ga-halo: #FFD778; --ga-halo-o: .8; }
+.hk_nhaldi .ga-wing { fill: var(--ga-wing); }
+.hk_nhaldi .ga-dark { fill: var(--ga-dark); }
+.hk_nhaldi .ga-lite { fill: var(--ga-lite); }
+.hk_nhaldi .ga-head { fill: var(--ga-head); }
+.hk_nhaldi .ga-nape { fill: var(--ga-nape); }
+.hk_nhaldi .ga-pouch { fill: var(--ga-pouch); }
+.hk_nhaldi .ga-eye { fill: var(--ga-eye); }
+.hk_nhaldi .ga-tote-sh { fill: var(--ga-tote-sh); }
+.hk_nhaldi .ga-gold-lo { fill: var(--ga-gold-lo); }
+.hk_nhaldi .ga-gold-hi { fill: var(--ga-gold-hi); }
+.hk_nhaldi .ga-strap { fill: none; stroke: var(--ga-strap); stroke-width: 0.75; stroke-linecap: round; }
+.hk_nhaldi .ga-motif { fill: none; stroke: var(--ga-motif); stroke-width: 0.65; stroke-linecap: round; }
+.hk_nhaldi .ga-glintf { fill: var(--ga-glint); }
+.hk_nhaldi .ga-halo { opacity: var(--ga-halo-o); }
+.hk_nhaldi .ga-in { animation: 3.4s cubic-bezier(0.2, 0.65, 0.25, 1) 0s 1 normal both running ga_in; }
+.hk_nhaldi .ga-bob, .hk_nhaldi .ga-drift, .hk_nhaldi .ga-wing-n, .hk_nhaldi .ga-wing-f, .hk_nhaldi .ga-sway, .hk_nhaldi .ga-glint-a, .hk_nhaldi .ga-glint-b, .hk_nhaldi .ga-halo-a { animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+.hk_nhaldi .ga-bob { animation-name: ga_bob; animation-duration: calc(7.5s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-drift { animation-name: ga_drift; animation-duration: calc(23s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-wing-n { animation-name: ga_wing_n; animation-duration: calc(3.75s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-wing-f { animation-name: ga_wing_f; animation-duration: calc(3.75s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-sway { animation-name: ga_sway; animation-duration: calc(5.2s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-glint-a { animation-name: ga_glint; animation-duration: calc(4.6s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-glint-b { animation-name: ga_glint; animation-duration: calc(4.6s*var(--gca-calm,1)); animation-delay: calc(-1.5s*var(--gca-calm,1)); }
+.hk_nhaldi .ga-halo-a { animation-name: ga_halo; animation-duration: calc(4.6s*var(--gca-calm,1)); }
+.hk_still .hk_nhaldi .ga-bob, .hk_still .hk_nhaldi .ga-drift, .hk_still .hk_nhaldi .ga-wing-n, .hk_still .hk_nhaldi .ga-wing-f, .hk_still .hk_nhaldi .ga-sway, .hk_still .hk_nhaldi .ga-glint-a, .hk_still .hk_nhaldi .ga-glint-b, .hk_still .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }
+.hk_still .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-bob, html:not(.hk_mo) .hk_nhaldi .ga-drift, html:not(.hk_mo) .hk_nhaldi .ga-wing-n, html:not(.hk_mo) .hk_nhaldi .ga-wing-f, html:not(.hk_mo) .hk_nhaldi .ga-sway, html:not(.hk_mo) .hk_nhaldi .ga-glint-a, html:not(.hk_mo) .hk_nhaldi .ga-glint-b, html:not(.hk_mo) .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }}
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }}
 .hero.hk_nhon .adcart { bottom: var(--nh-lane, 18px); }
 .hero.hk_nhon .adcart_art { transform: scale(calc(.62 * var(--nh-k, 1))); transform-origin: 0px 100%; }
 .hero.hk_nhon .hk_nh [id$="ad-banner-plane"] { transform-box: view-box; transform-origin: 388px 100px; }
@@ -4231,6 +4269,44 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
 @keyframes hk_dswayDay { 
   0% { transform: rotate(-0.8deg); }
   100% { transform: rotate(0.8deg); }
+}
+@keyframes ga_in { 
+  0% { transform: translate(-430px, 16px); }
+  100% { transform: translate(0px, 0px); }
+}
+@keyframes ga_bob { 
+  0%, 100% { transform: translateY(1.4px); }
+  50% { transform: translateY(-1.4px); }
+}
+@keyframes ga_drift { 
+  0%, 100% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+}
+@keyframes ga_wing_n { 
+  0%, 100% { transform: rotate(5deg); }
+  50% { transform: rotate(-9deg); }
+}
+@keyframes ga_wing_f { 
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(8deg); }
+}
+@keyframes ga_sway { 
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(4deg); }
+}
+@keyframes ga_glint { 
+  0%, 58%, 100% { transform: scale(0.25) rotate(0deg); opacity: 0; }
+  70% { transform: scale(1) rotate(20deg); opacity: 1; }
+  82% { transform: scale(0.25) rotate(40deg); opacity: 0; }
+}
+@keyframes ga_halo { 
+  0%, 58%, 100% { opacity: 0.25; }
+  70% { opacity: 1; }
+  82% { opacity: 0.25; }
+}
+@keyframes ga_infade { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
 }
 @keyframes nh_fly1 { 
   0% { translate: 0px; scale: 1; opacity: 0; }

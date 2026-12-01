@@ -3,7 +3,7 @@
    plus a version.txt probe it deliberately never caches (see the note in the fetch handler).
    Nothing here reports anything anywhere, which is a product guarantee, not an implementation
    detail — gate_pwa.js asserts it against this file. */
-const CACHE = "gca-9637ff027ed43466";
+const CACHE = "gca-6c0d722593690bca";
 
 /* ⚠ 08/20 — THE APP IS ONE 4.5MB DOCUMENT AND THIS USED TO DOWNLOAD IT TWICE. The precache list
    was ["./", "./index.html", "./app.webmanifest"] fed to cache.addAll(). The first two are the
@@ -24,7 +24,7 @@ self.addEventListener("install", e => {
       if (!res || !res.ok) throw new Error("precache: index.html " + (res && res.status));
       /* put() twice off ONE response — clone before the body is consumed by the first put */
       return c.put("./index.html", res.clone()).then(() => c.put("./", res));
-    }).then(() => c.add("./app-9637ff027ed43466.js")).then(() => c.add("./data-9637ff027ed43466.js")).then(() => c.add("./app.webmanifest"))
+    }).then(() => c.add("./app-6c0d722593690bca.js")).then(() => c.add("./data-6c0d722593690bca.js")).then(() => c.add(new Request("./app.webmanifest", { cache: "reload" })))
   ).then(() => self.skipWaiting()));
 });
 
@@ -51,7 +51,8 @@ self.addEventListener("activate", e => {
    ⚠ The 2.5s number is a leash, not a timeout: the fetch is never aborted. Whichever answers
    first wins the render; the other still fills the cache.
    ⚠ AND THE NAVIGATION IS THE ONLY REQUEST THAT CHANGES. The app is one document — there are no
-   other assets to slow down — so cache-first still governs the manifest and the icons. */
+   other assets to slow down — so cache-first still governs the manifest and the icons.
+   (12/01: no longer. The manifest and the icons went network-first, see the note in the fetch handler.) */
 /* ⛔⛔ 08/20 R17 — THE CLIENT CAN ASK FOR A FRESH DOCUMENT, AND THIS IS THE HALF THE LEASH COULD
    NOT DO. The navigation leash (see the note below) makes a cold open FAST by answering from cache
    after 2.5s — and on a phone it ALWAYS wins, because the document is 4.6MB and no mobile link
@@ -132,6 +133,36 @@ self.addEventListener("fetch", e => {
   if (/flick-lab\.html$/.test(url.pathname)) return;
   /* GCA-999: the one-file download (app/offline.html) is a download, not the app. Never cached here. */
   if (/offline\.html$/.test(url.pathname)) return;
+  /* 12/01 — THE MANIFEST AND THE ICONS ARE NETWORK-FIRST. Gray reinstalled the app on his Android phone and got the OLD
+     logo, though the live manifest and all four icons were the new badge. The worker already controlling his visit
+     answered app.webmanifest from its own cache (precached by the build he had), and the icons by the generic branch
+     below, which matches with ignoreSearch, so icon-192.png?v=NEW was answered with the icon-192.png?v=OLD it kept.
+     Chrome installs from whatever the page is handed, so it installed the old badge.
+     So online, these few small files always come from the network (no-cache: the server is asked, the browser's own
+     copy can only answer a 304), and the answer replaces the cached copy, kept under its name without the ?v= so there
+     is one copy per file. Offline, or with no answer in 4 s, or a server error, the cached copy answers, so an offline
+     launch and the offline install look exactly as before.
+     A REGEX, NOT A STRING TEST, and NO BACKTICKS in this comment: both for the reasons given above. */
+  if (/(app\.webmanifest|icon[\w-]*\.(png|svg))$/.test(url.pathname)) {
+    const key = url.origin + url.pathname;
+    const kept = () => caches.match(e.request, { ignoreSearch: true });
+    if (self.navigator && self.navigator.onLine === false) { e.respondWith(kept().then(hit => hit || fetch(e.request))); return; }
+    e.respondWith(new Promise(resolve => {
+      let settled = false;
+      const done = r => { if (!settled && r) { settled = true; resolve(r); } };
+      const leash = setTimeout(() => { kept().then(done); }, 4000);
+      fetch(e.request, { cache: "no-cache" }).then(res => {
+        if (res && res.ok && res.type === "basic") {
+          clearTimeout(leash);
+          const copy = res.clone();
+          caches.open(CACHE).then(c => c.put(key, copy));
+          return done(res);
+        }
+        return kept().then(hit => { clearTimeout(leash); done(hit || res); });
+      }).catch(() => kept().then(hit => { clearTimeout(leash); done(hit || Response.error()); }));
+    }));
+    return;
+  }
   if (e.request.mode === "navigate") {
     e.respondWith(new Promise(resolve => {
       let settled = false;
