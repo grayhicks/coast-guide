@@ -3327,6 +3327,16 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk .hk_calmb.k-pinloc { --mb: #138567; }
 .hk.hk .hk_calmb.on { background: color-mix(in srgb, var(--mb) 22%, transparent); border-color: var(--mb); color: inherit; }
 .hk.hk .hk_calmb.on.dn { background: color-mix(in srgb, var(--mb) 22%, transparent); border-color: var(--mb); color: inherit; }
+.hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar.hk_c3 { flex-wrap: wrap; justify-content: flex-start; gap: 8px; padding: 14px 22px 4px !important; }
+.hk.hk .hk_c3gs.on { z-index: 1; border: 2px solid transparent; font-weight: 800; color: var(--c3-on-ink); }
+.hk.hk .hk_c3gs.on::before { content: ""; position: absolute; inset: 0px; border-radius: 9px; background: var(--c3-on-fill); box-shadow: var(--c3-on-lift); }
+.hk.hk .hk_c3gs.on > .hk_ink { z-index: 1; }
+.hk.hk .hk_c3gs.on + .hk_c3gs { border-left-color: transparent; }
+.hk.hk.hk .hk_c3strip .hk_calc.hk_c3day.today:not(.on) { border-color: var(--c3-div); }
+.hk.hk.hk .hk_c3strip .hk_calc.hk_c3day.none:not(.on) { opacity: 0.6; }
+.hk.hk.hk .hk_c3strip .hk_calc.hk_c3day.on { border-color: transparent; background: var(--c3-on-fill); box-shadow: var(--c3-on-lift); color: var(--c3-on-ink); }
+.hk.hk .hk_calc.on .hk_c3dw { color: inherit; opacity: 0.85; }
+.hk.hk .hk_calc.on .hk_c3k { fill: currentcolor; opacity: 0.7; }
 svg[data-golden="night"] :is(.d, .k, .day) { display: none; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .meta .daterail .cardcal { position: relative !important; left: 0px !important; top: -2px !important; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail { position: relative !important; left: 0px !important; top: -5px !important; }
