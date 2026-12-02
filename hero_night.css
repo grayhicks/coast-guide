@@ -3487,6 +3487,25 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab { border-width: 1px; }
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab::before { inset: -1px; border-width: 1px; background: var(--k3-tab-kf) padding-box, linear-gradient(180deg, var(--k3-tab-e1) 0, var(--k3-tab-e2) 35%, var(--k3-tab-e3) 100%) border-box; }
 .hk.hk .dnx_home_t { text-box: cap alphabetic; padding-top: calc(-0.5cap + 0.5lh); padding-bottom: calc(-0.5cap + 0.5lh); }
+.hk.hk .dnx .dnx_tag.tap { padding-left: 7.2px; padding-right: 8.8px; }
+.hk_xmg, .hk_xms { display: none; }
+html.hk_xmas .hero.hk_nhon > .hk_xmg { --xm-hh: 298px; display: block; position: absolute; left: 50%; top: 38px; width: calc(var(--xm-hh) * .594); height: calc(var(--xm-hh) * .0936); margin-left: calc(var(--xm-hh) * -.297); z-index: 3; pointer-events: none; background: var(--xm-swag-day) 0 0/100% 100% no-repeat; }
+@media (min-width: 560px) and (min-height: 600px){html.hk_xmas .hero.hk_nhon > .hk_xmg { --xm-hh: clamp(298px, calc(min(100vw, 640px) * .72), 460px); }}
+html.hk_xmas.hk_zoom .hero.hk_nhon > .hk_xmg { --xm-hh: var(--hk-hh, 420px); }
+html.hk_xmas .hero.hk_nhon.ph-night > .hk_xmg { background-image: var(--xm-swag-night); }
+html.hk_xmas .hero.hk_nhon > .hk_xmg::before, html.hk_xmas .hero.hk_nhon > .hk_xmg::after { content: ""; position: absolute; inset: 0px; background: var(--xm-swag-glow-a) 0 0/100% 100% no-repeat; opacity: 0.7; }
+html.hk_xmas .hero.hk_nhon > .hk_xmg::after { background-image: var(--xm-swag-glow-b); }
+@media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xmg::before, html.hk_xmas .hero.hk_nhon > .hk_xmg::after { animation: hk_xmtw calc(3.4s * var(--gca-calm, 1)) ease-in-out infinite alternate; }}
+@media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xmg::after { animation-delay: calc(-3.4s * var(--gca-calm, 1)); }}
+html.hk_xmas .hero.hk_nhon > .hk_xms { display: block; position: absolute; inset: 0px; z-index: 3; overflow: hidden; pointer-events: none; mask: var(--xm-snow-mask) 50% 50%/cover no-repeat; }
+html.hk_xmas .hero.hk_nhon > .hk_xms::before, html.hk_xmas .hero.hk_nhon > .hk_xms::after { content: ""; position: absolute; inset: -150px 0px 0px; }
+html.hk_xmas .hero.hk_nhon > .hk_xms::before { background-size: 137px 150px; background-image: radial-gradient(2.4px at 23px 31px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.75) 70%, rgba(222, 233, 247, 0) 100%), radial-gradient(2px at 96px 88px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.75) 70%, rgba(222, 233, 247, 0) 100%), radial-gradient(2.2px at 61px 132px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.75) 70%, rgba(222, 233, 247, 0) 100%); }
+html.hk_xmas .hero.hk_nhon > .hk_xms::after { background-size: 103px 150px; opacity: 0.8; background-image: radial-gradient(1.5px at 14px 12px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.7) 70%, rgba(222, 233, 247, 0) 100%), radial-gradient(1.3px at 71px 47px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.7) 70%, rgba(222, 233, 247, 0) 100%), radial-gradient(1.6px at 40px 96px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.7) 70%, rgba(222, 233, 247, 0) 100%), radial-gradient(1.4px at 88px 121px, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 45%, rgba(222, 233, 247, 0.7) 70%, rgba(222, 233, 247, 0) 100%); }
+@media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xms { animation: 1.6s ease-out 0s 1 normal backwards running hk_xmsin; }}
+@media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xms::before { animation: hk_xmfall calc(9s * var(--gca-calm, 1)) linear infinite; }}
+@media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xms::after { animation: hk_xmfall calc(14s * var(--gca-calm, 1)) linear infinite; }}
+@media (prefers-reduced-motion: reduce){html.hk_xmas .hero.hk_nhon > .hk_xms { display: none; }}
+html.hk_xmas .hero.zzz > .hk_xmg::before, html.hk_xmas .hero.zzz > .hk_xmg::after, html.hk_xmas .hero.zzz > .hk_xms::before, html.hk_xmas .hero.zzz > .hk_xms::after { animation: auto ease 0s 1 normal none running none; }
 svg[data-golden="night"] :is(.d, .k, .day) { display: none; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .meta .daterail .cardcal { position: relative !important; left: 0px !important; top: -2px !important; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail { position: relative !important; left: 0px !important; top: -5px !important; }
@@ -4921,4 +4940,16 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
   50% { transform: translate(4px, 0px) scale(1); opacity: 0.5; animation-timing-function: ease-out; }
   75% { transform: translate(0px, 0px) scale(0.8); opacity: 0.3; animation-timing-function: ease-in; }
   100% { transform: translate(-4px, 0px) scale(1); opacity: 0.5; }
+}
+@keyframes hk_xmtw { 
+  0% { opacity: 0.25; }
+  100% { opacity: 1; }
+}
+@keyframes hk_xmsin { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes hk_xmfall { 
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(0px, 150px, 0px); }
 }
