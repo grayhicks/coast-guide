@@ -324,6 +324,12 @@ html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk.hk .hero-date.hero-datebtn { min-height: 30px; top: 4.5px; min-width: var(--sss-dw); }
 .hk.hk .hero-datebtn { padding-top: 5px; padding-bottom: 3px; }
 .hk.hk .hk_sw_top .hk_sw_act.keep { grid-area: 1 / 3; margin: 0px; }
+.hk .hk_svbarb.k { color: rgb(95, 224, 200); }
+.hk .hk_svchip.on, .hk.hk_day .hk_svchip.on { color: rgb(6, 48, 42); background: linear-gradient(rgb(127, 232, 213), rgb(63, 208, 184)); box-shadow: rgba(255, 255, 255, 0.55) 0px 1.5px 0px inset, rgb(36, 150, 132) 0px 3px 0px, rgba(63, 208, 184, 0.5) 0px 8px 14px -4px; }
+.hk .hk_svchip.on .hk_svn { background: rgba(0, 0, 0, 0.14); }
+.hk .hk_svseg.kept.on { background: rgb(63, 208, 184); color: rgb(6, 48, 42); }
+.hk .hk_svseg.maybe.on { background: rgb(242, 196, 107); color: rgb(74, 53, 8); }
+.hk .hk_svitem.nope, .hk .hk_svitem.past { opacity: 0.86; }
 .hk.hk .hero .hero-eyerain { left: calc((86.5px - var(--sss-dw)) / 2); }
 @media (min-width: 370px){.hk .ph-night .sunb .moon { transform: translate(4px, -4px) scale(1.25); }}
 @media (min-width: 382px){.hk .ph-night .sunb .moon { transform: translate(4px, -4px) scale(1.4667); }}
@@ -3384,7 +3390,7 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk .hk_calmb.k-thumbdown { --mb: #B83434; }
 .hk.hk .hk_calmb.k-star { --mb: #BC6E16; }
 .hk.hk .hk_calmb.k-cal { --mb: #1C6BB5; }
-.hk.hk .hk_calmb.k-phone { --mb: #7A3FB0; }
+.hk.hk .hk_calmb.k-msg { --mb: #7A3FB0; }
 .hk.hk .hk_calmb.k-share { --mb: #0E7C86; }
 .hk.hk .hk_calmb.k-pinloc { --mb: #138567; }
 .hk.hk .hk_calmb.on { background: color-mix(in srgb, var(--mb) 22%, transparent); border-color: var(--mb); color: inherit; }
@@ -3474,9 +3480,13 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk.hk.hk.hk.hk .card.card.card:not(.hk_sc) :is(.daterail, .vstamp, .cardmap, .cardnever, .tap, .conf, .opmap, .opphone, .opmorebtn) { box-shadow: color-mix(in srgb, currentcolor 28%, transparent 72%) 0px 5px 5px -4px inset, color-mix(in srgb, currentcolor 30%, transparent 70%) 0px -4px 4px -3px inset, color-mix(in srgb, currentcolor, rgb(26, 32, 38)) 0px 3px 4px -1px, color-mix(in srgb, currentcolor 28%, transparent 72%) 0px 3px 6px -1px !important; }
 .hk.hk.hk.hk.hk.hk.hk_day .card.card.card:not(.hk_sc) :is(.daterail, .vstamp, .cardmap, .cardnever, .tap, .conf, .opmap, .opphone, .opmorebtn) { box-shadow: inset 0 5px 5px -4px rgba(255,255,255,.95), inset 0 -4px 4px -3px color-mix(in srgb, currentColor 18%, transparent),
     0 3px 4px -1px color-mix(in srgb, currentColor 45%, #B8A890), 0 3px 5px -1px var(--c3i-warm) !important; }
+.hk.hk.hk.hk.hk.hk .card.card.card:not(.hk_sc) .daterail { box-shadow: color-mix(in srgb, currentcolor 28%, transparent 72%) 0px 5px 5px -4px inset, color-mix(in srgb, color-mix(in srgb, currentcolor 80%, rgb(0, 0, 0) 20%) 30%, transparent 70%) 0px -4px 4px -3px inset, color-mix(in srgb, color-mix(in srgb, currentcolor, rgb(26, 32, 38)) 80%, rgb(0, 0, 0) 20%) 0px 3px 4px -1px, color-mix(in srgb, currentcolor 28%, transparent 72%) 0px 3px 6px -1px !important; }
+.hk.hk.hk.hk.hk.hk.hk_day .card.card.card:not(.hk_sc) .daterail { box-shadow: inset 0 5px 5px -4px rgba(255,255,255,.95), inset 0 -4px 4px -3px color-mix(in srgb, color-mix(in srgb, currentColor 80%, #000000) 18%, transparent),
+    0 3px 4px -1px color-mix(in srgb, color-mix(in srgb, currentColor 45%, #B8A890) 80%, #000000), 0 3px 5px -1px var(--c3i-warm) !important; }
 .hk.hk.hk :is(.hk_c3findbar, .hk_c3gbar, .hk_c3btn, .hk_c3pill, .hk_insfrontk, .hk_calqb), .hk.hk.hk .hk_c3gs.on > .hk_c3key, .hk.hk.hk .hk_c3day.on .hk_c3dc { --k3-lip: 1px; --k3-e4: var(--k3-e3); --k3-e5: var(--k3-e3); --k3-e6: var(--k3-e3); }
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab { border-width: 1px; }
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab::before { inset: -1px; border-width: 1px; background: var(--k3-tab-kf) padding-box, linear-gradient(180deg, var(--k3-tab-e1) 0, var(--k3-tab-e2) 35%, var(--k3-tab-e3) 100%) border-box; }
+.hk.hk .dnx_home_t { text-box: cap alphabetic; padding-top: calc(-0.5cap + 0.5lh); padding-bottom: calc(-0.5cap + 0.5lh); }
 svg[data-golden="night"] :is(.d, .k, .day) { display: none; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .meta .daterail .cardcal { position: relative !important; left: 0px !important; top: -2px !important; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail { position: relative !important; left: 0px !important; top: -5px !important; }

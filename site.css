@@ -1091,6 +1091,8 @@ a.nap-line:hover{color:var(--gold-bright)}
   .accn,.verified{text-box:trim-both cap alphabetic}
 }
 .verified svg{width:13px;height:13px;flex:none}
+
+.verified > .vw{display:block;text-box:trim-both cap alphabetic;padding-top:calc((1lh - 1cap) / 2);padding-bottom:calc((1lh - 1cap) / 2);margin-right:-.14em}
 .verified .tick{stroke:var(--ok)}
 
 .verified.is-sourced{color:var(--ink-3)}
@@ -3103,11 +3105,11 @@ html[data-theme="light"] .dt-photo{
 
 
 :root{
-  --c3i-ey:0 -.5px .5px color-mix(in srgb, color-mix(in srgb, currentColor 58%, #FFFFFF) 34%, transparent), 0 1px 0 color-mix(in srgb, currentColor 50%, #020A10), 0 2px 0 color-mix(in srgb, currentColor 30%, #020A10), 0 3px 4px rgba(0,0,0,.6);
+  --c3i-ey:0 -.5px .5px color-mix(in srgb, color-mix(in srgb, currentColor 58%, #FFFFFF) 34%, transparent), 0 1px 0 color-mix(in oklch, currentColor 62%, #000000), 0 2px 0 color-mix(in oklch, currentColor 58%, #000000), 0 3px 4px rgba(0,0,0,.6);
   --c3i-keylit:rgba(255,255,255,.2); --c3i-lipmix:#14202C; --c3i-castmix:40%; --c3i-warm:transparent;
 }
 html[data-theme="light"]{
-  --c3i-ey:0 1px 0 color-mix(in srgb, currentColor 60%, #000000), 0 2px 0 color-mix(in srgb, color-mix(in srgb, currentColor 45%, #000000) 40%, transparent), 0 2px 3px color-mix(in srgb, currentColor 22%, transparent);
+  --c3i-ey:0 1px 0 color-mix(in oklch, currentColor 70%, #000000), 0 2px 0 color-mix(in oklch, currentColor 62%, #000000), 0 2px 3px color-mix(in srgb, currentColor 22%, transparent);
   --c3i-keylit:rgba(255,255,255,.95); --c3i-lipmix:#6E5A44; --c3i-castmix:0%; --c3i-warm:rgba(110,80,50,.3);
 }
 .card .ev-kicker, .card .ev-fare:not(.is-absent){text-shadow:var(--c3i-ey)}
