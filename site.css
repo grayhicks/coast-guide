@@ -3100,3 +3100,28 @@ html[data-theme="light"] .dt-photo{
   .ga-why{font-size:12.5px}
   .ga-btn{width:auto;min-height:44px;padding:0 13px 1px;font-size:15px}
 }
+
+
+:root{
+  --c3i-ey:0 -.5px .5px color-mix(in srgb, color-mix(in srgb, currentColor 58%, #FFFFFF) 34%, transparent), 0 1px 0 color-mix(in srgb, currentColor 50%, #020A10), 0 2px 0 color-mix(in srgb, currentColor 30%, #020A10), 0 3px 4px rgba(0,0,0,.6);
+  --c3i-keylit:rgba(255,255,255,.2); --c3i-lipmix:#14202C; --c3i-castmix:40%; --c3i-warm:transparent;
+}
+html[data-theme="light"]{
+  --c3i-ey:0 1px 0 color-mix(in srgb, currentColor 60%, #000000), 0 2px 0 color-mix(in srgb, color-mix(in srgb, currentColor 45%, #000000) 40%, transparent), 0 2px 3px color-mix(in srgb, currentColor 22%, transparent);
+  --c3i-keylit:rgba(255,255,255,.95); --c3i-lipmix:#6E5A44; --c3i-castmix:0%; --c3i-warm:rgba(110,80,50,.3);
+}
+.card .ev-kicker, .card .ev-fare:not(.is-absent){text-shadow:var(--c3i-ey)}
+.card .ev-kicker .age{text-shadow:none;
+  box-shadow:inset 0 4px 4px -3px var(--c3i-keylit), inset 0 -3px 3px -2px color-mix(in srgb, var(--pill-age-line) 35%, transparent), 0 3px 4px -1px color-mix(in srgb, var(--pill-age-line) 62%, var(--c3i-lipmix)), 0 3px 6px -1px color-mix(in srgb, var(--pill-age-line) var(--c3i-castmix), var(--c3i-warm))}
+.pill:is(.free, .price, .age, .tba){
+  box-shadow:inset 0 4px 4px -3px var(--c3i-keylit), inset 0 -3px 3px -2px color-mix(in srgb, var(--c3i-rim) 40%, transparent), 0 3px 4px -1px color-mix(in srgb, var(--c3i-rim) 62%, var(--c3i-lipmix)), 0 3px 6px -1px color-mix(in srgb, var(--c3i-rim) var(--c3i-castmix), var(--c3i-warm))}
+.pill.free{--c3i-rim:var(--pill-free-line)} .pill.price{--c3i-rim:var(--pill-price-line)}
+.pill.age{--c3i-rim:var(--pill-age-line)} .pill.tba{--c3i-rim:var(--pill-tba-line)}
+
+.ev-act .ea{background:linear-gradient(180deg, color-mix(in srgb, var(--ink) 9%, transparent), color-mix(in srgb, var(--ink) 4%, transparent));
+  box-shadow:inset 0 5px 5px -4px var(--c3i-keylit), inset 0 0 0 1px color-mix(in srgb, var(--ink) 14%, transparent), 0 3px 4px -1px color-mix(in srgb, var(--ink) 30%, var(--c3i-lipmix)), 0 3px 6px -1px color-mix(in srgb, var(--ink) var(--c3i-castmix), var(--c3i-warm))}
+.ev-act .ea:active{box-shadow:inset 0 3px 4px -2px color-mix(in srgb, var(--ink) 18%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--ink) 14%, transparent), 0 1px 3px color-mix(in srgb, var(--ink) 30%, var(--c3i-lipmix))}
+
+.pill:has(> .pw){min-height:calc(1.3em + 12px)}
+.pill > .pw{display:block;text-box:trim-both cap alphabetic}
+.card .ev-kicker .age{text-box:trim-both cap alphabetic;padding-top:calc((1.55em + 1px - 1cap) / 2);padding-bottom:calc((1.55em + 1px - 1cap) / 2)}
