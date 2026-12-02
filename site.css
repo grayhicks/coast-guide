@@ -83,12 +83,14 @@
   --ease-snap:cubic-bezier(.22,.9,.24,1.12);
 
   
-  --font-sans:ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-              "Helvetica Neue", Arial, sans-serif;
-  --font-mono:ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
-              "Liberation Mono", "Courier New", monospace;
   
-  --font-serif:ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+  --font-sans:"Source Sans 3", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+              "Helvetica Neue", Arial, sans-serif;
+  --font-mono:"Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-verified:ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
+              "Liberation Mono", "Courier New", monospace;
+  --font-display:"Eventures Display", ui-serif, Georgia, serif;
+  --font-serif:"Eventures Display", ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
               "Times New Roman", serif;
 
   
@@ -1073,7 +1075,7 @@ a.nap-line:hover{color:var(--gold-bright)}
 
 .verified{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;
   min-width:97px;padding:7px 6px;color:var(--ok);
-  font:700 var(--fs-kicker)/1 var(--font-mono);letter-spacing:.14em;
+  font:700 var(--fs-kicker)/1 var(--font-verified);letter-spacing:.14em;
   text-transform:uppercase;font-variant-numeric:tabular-nums;
   transition:transform var(--t-fast) var(--ease)}
 .verified::before,.verified::after{content:"";position:absolute;left:0;right:0;height:4px;
@@ -3127,3 +3129,15 @@ html[data-theme="light"]{
 .pill:has(> .pw){min-height:calc(1.3em + 12px)}
 .pill > .pw{display:block;text-box:trim-both cap alphabetic}
 .card .ev-kicker .age{text-box:trim-both cap alphabetic;padding-top:calc((1.55em + 1px - 1cap) / 2);padding-bottom:calc((1.55em + 1px - 1cap) / 2)}
+
+
+@font-face{font-family:"Source Sans 3";src:url("fonts/source-sans-3-latin-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;size-adjust:106%}
+@font-face{font-family:"Source Sans 3";src:url("fonts/source-sans-3-latin-600.woff2") format("woff2");font-weight:500 600;font-style:normal;font-display:swap;size-adjust:106%}
+@font-face{font-family:"Source Sans 3";src:url("fonts/source-sans-3-latin-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;size-adjust:106%}
+@font-face{font-family:"Source Sans 3";src:url("fonts/source-sans-3-latin-800.woff2") format("woff2");font-weight:800 900;font-style:normal;font-display:swap;size-adjust:106%}
+@font-face{font-family:"Eventures Display";src:url("fonts/eventures-display.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+h1,h2,.hero h1{font-family:var(--font-display)!important;font-weight:700!important;letter-spacing:0}
+.card h3,.card h3 a{font-family:var(--font-display)!important;font-weight:700!important}
+.gh-band h1{font-family:"GH Serif", var(--font-serif)!important;font-weight:400!important;letter-spacing:-.005em}
+
+.card .ev-fare.tba, html[data-theme="light"] .card .ev-fare.tba{font-weight:700;color:color-mix(in srgb, var(--pill-tba-fg) 82%, #000)}
