@@ -1,4 +1,6 @@
 
+.skitz:has(.hk_skc) > .adlbl { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important; clip-path: inset(50%) !important; padding: 0px !important; border: 0px !important; }
+.hk_supportfloat.hk_sfc .hsf_label { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); position: absolute !important; }
 .hk3d.on { opacity: 1; }
 .hk3d.on { background: rgba(10, 16, 28, 0.55); }
 .hk3d.deep, .hk3d.deep.on { background: rgb(10, 16, 28); }
@@ -3029,17 +3031,23 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hk_nhaldi .ga-ping { opacity: 0; }
 .hk_nhaldi .ga-ping circle { fill: none; stroke: var(--ga-ring); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .hk_nhaldi .ga-ping-b circle { stroke-opacity: 0.55; }
-.hk_nhaldi svg:not(.ga-arriving) .ga-ping-a { animation: ga_ping calc(4.6s*var(--gca-calm,1)) linear infinite; }
-.hk_nhaldi svg:not(.ga-arriving) .ga-ping-b { animation: ga_ping calc(4.6s*var(--gca-calm,1)) linear calc(.42s*var(--gca-calm,1)) infinite; }
 .hk_nhaldi svg:not(.ga-arriving) .ga-glint-a { animation-name: ga_glint2; }
 .hk_nhaldi svg:not(.ga-arriving) .ga-halo-a { animation-name: ga_halo2; }
 .hk_nhaldi svg:not(.ga-arriving) #ga-ticket { animation: ga_tkt calc(4.6s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_nhaldi .ga-hero { --ga-ring: #FFFBEA; }
+.hk_nhaldi.ga-dusk .ga-hero { --ga-ring: #FFF1C4; }
+.hk_nhaldi.ga-night .ga-hero { --ga-ring: #FFD778; }
+.hk_nhaldi .ga-ping circle { stroke-width: 2.4; }
+.hk_nhaldi .ga-ping circle.ga-ping-sh { stroke: rgba(18, 28, 46, 0.42); stroke-width: 5; }
+.hk_nhaldi .ga-ping-b circle { stroke-opacity: 1; }
+.hk_nhaldi .ga-ping-a { animation: ga_beacon calc(2.3s*var(--gca-calm,1)) linear infinite; }
+.hk_nhaldi .ga-ping-b { animation: ga_beacon_b calc(2.3s*var(--gca-calm,1)) linear calc(-1.15s*var(--gca-calm,1)) infinite; }
 .hk_still .hk_nhaldi .ga-wing-n, .hk_still .hk_nhaldi .ga-wing-f, .hk_still .hk_nhaldi .ga-ping-a, .hk_still .hk_nhaldi .ga-ping-b, .hk_still .hk_nhaldi #ga-ticket, .hk_still .hk_nhaldi .ga-glint-a, .hk_still .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }
 .hk_still .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }
-.hk_still .hk_nhaldi .ga-ping-a { opacity: 0.6; transform: scale(1.35); }
+.hk_still .hk_nhaldi .ga-ping-a { opacity: 1; transform: scale(2.2); }
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-wing-n, html:not(.hk_mo) .hk_nhaldi .ga-wing-f, html:not(.hk_mo) .hk_nhaldi .ga-ping-a, html:not(.hk_mo) .hk_nhaldi .ga-ping-b, html:not(.hk_mo) .hk_nhaldi #ga-ticket, html:not(.hk_mo) .hk_nhaldi .ga-glint-a, html:not(.hk_mo) .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }}
-@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-ping-a { opacity: 0.6; transform: scale(1.35); }}
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-ping-a { opacity: 1; transform: scale(2.2); }}
 .hk_still .hk_nhaldi .ga-bob, .hk_still .hk_nhaldi .ga-drift, .hk_still .hk_nhaldi .ga-wing-n, .hk_still .hk_nhaldi .ga-wing-f, .hk_still .hk_nhaldi .ga-sway, .hk_still .hk_nhaldi .ga-glint-a, .hk_still .hk_nhaldi .ga-glint-b, .hk_still .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }
 .hk_still .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-bob, html:not(.hk_mo) .hk_nhaldi .ga-drift, html:not(.hk_mo) .hk_nhaldi .ga-wing-n, html:not(.hk_mo) .hk_nhaldi .ga-wing-f, html:not(.hk_mo) .hk_nhaldi .ga-sway, html:not(.hk_mo) .hk_nhaldi .ga-glint-a, html:not(.hk_mo) .hk_nhaldi .ga-glint-b, html:not(.hk_mo) .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }}
@@ -3395,6 +3403,7 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk .hk_calmb.k-pinloc { --mb: #138567; }
 .hk.hk .hk_calmb.on { background: color-mix(in srgb, var(--mb) 22%, transparent); border-color: var(--mb); color: inherit; }
 .hk.hk .hk_calmb.on.dn { background: color-mix(in srgb, var(--mb) 22%, transparent); border-color: var(--mb); color: inherit; }
+.hk.hk .hk_calpickh.on { opacity: 1; }
 .hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar.hk_c3 { flex-wrap: wrap; justify-content: flex-start; gap: 8px; padding: 14px 22px 4px !important; }
 .hk.hk .hk_c3gs.on { z-index: 1; border: 2px solid transparent; font-weight: 800; color: var(--c3-on-ink); }
 .hk.hk .hk_c3gs.on::before { content: ""; position: absolute; inset: 0px; border-radius: 9px; background: var(--c3-on-fill); box-shadow: var(--c3-on-lift); }
@@ -4504,11 +4513,6 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
   86.76% { transform: rotate(4deg) scaleY(0.72); }
   100% { transform: rotate(-5deg) scaleY(1); }
 }
-@keyframes ga_ping { 
-  0%, 64% { transform: scale(0.35); opacity: 0; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
-  69% { opacity: 0.95; }
-  100% { transform: scale(2.1); opacity: 0; }
-}
 @keyframes ga_glint2 { 
   0%, 58%, 100% { transform: scale(0.25) rotate(0deg); opacity: 0; }
   70% { transform: scale(1.3) rotate(20deg); opacity: 1; }
@@ -4524,6 +4528,16 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
   64% { transform: translate(2px, 11px) rotate(-30deg) translate(1.5px, 0px); }
   73% { transform: translate(2px, 11px) rotate(-44deg) translate(1.5px, 0px); }
   82% { transform: translate(2px, 11px) rotate(-34deg) translate(0.7px, 0px); }
+}
+@keyframes ga_beacon { 
+  0% { transform: scale(0.6); opacity: 0; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  12% { opacity: 1; }
+  100% { transform: scale(3.4); opacity: 0; }
+}
+@keyframes ga_beacon_b { 
+  0% { transform: scale(0.6); opacity: 0; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  12% { opacity: 0.6; }
+  100% { transform: scale(3.4); opacity: 0; }
 }
 @keyframes ga_infade { 
   0% { opacity: 0; }
