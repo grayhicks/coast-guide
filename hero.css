@@ -3,6 +3,8 @@
 .skitz:has(.hk_skc) > .adlbl { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important; clip-path: inset(50%) !important; padding: 0px !important; border: 0px !important; }
 .hk_supportfloat.hk_sfc .hsf_label { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); position: absolute !important; }
 .hk3d.deep, .hk3d.deep.on { background: rgb(10, 16, 28); }
+.hk3d_flk.dn { bottom: calc(92px + env(safe-area-inset-bottom,0px)); background: rgb(184, 52, 52); }
+.hk3d_flk.dn i { top: auto; bottom: 100%; margin: 0px 0px 6px; }
 .hk .hero { --gca-calm: calc(var(--gca-calm-base) * var(--gca-master) * var(--gca-g-hero)); }
 .hk[data-calmoff~="hero"] .hero *, .hk[data-calmoff~="world"] .tdec *, .hk[data-calmoff~="field"] .fldw *, .hk[data-calmoff~="mark"] .spdec *, .hk[data-calmoff~="sheen"] .sig * { animation-play-state: paused !important; }
 .disp { font-family: Newsreader, serif; }
