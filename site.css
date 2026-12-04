@@ -3234,3 +3234,23 @@ html.xmas .xm-snow.xm-rest i{animation:none;visibility:hidden}
   75%{transform:translate3d(7px,50%,0)}100%{transform:translate3d(0,100%,0)}}
 @media (prefers-reduced-motion:reduce){ html.xmas .xm-snow{display:none} }
 
+
+
+.checkout .tiers{display:grid;gap:var(--s-3);margin-top:var(--s-4);grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.checkout .tier{display:flex;flex-direction:column;gap:var(--s-2);padding:var(--s-4);border-radius:var(--r-card);
+  background:var(--panel);border:1px solid var(--line);
+  box-shadow:inset 0 1px 0 var(--sheen,rgba(255,255,255,.08)),0 6px 16px -10px rgba(0,0,0,.45)}
+.checkout .tier h3{margin:0;font-size:18px;line-height:1.25;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.checkout .tier-tag{font:700 12px/1 var(--font-sans,system-ui,sans-serif);letter-spacing:.02em;padding:4px 8px;border-radius:var(--r-pill);
+  color:var(--accent-ink);background:var(--gold)}
+.checkout .tier-price{margin:0;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.checkout .tier-price b{font-size:22px;color:var(--ink);margin-right:2px}
+.checkout .tier-price span{display:block;font-size:14px;color:var(--ink-3)}
+.checkout .tier-what{margin:0;font-size:15px;line-height:1.45;color:var(--ink-2);flex:1;overflow-wrap:anywhere}
+.checkout .tiers + .fine{margin-top:var(--s-4)}
+.checkout .tier-btn{align-self:stretch;margin-top:var(--s-2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 0 rgba(0,0,0,.18),0 4px 10px -4px rgba(0,0,0,.45)}
+.checkout .tier-btn:active{transform:translateY(1px) scale(.985);box-shadow:inset 0 2px 5px rgba(0,0,0,.3)}
+.checkout .tier-hero{border-color:transparent;
+  box-shadow:0 0 0 1px #F6DE9C,0 0 0 2.4px #C3913F,0 -1px 0 2.4px #FFEFC0,0 1.3px 0 2.6px #5E4116,0 8px 20px -10px rgba(0,0,0,.55)}
+@media (prefers-reduced-motion:reduce){ .checkout .tier-btn:active{transform:none} }

@@ -25,6 +25,28 @@ surface.
 - Listings: https://coastaleventures.com/events/ · https://coastaleventures.com/places/ · https://coastaleventures.com/new/
 - Every filtered view is a URL, so a view can be linked and re-fetched exactly.
 
+## Buying a sponsor spot for someone (AI agents)
+
+A business can sponsor this guide. If you are an agent acting for a person, find the spot below, hand
+the person its order form link, and let them approve and pay on Stripe's own checkout page. Please do
+not pay without the person's clear go-ahead: these renew every month or term until cancelled.
+
+- Directory only: $14.99 a month, or $149.99 for 12 months. Your name, one line and a link on coastaleventures.com/sponsors.html and in the app's sponsor section.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=directory
+- Weekend email line: $29.99 a month, or $299.99 for 12 months. One line under the event list in the Thursday weekend email, marked Sponsored, never between events. Your name, a short offer and a link, plus a directory listing.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=email
+- Shelf: $49.99 a month, or $499.99 for 12 months. A drawn creature carries your sign in the app's card lists, plus a directory listing.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=shelf
+- List block: $99.99 a month, or $999.99 for 12 months. The block on card 6 of every app list (the one placement on the default first page), plus a directory listing.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=block
+- Promo card: $119.99 a month, or $1,199.99 for 12 months. Your event as a real card in the app's lists, marked Sponsored, plus a directory listing.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=promo
+- Hero spot (exclusive): $129.99 a month, or $1,299.99 for 12 months. Your name on one hero spot (banner plane, parasail, pier sign or cooler cart), in the app and on the website, tappable and labelled Sponsored, plus a directory listing.
+  Order form: https://coast-guide-api.coastaleventures.workers.dev/sponsor/start?tier=hero
+
+3, 6 and 9-month terms, the founding-sponsor discount and refunds: https://coastaleventures.com/business.html and
+https://coastaleventures.com/sponsor-terms.html. Being listed in the guide itself is free and is never sold.
+
 ## Attribution
 
 Data is published under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reuse is welcome with attribution to
