@@ -829,6 +829,19 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar .hk_mine { 
 .dnm_oat .osp { stroke-width: 0.9; }
 .dnm_oat.oL { left: 16px; animation: hk_doatL calc(6.4s * var(--gca-calm)) ease-in-out infinite alternate; }
 .dnm_oat.oR { right: 16px; animation: hk_doatR calc(7.6s * var(--gca-calm)) ease-in-out infinite alternate; }
+.dnm_art { position: absolute; inset: 0px; width: 100%; height: 100%; display: block; mask-image: linear-gradient(rgb(0, 0, 0) calc(100% - 18px), transparent 100%); }
+.hk.hk .dnx .dnm:has(> .dnm_art) :is(.dnm_glow, .dnm_sun, .dnm_shim, .dnm_bok, .dnm_oat) { display: none; }
+.hk.hk .dnx .dnm:has(> .dnm_art) .dnm_sky { background: none; }
+.hk.hk .dnx .dnm:has(> .dnm_art) .dnm_sky::before, .hk.hk .dnx .dnm:has(> .dnm_art) .dnm_sky::after { display: none; }
+.hk.hk.hk_day .dnx .dnm_art_n { display: none; }
+.hk.hk:not(.hk_day) .dnx .dnm_art_d { display: none; }
+.hk.hk .dnx .dnmwrap:has(> .dnm > .dnm_art) { z-index: 2; }
+.hk.hk.hk_day .dnx .dnmwrap:has(> .dnm > .dnm_art) :is(.dnx_top .xp_back, .dnx_home, [data-testid="dn-evpick-toggle"]) { box-shadow: rgba(20, 16, 40, 0.22) 0px 2px 10px; background: rgba(251, 245, 233, 0.9) !important; }
+.hk.hk:not(.hk_day) .dnx .dnmwrap:has(> .dnm > .dnm_art) :is(.dnx_top .xp_back, .dnx_home, [data-testid="dn-evpick-toggle"]) { box-shadow: rgba(0, 0, 0, 0.35) 0px 2px 10px; background: rgba(24, 16, 38, 0.74) !important; }
+.hk.hk.hk_day .dnx .dnmwrap:has(> .dnm > .dnm_art) .dnx_ttx { filter: drop-shadow(rgba(30, 24, 60, 0.38) 0px 1px 0px) drop-shadow(rgba(30, 24, 60, 0.32) 0px 0px 7px); }
+.hk.hk .dnx .dnmwrap:has(> .dnm > .dnm_art) .dnx_rule i { background: linear-gradient(90deg, rgba(251, 245, 233, 0.25), rgba(251, 245, 233, 0.85)) !important; }
+.hk.hk .dnx .dnmwrap:has(> .dnm > .dnm_art) .dnx_rule i:last-child { background: linear-gradient(90deg, rgba(251, 245, 233, 0.85), rgba(251, 245, 233, 0.25)) !important; }
+.hk.hk .dnx .dnmwrap:has(> .dnm > .dnm_art) .dnx_whisper { color: rgb(251, 245, 233) !important; text-shadow: rgba(16, 12, 34, 0.7) 0px 1px 2px, rgba(16, 12, 34, 0.45) 0px 0px 10px; }
 .dnx_top { display: flex; align-items: center; gap: 10px; position: relative; z-index: 2; }
 .dnx_top .xp_back { min-height: var(--dn-tap); margin-top: var(--dn-u); margin-bottom: var(--dn-u); }
 .dnx_back { position: relative; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0px 15px 0px 12px; border-radius: 999px; -webkit-tap-highlight-color: transparent; background: linear-gradient(120deg, rgb(29, 80, 104), rgb(15, 52, 72) 55%, rgb(21, 68, 89)); border: 1px solid rgba(232, 199, 123, 0.42); box-shadow: rgba(255, 255, 255, 0.13) 0px 1px 0px inset, rgba(0, 0, 0, 0.32) 0px 4px 12px; transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1); }
