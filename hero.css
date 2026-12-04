@@ -3365,6 +3365,11 @@ html.hk_xmas .hero.hk_nhon > .hk_xms::after { background-size: 103px 150px; opac
 html.hk_xmas .hero.zzz > .hk_xmg::before, html.hk_xmas .hero.zzz > .hk_xmg::after, html.hk_xmas .hero.zzz > .hk_xms::before, html.hk_xmas .hero.zzz > .hk_xms::after { animation: auto ease 0s 1 normal none running none; }
 @media (max-width: 437px){.hk_ts_lg .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
 @media (max-width: 494px){.hk_ts_xl .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
+.hk_info.dawn .hk_pzlikes { border-top-color: rgba(180, 144, 58, 0.34); }
+.hk_info.dawn .hk_pzlh b { color: rgb(46, 36, 19); }
+.hk_info.dawn .hk_pzlh span { color: rgb(110, 91, 56); }
+.hk_info.dawn .hk_pzlike { color: rgb(91, 74, 44); background: rgba(255, 253, 247, 0.72); border-color: rgba(180, 144, 58, 0.38); }
+.hk.hk .hk_pzlike.on, .hk.hk .hk_info.dawn .hk_pzlike.on { color: var(--fy-ink); background: var(--fy-bg); border-color: var(--fy-bg); box-shadow: rgba(30, 58, 92, 0.28) 0px 0px 0px 1.5px inset, rgba(30, 58, 92, 0.18) 0px 1px 0px; }
 svg[data-golden="day"] :is(.n, .k, .nk) { display: none; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .meta .daterail .cardcal { position: relative !important; left: 0px !important; top: -2px !important; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail { position: relative !important; left: 0px !important; top: -5px !important; }
