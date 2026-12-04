@@ -3518,6 +3518,8 @@ html.hk_xmas .hero.hk_nhon > .hk_xms::after { background-size: 103px 150px; opac
 @media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xms::after { animation: hk_xmfall calc(14s * var(--gca-calm, 1)) linear infinite; }}
 @media (prefers-reduced-motion: reduce){html.hk_xmas .hero.hk_nhon > .hk_xms { display: none; }}
 html.hk_xmas .hero.zzz > .hk_xmg::before, html.hk_xmas .hero.zzz > .hk_xmg::after, html.hk_xmas .hero.zzz > .hk_xms::before, html.hk_xmas .hero.zzz > .hk_xms::after { animation: auto ease 0s 1 normal none running none; }
+@media (max-width: 437px){.hk_ts_lg .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
+@media (max-width: 494px){.hk_ts_xl .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
 svg[data-golden="night"] :is(.d, .k, .day) { display: none; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .meta .daterail .cardcal { position: relative !important; left: 0px !important; top: -2px !important; }
 html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail { position: relative !important; left: 0px !important; top: -5px !important; }
