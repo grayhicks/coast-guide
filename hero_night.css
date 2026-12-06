@@ -338,6 +338,8 @@ html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk .hk_swface.every.on { border-color: rgb(63, 208, 184); }
 .hk .hk_svitem.nope, .hk .hk_svitem.past { opacity: 0.86; }
 .hk.hk .hero .hero-eyerain { left: calc((86.5px - var(--sss-dw)) / 2); }
+.hk.hk .hero .hero-eyerain.hero-eyerain.hero-eyerain.hero-rainpill { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); z-index: 5; min-height: 0px; height: 13px; padding: 0px 10px; max-width: calc(-120px + 100vw); font-size: 11.5px; letter-spacing: 0.2px; box-sizing: border-box; }
+@media (max-width: 360px){.hk.hk .hero .hero-eyerain.hero-eyerain.hero-eyerain.hero-rainpill { font-size: 10.5px; letter-spacing: 0px; padding: 0px 8px; }}
 @media (min-width: 370px){.hk .ph-night .sunb .moon { transform: translate(4px, -4px) scale(1.25); }}
 @media (min-width: 382px){.hk .ph-night .sunb .moon { transform: translate(4px, -4px) scale(1.4667); }}
 .hk_sss_ov.on { background: rgba(3, 10, 18, 0.55); }

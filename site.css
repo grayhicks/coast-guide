@@ -3337,3 +3337,13 @@ html.xmas .xm-snow.xm-rest i{animation:none;visibility:hidden}
   .head-app .ha-short{display:none}
   .head-app{width:34px;padding:0;gap:0}
 }
+
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    
+    .gh-hero{view-timeline:--gh-hero block}
+    .gh-art{animation:gh-drift linear both;animation-timeline:--gh-hero;animation-range:exit 0% exit 100%;will-change:transform}
+    @keyframes gh-drift{to{transform:translateY(34%) scale(1.04)}}
+  }
+}
