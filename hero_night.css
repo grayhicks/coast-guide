@@ -333,6 +333,9 @@ html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk .hk_svchip.on .hk_svn { background: rgba(0, 0, 0, 0.14); }
 .hk .hk_svseg.kept.on { background: rgb(63, 208, 184); color: rgb(6, 48, 42); }
 .hk .hk_svseg.maybe.on { background: rgb(242, 196, 107); color: rgb(74, 53, 8); }
+.hk .hk_fdplan.on { border-color: currentcolor; box-shadow: currentcolor 0px 0px 0px 1px inset; }
+.hk .hk_swface.on { border-color: var(--fy-rim); }
+.hk .hk_swface.every.on { border-color: rgb(63, 208, 184); }
 .hk .hk_svitem.nope, .hk .hk_svitem.past { opacity: 0.86; }
 .hk.hk .hero .hero-eyerain { left: calc((86.5px - var(--sss-dw)) / 2); }
 @media (min-width: 370px){.hk .ph-night .sunb .moon { transform: translate(4px, -4px) scale(1.25); }}
@@ -347,6 +350,7 @@ html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk_pzneed.on { border-color: rgb(138, 106, 30); background: linear-gradient(rgba(231, 192, 103, 0.26), rgba(231, 192, 103, 0.13)); box-shadow: rgb(138, 106, 30) 3px 0px 0px inset; }
 .hk_pzneed.on b::before { content: "✓ "; color: rgb(138, 106, 30); }
 .hk_pzsaved.on { color: rgb(46, 107, 69); opacity: 1; font-weight: 700; }
+.hk_bfreg_sw.none { border: 1px dashed rgba(80, 65, 38, 0.45); }
 .uvh_bar.nx { opacity: 0.55; }
 .hero-sub { font-size: 12.5px; color: rgba(255, 251, 244, 0.94); margin-top: 14px; line-height: 1.5; max-width: 300px; position: relative; z-index: 2; text-wrap: balance; }
 .hero-sub b { color: rgb(255, 255, 255); }
@@ -929,6 +933,9 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar .hk_mine { 
 .hk_info.dawn .hk_ckcard .chip.wx { color: rgb(140, 31, 46); }
 .hk_info.dawn .hk_ckcard .chip.wx.wet { color: rgb(14, 78, 143); }
 .hk_info.dawn .hk_ckcard .chip.wx.hot { color: rgb(148, 9, 31); }
+.hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx, .hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx .wxstamp { color: rgb(140, 31, 46) !important; -webkit-text-fill-color: rgb(140, 31, 46) !important; text-shadow: none !important; }
+.hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx.wet, .hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx.wet .wxstamp { color: rgb(14, 78, 143) !important; -webkit-text-fill-color: rgb(14, 78, 143) !important; text-shadow: none !important; }
+.hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx.hot, .hk.hk.hk.hk .hk_info.dawn .hk_ckcard .status > .chip.wx.hot .wxstamp { color: rgb(148, 9, 31) !important; -webkit-text-fill-color: rgb(148, 9, 31) !important; text-shadow: none !important; }
 .hk_hkstar.kept { color: rgb(140, 107, 216); }
 .hk_info.dawn .hk_infobody .hk_hkw { color: var(--ip-ink, #2E2413); }
 .hk_info.dawn .hk_infobody .hk_hkg { color: var(--ip-soft, #5C4B2C); }

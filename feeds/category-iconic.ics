@@ -25,10 +25,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_history_museum_mobile_gilded_age_1009-2026-12-05@coastaleventures.co
+UID:ev_history_museum_mobile_gilded_age_1009-2026-12-06@coastaleventures.co
  m
-DTSTAMP:20261205T000000Z
-DTSTART;VALUE=DATE:20261205
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20270607
 SUMMARY:Mobile in the Gilded Age exhibition at the History Museum of Mobile
 LOCATION:History Museum of Mobile\, 111 S Royal St\, Mobile\, AL 36602
@@ -46,28 +46,8 @@ CATEGORIES:Coastal icons
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_uss_alabama_december_drill_1205-2026-12-05@coastaleventures.com
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T080000
-DTEND;TZID=America/Chicago:20261205T150000
-SUMMARY:December Living History Drill at USS ALABAMA
-LOCATION:USS ALABAMA Battleship Memorial Park\, 2703 Battleship Pkwy\, Mobi
- le\, AL 36602
-DESCRIPTION:Saturday 12/5 · 8:00 AM to 3:00 PM\n\nWWII reenactors in Navy 
- uniforms hold their December drill aboard the battleship and the submarine
-  USS DRUM. Visitors can talk with the reenactors about shipboard life\, he
- ar stories from the original crew and watch weapons briefings. The drill i
- s part of a regular park visit\, so confirm admission with the park.\n\nPr
- ice: No published price\n\nDetails: https://coastaleventures.com/events/ev
- -uss-alabama-december-drill-1205.html
-URL:https://coastaleventures.com/events/ev-uss-alabama-december-drill-1205.
- html
-CATEGORIES:Coastal icons
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_blakeley_old_mobile_tour_1212-2026-12-12@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20261212T083000
 DTEND;TZID=America/Chicago:20261212T123000
 SUMMARY:Guided tour of the Old Mobile site from Historic Blakeley
@@ -88,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_uss_alabama_february_drill_0206-2027-02-06@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20270206T080000
 DTEND;TZID=America/Chicago:20270206T090000
 SUMMARY:February Living History Crew Drill at USS Alabama
@@ -109,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_blakeley_clotilda_wreck_site_cruise_0220-2027-02-20@coastaleventures
  .com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20270220T133000
 DTEND;TZID=America/Chicago:20270220T153000
 SUMMARY:Cruise to the Clotilda wreck site from Historic Blakeley

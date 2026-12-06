@@ -25,28 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_lagunas_adventures_with_santa_1205-2026-12-05@coastaleventures.com
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=America/Chicago:20261205T140000
-DTEND;TZID=America/Chicago:20261205T160000
-SUMMARY:Adventures with Santa at Laguna's Adventure Park
-LOCATION:Laguna's Adventure Park\, 460 Pensacola Beach Blvd\, Pensacola Bea
- ch\, FL 32561
-DESCRIPTION:Saturday 12/5 · 2:00 PM to 4:00 PM\n\nSanta visits Laguna's on
-  Pensacola Beach for an afternoon of laughs and photos. The $25 two hour A
- dventures with Santa Park Pass is required for entry and is offered at tha
- t price only on this day from 2:00 PM to 4:00 PM. Park activities come wit
- h the pass\, and food and drinks cost extra.\n\nPrice: from $25\n\nDetails
- : https://coastaleventures.com/events/ev-lagunas-adventures-with-santa-120
- 5.html
-URL:https://coastaleventures.com/events/ev-lagunas-adventures-with-santa-12
- 05.html
-CATEGORIES:Beach
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_lagunas_locals_day_1206-2026-12-06@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Locals Appreciation Day at Laguna's Adventure Park
@@ -65,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_pb_surfing_santa_parade_1206-2026-12-06@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20261206T140000
 DTEND;TZID=America/Chicago:20261206T150000
 SUMMARY:Surfing Santa Beach Parade on Pensacola Beach
@@ -85,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_nye_fireworks_1231-2026-12-31@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20261231T000000
 DTEND;TZID=America/Chicago:20261231T010000
 SUMMARY:New Year's Eve fireworks over Santa Rosa Sound at Navarre Beach
@@ -104,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_flora_bama_polar_bear_dip_0101-2027-01-01@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Flora-Bama Polar Bear Dip
@@ -123,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_juanas_penguin_plunge_n_paddle_0101-2027-01-01@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20270101T090000
 DTEND;TZID=America/Chicago:20270101T100000
 SUMMARY:18th Annual Penguin Plunge'n Paddle at Juana's
@@ -143,12 +123,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_pirate_plunge_0101-2027-01-01@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T130000
 SUMMARY:9th Annual Pirate Plunge at Navarre Beach
-LOCATION:Navarre Beach\, starting at Andy D's\, Navarre Beach\, FL 32566 (s
- tarting point at Andy D's)
+LOCATION:Navarre Beach\, starting at Andy D's\, 8649 Gulf Blvd\, Navarre\, 
+ FL 32566
 DESCRIPTION:Friday 1/1 · 12 PM\n\nPirates on the Panhandle\, a Florida non
  profit\, runs its 9th Annual Pirate Plunge into the Gulf at noon on New Ye
  ar's Day. Local officials are invited to take the plunge with everyone els
@@ -163,11 +143,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_polar_bear_plunge_pensacola_beach_0101-2027-01-01@coastaleventures.c
  om
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=America/Chicago:20270101T140000
 DTEND;TZID=America/Chicago:20270101T150000
 SUMMARY:Polar Bear Plunge at Pensacola Beach
-LOCATION:The Sound\, Pensacola Beach\, Pensacola Beach\, FL 32561
+LOCATION:The Sound\, Pensacola Beach\, 21 Via de Luna\, Pensacola Beach\, F
+ L 32561
 DESCRIPTION:Friday 1/1 · 2:00 PM\n\nPensacola Beach starts the New Year wi
  th a plunge into the Santa Rosa Sound at 2 PM on January 1. The Santa Rosa
   Island Authority calendar invites visitors to brave the cold and take a d
@@ -181,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_florabama_beach_run_warriors_0313-2027-03-13@coastaleventures.com
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Flora-Bama Beach Run for America's Warriors
