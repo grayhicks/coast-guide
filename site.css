@@ -1622,6 +1622,8 @@ section.band-cta.home-sec{padding:var(--s-6)}
 }
 
 .give{margin-top:var(--s-4)}
+
+[data-give-alt]{text-align:center}
 .give-cue{margin:0 0 10px;color:var(--ink-2);font-size:var(--fs-small)}
 
 .give-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}

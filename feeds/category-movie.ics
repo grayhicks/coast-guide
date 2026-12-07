@@ -25,49 +25,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_lagunas_holiday_movies_1206-2026-12-06@coastaleventures.com
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=America/Chicago:20261206T140000
-DTEND;TZID=America/Chicago:20261206T150000
-SUMMARY:Holiday movies on the big screen at Laguna's
-LOCATION:Laguna's Beach Bar + Grill\, 460 Pensacola Beach Blvd\, Pensacola 
- Beach\, FL 32561
-DESCRIPTION:Sundays 12/6\, 12/13 and 12/20 · 2:00 PM\n\nLaguna's shows a h
- oliday movie at 2:00 PM on three Sundays: The Polar Express (G) on Decembe
- r 6\, How the Grinch Stole Christmas (PG) on December 13 and Elf (PG) on D
- ecember 20. Hot chocolate\, popcorn and other snacks are for sale\, and ou
- tside food and drinks are not allowed.\n\nPrice: No published price\n\nDet
- ails: https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.h
- tml
-URL:https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_moes_daphne_december_movie_nights_1204-2026-12-06@coastaleventures.c
- om
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=America/Chicago:20261206T180000
-DTEND;TZID=America/Chicago:20261206T190000
-SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
-LOCATION:Moe's Original BBQ\, Daphne\, 6423 Bayfront Park Drive\, Daphne\, 
- AL 36526
-DESCRIPTION:Fridays 12/4\, 12/11 and 12/18 · 6:00 PM\n\nMoe's Original BBQ
-  in Daphne shows holiday movies outdoors on three December Fridays from 6:
- 00 to 8:00 PM. The lineup is How the Grinch Stole Christmas on 12/4\, The 
- Polar Express on 12/11 and A Christmas Story on 12/18. Popcorn is free.\n\
- nPrice: Free\n\nDetails: https://coastaleventures.com/events/ev-moes-daphn
- e-december-movie-nights-1204.html
-URL:https://coastaleventures.com/events/ev-moes-daphne-december-movie-night
- s-1204.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_suds_goonies_1202-2026-12-06@coastaleventures.com
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=America/Chicago:20261206T183000
-DTEND;TZID=America/Chicago:20261206T193000
+UID:ev_suds_goonies_1202-2026-12-07@coastaleventures.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261207T183000
+DTEND;TZID=America/Chicago:20261207T193000
 SUMMARY:The Goonies at Suds N Cinema
 LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, FL
   32548
@@ -85,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_crestview_library_cookie_polar_express_1209-2026-12-09@coastaleventu
  res.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Holiday cookie decorating and Polar Express movie night at the Cres
@@ -106,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_valparaiso_library_anime_club-2026-12-10@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261210T150000
 DTEND;TZID=America/Chicago:20261210T160000
 SUMMARY:Anime Club at the Valparaiso Library
@@ -124,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_gb_theater_thursday_grinch_1210-2026-12-10@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261210T150000
 DTEND;TZID=America/Chicago:20261210T160000
 SUMMARY:Theater Thursday: How the Grinch Stole Christmas at the Gulf Breeze
@@ -144,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_daphne_movie_night_in_the_park_1211-2026-12-11@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261211T160000
 DTEND;TZID=America/Chicago:20261211T200000
 SUMMARY:Movie Night in the Park in Daphne
@@ -162,8 +123,28 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_moes_daphne_december_movie_nights_1204-2026-12-11@coastaleventures.c
+ om
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261211T180000
+DTEND;TZID=America/Chicago:20261211T190000
+SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
+LOCATION:Moe's Original BBQ\, Daphne\, 6423 Bayfront Park Drive\, Daphne\, 
+ AL 36526
+DESCRIPTION:Fridays 12/4\, 12/11 and 12/18 · 6:00 PM\n\nMoe's Original BBQ
+  in Daphne shows holiday movies outdoors on three December Fridays from 6:
+ 00 to 8:00 PM. The lineup is How the Grinch Stole Christmas on 12/4\, The 
+ Polar Express on 12/11 and A Christmas Story on 12/18. Popcorn is free.\n\
+ nPrice: Free\n\nDetails: https://coastaleventures.com/events/ev-moes-daphn
+ e-december-movie-nights-1204.html
+URL:https://coastaleventures.com/events/ev-moes-daphne-december-movie-night
+ s-1204.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_wharf_jingle_bell_movie_bash_1212-2026-12-12@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261212T110000
 DTEND;TZID=America/Chicago:20261212T120000
 SUMMARY:Jingle Bell Movie Bash at Portside on Main
@@ -182,9 +163,28 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_lagunas_holiday_movies_1206-2026-12-13@coastaleventures.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261213T140000
+DTEND;TZID=America/Chicago:20261213T150000
+SUMMARY:Holiday movies on the big screen at Laguna's
+LOCATION:Laguna's Beach Bar + Grill\, 460 Pensacola Beach Blvd\, Pensacola 
+ Beach\, FL 32561
+DESCRIPTION:Sundays 12/6\, 12/13 and 12/20 · 2:00 PM\n\nLaguna's shows a h
+ oliday movie at 2:00 PM on three Sundays: The Polar Express (G) on Decembe
+ r 6\, How the Grinch Stole Christmas (PG) on December 13 and Elf (PG) on D
+ ecember 20. Hot chocolate\, popcorn and other snacks are for sale\, and ou
+ tside food and drinks are not allowed.\n\nPrice: No published price\n\nDet
+ ails: https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.h
+ tml
+URL:https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_valparaiso_library_polar_express_1214-2026-12-14@coastaleventures.co
  m
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261214T153000
 DTEND;TZID=America/Chicago:20261214T163000
 SUMMARY:The Polar Express movie with cookies and cocoa at the Valparaiso Li
@@ -202,7 +202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_throwback_deck_halls_1215-2026-12-15@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T170000
 SUMMARY:Throwback Movie Tuesday: Deck the Halls at Navarre Library
@@ -221,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_valparaiso_library_anime_club-2026-12-17@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261217T150000
 DTEND;TZID=America/Chicago:20261217T160000
 SUMMARY:Anime Club at the Valparaiso Library
@@ -239,7 +239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_niceville_library_polar_express_1217-2026-12-17@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261217T160000
 DTEND;TZID=America/Chicago:20261217T174500
 SUMMARY:Family Movie at the Niceville Library: The Polar Express
@@ -258,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_jay_winter_movie_night_santa_clause_1217-2026-12-17@coastaleventures
  .com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261217T160000
 DTEND;TZID=America/Chicago:20261217T170000
 SUMMARY:Winter Movie Night: The Santa Clause at the Jay Library
@@ -276,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_niceville_documentary_tudor_christmas_1217-2026-12-17@coastaleventur
  es.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261217T170000
 DTEND;TZID=America/Chicago:20261217T180000
 SUMMARY:Documentary of the Month: Lucy Worsley's 12 Days of Tudor Christmas
@@ -297,7 +297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_library_charlie_brown_movie_1218-2026-12-18@coastaleventures.
  com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261218T153000
 DTEND;TZID=America/Chicago:20261218T163000
 SUMMARY:Charlie Brown movie at the Loxley Public Library
@@ -314,7 +314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_destin_commons_movie_home_alone_1218-2026-12-18@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261218T173000
 DTEND;TZID=America/Chicago:20261218T183000
 SUMMARY:Movie Night: Elf at Destin Commons
@@ -331,9 +331,48 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_moes_daphne_december_movie_nights_1204-2026-12-18@coastaleventures.c
+ om
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261218T180000
+DTEND;TZID=America/Chicago:20261218T190000
+SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
+LOCATION:Moe's Original BBQ\, Daphne\, 6423 Bayfront Park Drive\, Daphne\, 
+ AL 36526
+DESCRIPTION:Fridays 12/4\, 12/11 and 12/18 · 6:00 PM\n\nMoe's Original BBQ
+  in Daphne shows holiday movies outdoors on three December Fridays from 6:
+ 00 to 8:00 PM. The lineup is How the Grinch Stole Christmas on 12/4\, The 
+ Polar Express on 12/11 and A Christmas Story on 12/18. Popcorn is free.\n\
+ nPrice: Free\n\nDetails: https://coastaleventures.com/events/ev-moes-daphn
+ e-december-movie-nights-1204.html
+URL:https://coastaleventures.com/events/ev-moes-daphne-december-movie-night
+ s-1204.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261220T140000
+DTEND;TZID=America/Chicago:20261220T150000
+SUMMARY:Holiday movies on the big screen at Laguna's
+LOCATION:Laguna's Beach Bar + Grill\, 460 Pensacola Beach Blvd\, Pensacola 
+ Beach\, FL 32561
+DESCRIPTION:Sundays 12/6\, 12/13 and 12/20 · 2:00 PM\n\nLaguna's shows a h
+ oliday movie at 2:00 PM on three Sundays: The Polar Express (G) on Decembe
+ r 6\, How the Grinch Stole Christmas (PG) on December 13 and Elf (PG) on D
+ ecember 20. Hot chocolate\, popcorn and other snacks are for sale\, and ou
+ tside food and drinks are not allowed.\n\nPrice: No published price\n\nDet
+ ails: https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.h
+ tml
+URL:https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -349,26 +388,9 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261230
-SUMMARY:Movie Night at Milton Library
-LOCATION:Milton Library\, 5541 Alabama Street\, Milton\, FL 32570
-DESCRIPTION:Tuesday 12/22 · 4:00 PM to 6:00 PM · Tuesday 12/29 · 4:00 PM
-  to 6:00 PM\n\nThe Milton Library shows a movie at 4:00 PM on two Tuesdays
-  at the end of December\, and the Friends of the Milton Library provide re
- freshments. The county page does not name either film. The window on the c
- alendar runs from 4:00 PM to 6:00 PM.\n\nPrice: No published price\n\nDeta
- ils: https://coastaleventures.com/events/ev-milton-movie-night-1222.html
-URL:https://coastaleventures.com/events/ev-milton-movie-night-1222.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -388,8 +410,42 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261222T160000
+DTEND;TZID=America/Chicago:20261222T170000
+SUMMARY:Movie Night at Milton Library
+LOCATION:Milton Library\, 5541 Alabama Street\, Milton\, FL 32570
+DESCRIPTION:Tuesday 12/22 · 4:00 PM to 6:00 PM · Tuesday 12/29 · 4:00 PM
+  to 6:00 PM\n\nThe Milton Library shows a movie at 4:00 PM on two Tuesdays
+  at the end of December\, and the Friends of the Milton Library provide re
+ freshments. The county page does not name either film. The window on the c
+ alendar runs from 4:00 PM to 6:00 PM.\n\nPrice: No published price\n\nDeta
+ ils: https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+URL:https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261229T160000
+DTEND;TZID=America/Chicago:20261229T170000
+SUMMARY:Movie Night at Milton Library
+LOCATION:Milton Library\, 5541 Alabama Street\, Milton\, FL 32570
+DESCRIPTION:Tuesday 12/22 · 4:00 PM to 6:00 PM · Tuesday 12/29 · 4:00 PM
+  to 6:00 PM\n\nThe Milton Library shows a movie at 4:00 PM on two Tuesdays
+  at the end of December\, and the Friends of the Milton Library provide re
+ freshments. The county page does not name either film. The window on the c
+ alendar runs from 4:00 PM to 6:00 PM.\n\nPrice: No published price\n\nDeta
+ ils: https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+URL:https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library

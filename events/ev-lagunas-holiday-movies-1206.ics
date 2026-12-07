@@ -5,10 +5,29 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Holiday movies on the big screen at Laguna's
 BEGIN:VEVENT
-UID:ev_lagunas_holiday_movies_1206-2026-12-06@coast-guide
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261221
+UID:ev_lagunas_holiday_movies_1206-2026-12-13@coast-guide
+DTSTAMP:20261213T000000Z
+DTSTART:20261213T140000
+DTEND:20261213T160000
+SUMMARY:Holiday movies on the big screen at Laguna's
+DESCRIPTION:Laguna's shows a holiday movie at 2:00 PM on three Sundays: Th
+ e Polar Express (G) on December 6\, How the Grinch Stole Christmas (PG) o
+ n December 13 and Elf (PG) on December 20. Hot chocolate\, popcorn and ot
+ her snacks are for sale\, and outside food and drinks are not allowed.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Pensac
+ ola Beach & Perdido\nTimes: Sundays 12/6\, 12/13 and 12/20 · 2:00 PM\nCh
+ ecked against the venue's own page on 2026-12-02\nhttps://coastaleventure
+ s.com/events/ev-lagunas-holiday-movies-1206.html
+LOCATION:Laguna's Beach Bar + Grill\, 460 Pensacola Beach Blvd\, Pensacola
+  Beach\, FL 32561
+URL:https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lagunas_holiday_movies_1206-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T140000
+DTEND:20261220T160000
 SUMMARY:Holiday movies on the big screen at Laguna's
 DESCRIPTION:Laguna's shows a holiday movie at 2:00 PM on three Sundays: Th
  e Polar Express (G) on December 6\, How the Grinch Stole Christmas (PG) o
