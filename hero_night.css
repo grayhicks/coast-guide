@@ -562,7 +562,7 @@ html:not(.hk_mo) .sunb::after { content: none; }
 .d2bw { position: absolute; inset: 0px; z-index: 0; pointer-events: none; }
 .d2b { position: absolute; opacity: 0; will-change: opacity; transform: scale(0.7); transform-origin: 50% 100%; animation: hk_d2b var(--d2dur) linear var(--d2del,0s) forwards; }
 .dp_ring { transform-origin: 50% 50%; animation: hk_dpring var(--d2dur,6s) ease-out var(--d2del,0s) forwards; }
-@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .flyby, html:not(.hk_mo) .hk .grain, html:not(.hk_mo) .hk .baw, html:not(.hk_mo) .hk .gullw, html:not(.hk_mo) .hk .ccrab, html:not(.hk_mo) .hk .snote, html:not(.hk_mo) .hk .hpel, html:not(.hk_mo) .hk .fwx, html:not(.hk_mo) .hk .aspl, html:not(.hk_mo) .hk .asplg, html:not(.hk_mo) .hk .adaubg, html:not(.hk_mo) .hk .adripg, html:not(.hk_mo) .hk .rheart, html:not(.hk_mo) .hk .lspk, html:not(.hk_mo) .hk .dnm_bok, html:not(.hk_mo) .hk .tdust, html:not(.hk_mo) .hk .fly, html:not(.hk_mo) .hk .skbwrap, html:not(.hk_mo) .hk .pipw, html:not(.hk_mo) .hk .dnx_rolled, html:not(.hk_mo) .hk .trtw, html:not(.hk_mo) .hk .htchw, html:not(.hk_mo) .hk .kitew, html:not(.hk_mo) .hk .rplfield, html:not(.hk_mo) .hk .hcw, html:not(.hk_mo) .hk .tgw, html:not(.hk_mo) .hk .d2bw, html:not(.hk_mo) .hk .pelw, html:not(.hk_mo) .hk .dcw, html:not(.hk_mo) .hk .hkop, html:not(.hk_mo) .hk .dwgiant, html:not(.hk_mo) .hk .dwpod, html:not(.hk_mo) .hk .dwglow, html:not(.hk_mo) .hk .hboat, html:not(.hk_mo) .hk .dnote, html:not(.hk_mo) .hk .dbloom, html:not(.hk_mo) .hk .rmote, html:not(.hk_mo) .hk .rsmokew .hk .supw, html:not(.hk_mo) .hk .fld, html:not(.hk_mo) .hk .crbw, html:not(.hk_mo) .hk .crbh, html:not(.hk_mo) .hk .htchf, html:not(.hk_mo) .hk .lx_rock, html:not(.hk_mo) .hk .lx_dig, html:not(.hk_mo) .hk .mstrip, html:not(.hk_mo) .hk .mbeam, html:not(.hk_mo) .hk .cm_cone, html:not(.hk_mo) .hk .cm_pool, html:not(.hk_mo) .hk .romacc .racc_wash, html:not(.hk_mo) .hk .em_fly, html:not(.hk_mo) .hk .cs_shoot, html:not(.hk_mo) .hk .cs_neb, html:not(.hk_mo) .hk .brd, html:not(.hk_mo) .hk .mthrow, html:not(.hk_mo) .hk .mgrain, html:not(.hk_mo) .hk .bawrap, html:not(.hk_mo) .hk .popf, html:not(.hk_mo) .hk .rm_bulb, html:not(.hk_mo) .hk .rm_bg, html:not(.hk_mo) .hk .rflg, html:not(.hk_mo) .hk .cm_laugh, html:not(.hk_mo) .hk .cm_cable, html:not(.hk_mo) .hk .adrip, html:not(.hk_mo) .hk .adripg, html:not(.hk_mo) .hk .lsc_cur, html:not(.hk_mo) .hk .swash, html:not(.hk_mo) .hk .swash_lip, html:not(.hk_mo) .hk .backwash, html:not(.hk_mo) .hk .vwkw, html:not(.hk_mo) .hk .vwk, html:not(.hk_mo) .hk .fprt, html:not(.hk_mo) .hk .swl_crest { display: none !important; }}
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .flyby, html:not(.hk_mo) .hk .grain, html:not(.hk_mo) .hk .baw, html:not(.hk_mo) .hk .gullw, html:not(.hk_mo) .hk .ccrab, html:not(.hk_mo) .hk .snote, html:not(.hk_mo) .hk .hpel, html:not(.hk_mo) .hk .fwx, html:not(.hk_mo) .hk .aspl, html:not(.hk_mo) .hk .asplg, html:not(.hk_mo) .hk .adaubg, html:not(.hk_mo) .hk .adripg, html:not(.hk_mo) .hk .rheart, html:not(.hk_mo) .hk .lspk, html:not(.hk_mo) .hk .dnm_bok, html:not(.hk_mo) .hk .tdust, html:not(.hk_mo) .hk .fly, html:not(.hk_mo) .hk .skbwrap, html:not(.hk_mo) .hk .pipw, html:not(.hk_mo) .hk .dnx_rolled, html:not(.hk_mo) .hk .trtw, html:not(.hk_mo) .hk .htchw, html:not(.hk_mo) .hk .kitew, html:not(.hk_mo) .hk .rplfield, html:not(.hk_mo) .hk .hcw, html:not(.hk_mo) .hk .tgw, html:not(.hk_mo) .hk .d2bw, html:not(.hk_mo) .hk .pelw, html:not(.hk_mo) .hk .dcw, html:not(.hk_mo) .hk .hkop, html:not(.hk_mo) .hk .dwgiant, html:not(.hk_mo) .hk .dwpod, html:not(.hk_mo) .hk .dwglow, html:not(.hk_mo) .hk .hboat, html:not(.hk_mo) .hk .dnotes .dnote, html:not(.hk_mo) .hk .dbloom, html:not(.hk_mo) .hk .rmote, html:not(.hk_mo) .hk .rsmokew .hk .supw, html:not(.hk_mo) .hk .fld, html:not(.hk_mo) .hk .crbw, html:not(.hk_mo) .hk .crbh, html:not(.hk_mo) .hk .htchf, html:not(.hk_mo) .hk .lx_rock, html:not(.hk_mo) .hk .lx_dig, html:not(.hk_mo) .hk .mstrip, html:not(.hk_mo) .hk .mbeam, html:not(.hk_mo) .hk .cm_cone, html:not(.hk_mo) .hk .cm_pool, html:not(.hk_mo) .hk .romacc .racc_wash, html:not(.hk_mo) .hk .em_fly, html:not(.hk_mo) .hk .cs_shoot, html:not(.hk_mo) .hk .cs_neb, html:not(.hk_mo) .hk .brd, html:not(.hk_mo) .hk .mthrow, html:not(.hk_mo) .hk .mgrain, html:not(.hk_mo) .hk .bawrap, html:not(.hk_mo) .hk .popf, html:not(.hk_mo) .hk .rm_bulb, html:not(.hk_mo) .hk .rm_bg, html:not(.hk_mo) .hk .rflg, html:not(.hk_mo) .hk .cm_laugh, html:not(.hk_mo) .hk .cm_cable, html:not(.hk_mo) .hk .adrip, html:not(.hk_mo) .hk .adripg, html:not(.hk_mo) .hk .lsc_cur, html:not(.hk_mo) .hk .swash, html:not(.hk_mo) .hk .swash_lip, html:not(.hk_mo) .hk .backwash, html:not(.hk_mo) .hk .vwkw, html:not(.hk_mo) .hk .vwk, html:not(.hk_mo) .hk .fprt, html:not(.hk_mo) .hk .swl_crest { display: none !important; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .swg, html:not(.hk_mo) .hk .sw_heave { animation: auto ease 0s 1 normal none running none !important; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .swl_body { animation: auto ease 0s 1 normal none running none !important; opacity: 0.4 !important; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk .gl { opacity: 0.35; transform: scaleX(1); }}
@@ -889,6 +889,86 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar .hk_mine { 
 .dnx_rule i { flex: 1 1 0%; height: 1px; background: linear-gradient(90deg, rgba(232, 199, 123, 0.22), rgba(232, 199, 123, 0.7)); }
 .dnx_rule i:last-child { background: linear-gradient(90deg, rgba(232, 199, 123, 0.7), rgba(232, 199, 123, 0.22)); }
 .dnx_rule b { color: rgb(232, 199, 123); font-size: var(--dn-t1); line-height: 1; text-shadow: rgba(232, 199, 123, 0.55) 0px 0px 8px; }
+.dnx_orn { display: block; overflow: visible; --gcream: #FFFCF0; --ghi: #F6DE8A; --gmid: #D4AE4C; --gbase: #B8923A; --glo: #8A6420; --gedge: #8F6A25; --gdeep: #5A3A10; --glow: #F8D57E; --jul: #E6DEFB; --jur: #A893E6; --jll: #C9B9F0; --jlr: #4B3A94; --ju1: #FFFFFF; --ju2: #F5F1FF; --jr1: #C9B9F0; --jr2: #8F78D8; --jl1: #E6DEFB; --jl2: #A893E6; --jd1: #6A56B4; --jd2: #382A78; --jt0: #FFFFFF; --jt1: #F2EEFF; --jt2: #D9CEF6; --jdim: #2A1D4A; --rt: #E86A9E; --rhi: #FFFFFF; --rlo: #6E1846; --rmid: #FFD0E2; --rdk: #B8336A; --rtab: #F47AA6; --p0: #FFF1E6; --p1: #F6CDB4; --p2: #E8B08A; --p3: #C98A68; --p4: #9A5C40; --pedge: #8A4E34; --w1: #A8457A; --w2: #641C40; --wtop: #C06493; --wline: #FFD9EA; --tw: #FFE7A0; --bowl: .12; --glow-o: .7; }
+.hk.hk_day .dnx .dnx_orn { --gcream: #FFF6D8; --ghi: #EBCB73; --gmid: #C9962E; --gbase: #B8862A; --glo: #7A5518; --gedge: #7A5518; --gdeep: #5A3A10; --glow: #FFF1C4; --jul: #FFD6E6; --jur: #D0618F; --jll: #E99ABB; --jlr: #6E1F45; --ju1: #FFFFFF; --ju2: #FFEAF2; --jr1: #E99ABB; --jr2: #B8447A; --jl1: #FFD6E6; --jl2: #D0618F; --jd1: #8E2C58; --jd2: #521634; --jt0: #FFF0F5; --jt1: #FFD6E6; --jt2: #F0A8C4; --jdim: #3A0F26; --rt: #E86A9E; --rhi: #FFFFFF; --rlo: #6E1846; --rmid: #FFD0E2; --rdk: #B8336A; --rtab: #F47AA6; --p0: #F6D5C4; --p1: #E9B7A2; --p2: #D0917A; --p3: #B8735D; --p4: #874838; --pedge: #7A4A2E; --w1: #8C3662; --w2: #5A1A3A; --wtop: #A8507E; --wline: #F6C2D8; --tw: #B8862B; --bowl: .1; --glow-o: .4; }
+.dnx_orn_heart { --ghi: #FFF3C4; --gmid: #E3B94F; --gbase: #C29432; --glo: #9C6E1C; }
+.dnx_orn_clink { --gmid: #C9A54A; }
+.hk.hk_day .dnx .dnx_orn_jewel { --ghi: #E2C068; --gmid: #B8862A; --gbase: #A0741E; --glo: #7A5412; }
+.hk.hk_day .dnx .dnx_orn_heart { --gedge: #6B4A16; --gcream: #FFF3C4; --ghi: #E8C46A; --gmid: #CFA447; --gbase: #B8862E; --glo: #7A5418; }
+.hk.hk_day .dnx .dnx_orn_clink { --gmid: #8A6418; --glo: #5E420E; --ghi: #C9A24A; }
+.dnx_orn .dno_f_ghi { fill: var(--ghi); }
+.dnx_orn .dno_f_gmid { fill: var(--gmid); }
+.dnx_orn .dno_f_gbase { fill: var(--gbase); }
+.dnx_orn .dno_f_glo { fill: var(--glo); }
+.dnx_orn .dno_f_jul { fill: var(--jul); }
+.dnx_orn .dno_f_jur { fill: var(--jur); }
+.dnx_orn .dno_f_jll { fill: var(--jll); }
+.dnx_orn .dno_f_jlr { fill: var(--jlr); }
+.dnx_orn .dno_f_ju1 { fill: var(--ju1); }
+.dnx_orn .dno_f_ju2 { fill: var(--ju2); }
+.dnx_orn .dno_f_jr1 { fill: var(--jr1); }
+.dnx_orn .dno_f_jr2 { fill: var(--jr2); }
+.dnx_orn .dno_f_jl1 { fill: var(--jl1); }
+.dnx_orn .dno_f_jl2 { fill: var(--jl2); }
+.dnx_orn .dno_f_jd1 { fill: var(--jd1); }
+.dnx_orn .dno_f_jd2 { fill: var(--jd2); }
+.dnx_orn .dno_f_jdim { fill: var(--jdim); }
+.dnx_orn .dno_f_gcream { fill: var(--gcream); }
+.dnx_orn .dno_f_rt { fill: var(--rt); }
+.dnx_orn .dno_f_rdk { fill: var(--rdk); }
+.dnx_orn .dno_f_rlo { fill: var(--rlo); }
+.dnx_orn .dno_f_rmid { fill: var(--rmid); }
+.dnx_orn .dno_f_rhi { fill: var(--rhi); }
+.dnx_orn .dno_f_rtab { fill: var(--rtab); }
+.dnx_orn .dno_f_pedge { fill: var(--pedge); }
+.dnx_orn .dno_f_p0 { fill: var(--p0); }
+.dnx_orn .dno_f_gedge { fill: var(--gedge); }
+.dnx_orn .dno_f_wtop { fill: var(--wtop); }
+.dnx_orn .dno_f_tw { fill: var(--tw); }
+.dnx_orn .dno_k_gcream { stroke: var(--gcream); }
+.dnx_orn .dno_k_gdeep { stroke: var(--gdeep); }
+.dnx_orn .dno_k_ghi { stroke: var(--ghi); }
+.dnx_orn .dno_k_pedge { stroke: var(--pedge); }
+.dnx_orn .dno_k_gedge { stroke: var(--gedge); }
+.dnx_orn .dno_k_wline { stroke: var(--wline); }
+.dnx_orn .dno_k_glo { stroke: var(--glo); }
+.dnx_orn .dno_k_gmid { stroke: var(--gmid); }
+.dnx_orn .dno_c_glow { stop-color: var(--glow); }
+.dnx_orn .dno_c_jt0 { stop-color: var(--jt0); }
+.dnx_orn .dno_c_jt1 { stop-color: var(--jt1); }
+.dnx_orn .dno_c_jt2 { stop-color: var(--jt2); }
+.dnx_orn .dno_c_gcream { stop-color: var(--gcream); }
+.dnx_orn .dno_c_ghi { stop-color: var(--ghi); }
+.dnx_orn .dno_c_gmid { stop-color: var(--gmid); }
+.dnx_orn .dno_c_gbase { stop-color: var(--gbase); }
+.dnx_orn .dno_c_glo { stop-color: var(--glo); }
+.dnx_orn .dno_c_p0 { stop-color: var(--p0); }
+.dnx_orn .dno_c_p1 { stop-color: var(--p1); }
+.dnx_orn .dno_c_p2 { stop-color: var(--p2); }
+.dnx_orn .dno_c_p3 { stop-color: var(--p3); }
+.dnx_orn .dno_c_p4 { stop-color: var(--p4); }
+.dnx_orn .dno_c_w1 { stop-color: var(--w1); }
+.dnx_orn .dno_c_w2 { stop-color: var(--w2); }
+.dnx_orn .dno_bowl { fill: rgb(255, 255, 255); opacity: var(--bowl); }
+.dnx_orn .dno_tw { fill: var(--tw); transform-box: fill-box; transform-origin: 50% 50%; transform: scale(0); opacity: 0; }
+.dnx_orn .dno_hedge { stroke-width: 0; stroke-linejoin: round; }
+.hk.hk_day .dnx .dnx_orn .dno_hedge { stroke-width: 1.2px; }
+.dnx_orn .dno_glint { opacity: 0; }
+.dnx_orn .dno_glow { opacity: var(--glow-o); }
+.dnx_orn .dno_gl { transform-origin: 0px 0px; }
+.dnx_orn .dno_glL { transform: rotate(10deg); }
+.dnx_orn .dno_glR { transform: rotate(-10deg); }
+.dnx_orn .dno_spark { transform-box: fill-box; transform-origin: 50% 50%; transform: scale(0.78); opacity: 1; }
+.dnx_ghrule b { font-size: 11px; height: 8px; display: flex; align-items: center; justify-content: center; }
+.dnx_ghrule .dnx_orn { position: relative; top: -1.75px; }
+.dnx_ghrule .dnx_orn_clink { top: -2px; }
+.dnx .dnx_ghrule { padding-top: 10px; margin-bottom: 14.5px; }
+.dnx .dnx_ghrule:has(.dnx_orn_clink) { padding-top: 13.25px; margin-bottom: 17.25px; }
+.dnx .dnx_rule { margin-top: 4.5px; }
+.dnx .dnx_rule:not(:has(.dnx_orn_clink)) + .dnx_evline { margin-top: calc(var(--dn-x) - .5px); }
+.dnx .dnx_rule:has(.dnx_orn_clink) { margin-top: 5.5px; }
+@media (max-width: 359px){.dnx .dnx_rule.dnx_rule { margin-top: 4px; }}
+@media (max-width: 359px){.dnx .dnx_rule.dnx_rule:has(.dnx_orn_clink) { margin-top: 5px; }}
 .dnx_evline { position: relative; z-index: 2; display: flex; align-items: center; gap: var(--dn-u); margin: var(--dn-x) 0 0; }
 .dnx_evline button { flex: 0 0 auto; font-size: var(--dn-t3); }
 .dnmoon { display: block; }
@@ -1355,7 +1435,7 @@ button.dnx_tag { margin: 0px; font-family: inherit; }
 .dnx_ghrule { position: relative; z-index: 2; display: flex; align-items: center; gap: 8px; margin: 0px 2px 10px; }
 .dnx_ghrule i { flex: 1 1 0%; height: 1px; background: linear-gradient(90deg, transparent, rgba(232, 199, 123, 0.5)); }
 .dnx_ghrule i:last-child { background: linear-gradient(90deg, rgba(232, 199, 123, 0.5), transparent); }
-.dnx_ghrule b { color: rgb(201, 164, 78); font-size: 8px; line-height: 1; }
+.dnx_ghrule b { color: rgb(201, 164, 78); line-height: 1; }
 .dnx_tag.home { color: rgb(234, 213, 154); border-color: rgba(201, 164, 78, 0.45); background: rgba(232, 199, 123, 0.08); }
 .dnx_tag.tap { position: relative; cursor: pointer; font-family: inherit; -webkit-tap-highlight-color: transparent; transition: background 0.16s, border-color 0.16s; }
 .dnx_tag.tap::before { content: ""; position: absolute; inset: -12px 0px; }
