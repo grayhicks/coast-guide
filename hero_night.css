@@ -351,8 +351,7 @@ html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk_sss_ov.on { background: rgba(3, 10, 18, 0.55); }
 .hk_sss_ov.on .hk_sss_sheet { opacity: 1; transform: none; }
 .hk_sea_day.on span { background: rgb(255, 249, 236); color: rgb(11, 26, 46); box-shadow: none; }
-.hk_sss_body .uvh_strip > .uvh_bar:not(.nx):first-of-type { margin-left: calc(var(--uvh0, 0) * (var(--uvw) + 2px)); }
-.hk_sss_body .uvh_strip > .uvh_bar:not(.nx) + .uvh_bar.nx { margin-left: calc((var(--uvs, 24) - var(--uvh0, 0) - var(--uvn, 24)) * (var(--uvw) + 2px) + 24px); }
+.hk_sss_body .uvh_strip > .uvh_bar:not(.nx) + .uvh_bar.nx { margin-left: calc(var(--uvgap, 0) * (var(--uvw) + 2px) + 24px); }
 .hk_keep_row.on b em { color: rgb(143, 240, 196); }
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_sss_btn, html:not(.hk_mo) .hk_sss_plate, html:not(.hk_mo) .hk_sss_ov, html:not(.hk_mo) .hk_sss_sheet, html:not(.hk_mo) .hk_sss_x, html:not(.hk_mo) .hk_sss_more { transition: none; }}
 .hk_pzflag.dim { opacity: 0.9; border-style: dashed; }
