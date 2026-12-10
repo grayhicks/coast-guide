@@ -25,50 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_crestview_library_cookie_polar_express_1209-2026-12-09@coastaleventu
- res.com
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Holiday cookie decorating and Polar Express movie night at the Cres
- tview Library
-LOCATION:Crestview Library\, 1445 Commerce Dr\, Crestview\, FL 32539
-DESCRIPTION:Wednesday 12/9 · 3:00 PM or 4:30 PM\n\nThe Crestview Library s
- hows The Polar Express twice on Wednesday\, December 9\, with cookie decor
- ating before each showing. The first session starts at 3:00 PM and the sec
- ond at 4:30 PM\, and the library asks families to wear festive pajamas and
-  bring blankets. Popcorn\, cookies and hot chocolate are provided\, and re
- gistration is required.\n\nPrice: No published price\n\nDetails: https://c
- oastaleventures.com/events/ev-crestview-library-cookie-polar-express-1209.
- html
-URL:https://coastaleventures.com/events/ev-crestview-library-cookie-polar-e
- xpress-1209.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_suds_meet_me_in_st_louis_1209-2026-12-09@coastaleventures.com
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T183000
-DTEND;TZID=America/Chicago:20261209T193000
-SUMMARY:Meet Me in St. Louis at Suds N Cinema\, December 9 to 12
-LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, FL
-  32548
-DESCRIPTION:Wednesday 12/9 to Saturday 12/12 · 6:30 PM nightly\n\nSuds N C
- inema shows the 1944 musical Meet Me in St. Louis four nights in a row\, s
- tarting at 6:30 PM. Judy Garland sings The Trolley Song and Have Yourself 
- a Merry Little Christmas\, and the film runs 1 hour and 53 minutes. Food a
- nd drinks from the full restaurant menu come to your seat during the movie
- .\n\nPrice: from $5\n\nDetails: https://coastaleventures.com/events/ev-sud
- s-meet-me-in-st-louis-1209.html
-URL:https://coastaleventures.com/events/ev-suds-meet-me-in-st-louis-1209.ht
- ml
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_valparaiso_library_anime_club-2026-12-10@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261210T150000
 DTEND;TZID=America/Chicago:20261210T160000
 SUMMARY:Anime Club at the Valparaiso Library
@@ -86,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_gb_theater_thursday_grinch_1210-2026-12-10@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261210T150000
 DTEND;TZID=America/Chicago:20261210T160000
 SUMMARY:Theater Thursday: How the Grinch Stole Christmas at the Gulf Breeze
@@ -107,7 +65,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_mpl_great_movie_adventure_hoppers_1210-2026-12-10@coastaleventures.c
  om
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261210T151500
 DTEND;TZID=America/Chicago:20261210T161500
 SUMMARY:Great Movie Adventure: Hoppers at the Toulminville Library
@@ -125,8 +83,28 @@ CATEGORIES:Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_suds_meet_me_in_st_louis_1209-2026-12-10@coastaleventures.com
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Chicago:20261210T183000
+DTEND;TZID=America/Chicago:20261210T193000
+SUMMARY:Meet Me in St. Louis at Suds N Cinema\, December 9 to 12
+LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, FL
+  32548
+DESCRIPTION:Wednesday 12/9 to Saturday 12/12 · 6:30 PM nightly\n\nSuds N C
+ inema shows the 1944 musical Meet Me in St. Louis four nights in a row\, s
+ tarting at 6:30 PM. Judy Garland sings The Trolley Song and Have Yourself 
+ a Merry Little Christmas\, and the film runs 1 hour and 53 minutes. Food a
+ nd drinks from the full restaurant menu come to your seat during the movie
+ .\n\nPrice: from $5\n\nDetails: https://coastaleventures.com/events/ev-sud
+ s-meet-me-in-st-louis-1209.html
+URL:https://coastaleventures.com/events/ev-suds-meet-me-in-st-louis-1209.ht
+ ml
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_daphne_movie_night_in_the_park_1211-2026-12-11@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261211T160000
 DTEND;TZID=America/Chicago:20261211T200000
 SUMMARY:Movie Night in the Park in Daphne
@@ -146,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_moes_daphne_december_movie_nights_1204-2026-12-11@coastaleventures.c
  om
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T190000
 SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
@@ -165,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_wharf_jingle_bell_movie_bash_1212-2026-12-12@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261212T110000
 DTEND;TZID=America/Chicago:20261212T120000
 SUMMARY:Jingle Bell Movie Bash at Portside on Main
@@ -185,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lagunas_holiday_movies_1206-2026-12-13@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261213T140000
 DTEND;TZID=America/Chicago:20261213T150000
 SUMMARY:Holiday movies on the big screen at Laguna's
@@ -205,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_valparaiso_library_polar_express_1214-2026-12-14@coastaleventures.co
  m
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261214T153000
 DTEND;TZID=America/Chicago:20261214T163000
 SUMMARY:The Polar Express movie with cookies and cocoa at the Valparaiso Li
@@ -223,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_throwback_deck_halls_1215-2026-12-15@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T170000
 SUMMARY:Throwback Movie Tuesday: Deck the Halls at Navarre Library
@@ -242,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_valparaiso_library_anime_club-2026-12-17@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261217T150000
 DTEND;TZID=America/Chicago:20261217T160000
 SUMMARY:Anime Club at the Valparaiso Library
@@ -260,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_niceville_library_polar_express_1217-2026-12-17@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261217T160000
 DTEND;TZID=America/Chicago:20261217T174500
 SUMMARY:Family Movie at the Niceville Library: The Polar Express
@@ -279,7 +257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_jay_winter_movie_night_santa_clause_1217-2026-12-17@coastaleventures
  .com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261217T160000
 DTEND;TZID=America/Chicago:20261217T170000
 SUMMARY:Winter Movie Night: The Santa Clause at the Jay Library
@@ -297,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_niceville_documentary_tudor_christmas_1217-2026-12-17@coastaleventur
  es.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261217T170000
 DTEND;TZID=America/Chicago:20261217T180000
 SUMMARY:Documentary of the Month: Lucy Worsley's 12 Days of Tudor Christmas
@@ -318,7 +296,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_christmas_movie_night_on_the_trail_1218-2026-12-18@coastaleventures.
  com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas Movie Night on the Trail in Orange Beach
@@ -339,7 +317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_library_charlie_brown_movie_1218-2026-12-18@coastaleventures.
  com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261218T153000
 DTEND;TZID=America/Chicago:20261218T163000
 SUMMARY:Charlie Brown movie at the Loxley Public Library
@@ -356,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_destin_commons_movie_home_alone_1218-2026-12-18@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261218T173000
 DTEND;TZID=America/Chicago:20261218T183000
 SUMMARY:Movie Night: Elf at Destin Commons
@@ -375,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_moes_daphne_december_movie_nights_1204-2026-12-18@coastaleventures.c
  om
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T190000
 SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
@@ -394,7 +372,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1220-2026-12-20@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:It's a Wonderful Life on the big screen at the Crescent Theater
@@ -412,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261220T140000
 DTEND;TZID=America/Chicago:20261220T150000
 SUMMARY:Holiday movies on the big screen at Laguna's
@@ -432,7 +410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -450,7 +428,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -471,7 +449,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261222T160000
 DTEND;TZID=America/Chicago:20261222T170000
 SUMMARY:Movie Night at Milton Library
@@ -488,7 +466,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
@@ -506,7 +484,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
@@ -525,7 +503,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T170000
 SUMMARY:Movie Night at Milton Library
@@ -542,7 +520,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library

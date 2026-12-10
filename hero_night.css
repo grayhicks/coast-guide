@@ -4,6 +4,7 @@
 .hk3d.on { opacity: 1; }
 .hk3d.on { background: rgba(10, 16, 28, 0.55); }
 .hk3d.deep, .hk3d.deep.on { background: rgb(10, 16, 28); }
+html:not(:has(.hk.hk_day)) .hk3d.on:not(.deep) { background: rgba(10, 16, 28, 0.92); }
 .hk3d:not(.on) .hk3d_bar { visibility: hidden; }
 .hk3d_flk.dn { bottom: calc(92px + env(safe-area-inset-bottom,0px)); background: rgb(184, 52, 52); }
 .hk3d_flk.dn i { top: auto; bottom: 100%; margin: 0px 0px 6px; }
