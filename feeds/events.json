@@ -7,7 +7,7 @@
     "from": "2026-12-10",
     "to": "2027-04-09"
   },
-  "count": 3462,
+  "count": 3464,
   "note": "Event details are compiled from the venue or organizer pages named in each record's sources. Check the venue before you travel. Weather data elsewhere on the site is Open-Meteo, CC BY 4.0.",
   "events": [
     {
@@ -2335,6 +2335,36 @@
         }
       ],
       "checkedOn": "2026-12-09"
+    },
+    {
+      "id": "ev_gmg_pokemon_weekly_standard_tournament_1210-2026-12-10",
+      "title": "Weekly Pokémon Standard Tournament at GameMasters Guild (Thursdays)",
+      "date": "2026-12-10",
+      "endDate": null,
+      "startTime": "18:00",
+      "endTime": null,
+      "when": "Thursdays · 6:00 PM · registration from noon",
+      "venue": "GameMasters Guild",
+      "address": "743 Ashley Drive, Crestview, FL 32536",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "free",
+        "label": "Free"
+      },
+      "summary": "GameMasters Guild in Crestview runs a free weekly Pokémon standard tournament every Thursday. Registration is from noon to 5:45 PM and play starts at 6 PM. There are no prizes beyond the weekly League prize pack, and it is limited to 24 players across all age divisions.",
+      "url": "https://coastaleventures.com/events/ev-gmg-pokemon-weekly-standard-tournament-1210.html",
+      "sources": [
+        {
+          "note": "GameMasters Guild's Google Calendar feed: Pokémon weekly standard TCG tournament, Thursdays, registration 12:00 PM to 5:45 PM, starts 6:00 PM, \"Entry Fee: Free to play\", limited to 24 participants",
+          "url": "https://calendar.google.com/calendar/ical/gmgcrestview%40aol.com/public/basic.ics"
+        },
+        {
+          "note": "GameMasters Guild events page: \"Pokemon TCG on Thursdays and Saturdays\"",
+          "url": "https://gmgcrestview.com/events/"
+        }
+      ],
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "ev_fleet_feet_pensacola_free_run_club_1006-2026-12-10",
@@ -90745,6 +90775,36 @@
         }
       ],
       "checkedOn": "2026-12-09"
+    },
+    {
+      "id": "ev_gng_pokemon_league_cup_0227-2027-02-27",
+      "title": "Pokémon League Cup at Gamers N Geeks (Feb 27)",
+      "date": "2027-02-27",
+      "endDate": null,
+      "startTime": "13:00",
+      "endTime": null,
+      "when": "Saturday 2/27 · 1:00 PM",
+      "venue": "Gamers N Geeks",
+      "address": "5701 Moffett Rd Ste N, Mobile, AL 36618",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $25"
+      },
+      "summary": "Gamers N Geeks in Mobile hosts the Winter 2027 Season 2 Pokémon League Cup. Sign-ups start at noon and play starts at 1 PM. Entry is $25, the format is standard with Swiss rounds, best of 3, and a decklist is required. At least 4 players are needed for it to run, and all ages are welcome.",
+      "url": "https://coastaleventures.com/events/ev-gng-pokemon-league-cup-0227.html",
+      "sources": [
+        {
+          "note": "Calendar entry: \"Entry Fee: $25 Format: Standard, Swiss rounds Bo3 Sign-ups start at 12pm Event Starts at 1pm All Ages are welcome! *DECKLIST IS REQUIRED* *Minimum 4 players are required for the event to start.*\"",
+          "url": "https://tockify.com/gngmain/detail/1319/1803754800000"
+        },
+        {
+          "note": "Gamers N Geeks home page embeds this Tockify calendar (calendar id gngmain); phone 1-251-725-6640, address 5701 Moffett Rd, Ste N, Mobile, AL 36618",
+          "url": "https://gamersngeeks.com"
+        }
+      ],
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "ev_uwf_wbb_0227-2027-02-27",
