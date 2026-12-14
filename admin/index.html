@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Coastal Eventures Card Editor</title>
+  
+</head>
+<body>
+  <!-- 12/14 (J101): the repository comes from the bookmark (index.html?repo=<owner>/<name>), kept by this browser, and is
+       handed to the editor with CMS.init; config.yml names no account. -->
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script src="https://unpkg.com/@sveltia/cms@0.225.0/dist/sveltia-cms.js"></script>
+  <script>
+  (function () {
+    var repo = "";
+    try { var m = /[?&]repo=([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)(?:&|$)/.exec(location.search);
+      if (m) { localStorage.setItem("ce_admin_repo", m[1]); repo = m[1]; } else repo = localStorage.getItem("ce_admin_repo") || ""; } catch (e) {}
+    if (!repo) { document.body.insertAdjacentHTML("afterbegin", '<p style="margin:12px;padding:10px 12px;border-radius:10px;background:#fff3cd;color:#5c4400;font:600 15px system-ui">Open the card editor from its bookmark link: it names the repository it edits.</p>'); return; }
+    window.CMS.init({ config: { backend: { name: "github", repo: repo, branch: "main", commit_messages: { update: "Card editor: {{collection}} \u201c{{slug}}\u201d" } } } });
+  })();
+  </script>
+</body>
+</html>
