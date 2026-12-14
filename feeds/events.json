@@ -7,7 +7,7 @@
     "from": "2026-12-14",
     "to": "2027-04-13"
   },
-  "count": 3340,
+  "count": 3352,
   "note": "Event details are compiled from the venue or organizer pages named in each record's sources. Check the venue before you travel. Weather data elsewhere on the site is Open-Meteo, CC BY 4.0.",
   "events": [
     {
@@ -879,6 +879,10 @@
       "sources": [
         {
           "note": "Bamboo Willie's Christmas on the Boardwalk page, read for the Photos With Santa hours on 12/12, 12/13, 12/19 and 12/20",
+          "url": "https://bamboowillies.com/christmas-on-the-boardwalk"
+        },
+        {
+          "note": "Bamboo Willie's Christmas on the Boardwalk page, read 2026-12-14: December 19 and 20, \"Photos With Santa: 11:00 a.m. - 4:00 p.m.\"; the page's call button: \"This will trigger a call to 850-916-9888\"",
           "url": "https://bamboowillies.com/christmas-on-the-boardwalk"
         }
       ],
@@ -5603,6 +5607,32 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_genies_coffee_shop_candle_making_1216-2026-12-16",
+      "title": "Holiday Candle Making at Genie's Coffee Shop",
+      "date": "2026-12-16",
+      "endDate": null,
+      "startTime": "18:00",
+      "endTime": "19:30",
+      "when": "Wednesday 12/16 · 6:00 PM to 7:30 PM",
+      "venue": "Genie's Coffee Shop",
+      "address": "1922 Creighton Rd, Suite A, Pensacola, FL 32504",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $35"
+      },
+      "summary": "Grounds for Gathering hosts a beginner-friendly candle-making evening at Genie's Coffee Shop on Wednesday, December 16. The organizer's Eventbrite page says the $35 ticket covers everything for one 8 oz scented candle, step-by-step instruction and one free 12 oz drink (coffee, latte, hot chocolate or matcha). No experience is needed, and more drinks and pastries can be bought there.",
+      "url": "https://coastaleventures.com/events/ev-genies-coffee-shop-candle-making-1216.html",
+      "sources": [
+        {
+          "note": "Grounds for Gathering's own Eventbrite page (organizer Grounds for Gathering): \"Create your own holiday candle at Genie's Coffee Shop! ... your ticket includes everything needed to create your own 8 oz scented candle, step-by-step instruction, and your choice of one complimentary 12 oz hot beverage\"; Dec 16, 6:00 to 7:30 PM; 1922 Creighton Road #Suite A (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/holiday-candle-making-at-genies-coffee-shop-grounds-for-gathering-series-tickets-2005051188078"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_gulfclub_music_trivia_bamf_1007-2026-12-16",
       "title": "Music Trivia with BAMF Trivia at The Gulf Club",
       "date": "2026-12-16",
@@ -8219,6 +8249,40 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_arc_gateway_tree_of_lights_1217-2026-12-17",
+      "title": "Tree of Lights with The Arc Gateway",
+      "date": "2026-12-17",
+      "endDate": null,
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "when": "Thursday 12/17 · 6:00 PM to 7:00 PM",
+      "venue": "Museum Plaza (Pensacola Christmas Market)",
+      "address": "300 S Tarragona St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "free",
+        "label": "Free"
+      },
+      "summary": "The Arc Gateway brings its yearly Tree of Lights to the Pensacola Christmas Market on Thursday, December 17, from 6 to 7 PM. The hour has the tree lighting, tributes read aloud by a WEAR-TV 3 news anchor, and Christmas caroling by The Arc Gateway's clients, families and friends. It is free, and the market around it is free to walk into.",
+      "url": "https://coastaleventures.com/events/ev-arc-gateway-tree-of-lights-1217.html",
+      "sources": [
+        {
+          "note": "Pensacola Christmas Market events page, read 2026-12-14: \"Tree of Lights with The Arc Gateway\", Thu 17 Dec, \"6–7 PM\", \"Tree lighting, tributes & caroling\", \"Free\"; \"The Arc Gateway's annual Tree of Lights, presented by Molina Healthcare, comes to the market this year\"",
+          "url": "https://www.pensacolachristmasmarket.com/events"
+        },
+        {
+          "note": "Pensacola Christmas Market home page, read 2026-12-14: Mon to Thu December 14 to 17, 3 PM to 9 PM; entry to the market is free; 300 S Tarragona St, Pensacola, FL 32502",
+          "url": "https://www.pensacolachristmasmarket.com/"
+        },
+        {
+          "note": "The Arc Gateway's own site, read 2026-12-14: its TREE OF LIGHTS link goes to the tribute page",
+          "url": "https://www.arc-gateway.org/"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_fleet_feet_pensacola_free_run_club_1006-2026-12-17",
       "title": "Fleet Feet Pensacola Free Run Clubs",
       "date": "2026-12-17",
@@ -8797,6 +8861,44 @@
         }
       ],
       "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "ev_pensacola_comedy_club_weekend_stand_up_1218-2026-12-18",
+      "title": "Pensacola Comedy Club weekend stand-up",
+      "date": "2026-12-18",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "when": "Fri 12/18 8:00 PM · Sat 12/19 5:00 PM and 8:00 PM · Sun 12/20 6:00 PM",
+      "venue": "Pensacola Comedy Club",
+      "address": "506 W Belmont St, Pensacola, FL 32501",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $10"
+      },
+      "summary": "Pensacola Comedy Club in Belmont-DeVilliers runs stand-up built on audience suggestions, the Wheel of Comedy, hosted by Ryan Pfeiffer. Its own Eventbrite pages list Friday, December 18 at 8 PM, Saturday, December 19 at 5 PM and 8 PM, and Sunday, December 20 at 6 PM, with a $10 cover on every listing. Beer, wine and food are available, parking is free, and minors need a parent or legal guardian.",
+      "url": "https://coastaleventures.com/events/ev-pensacola-comedy-club-weekend-stand-up-1218.html",
+      "sources": [
+        {
+          "note": "Pensacola Comedy Club's own Eventbrite page, Friday Dec 18, 8:00 PM: \"The cover is just $10 ... Beer, wine and food available. There is free parking in the lot next to our theatre\"; under 18 with parent or legal guardian (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/pensacola-comedy-club-friday-night-funnies-hosted-by-ryan-pfeiffer-tickets-2004911306689"
+        },
+        {
+          "note": "Pensacola Comedy Club's own Eventbrite page, Saturday Dec 19, 8:00 PM: \"Join us every Saturday night at PENSACOLA COMEDY CLUB at 8 pm. The cover is just $10!\" (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/pensacola-comedy-club-saturday-night-stand-up-hosted-by-ryan-pfeiffer-tickets-2004910834276"
+        },
+        {
+          "note": "Pensacola Comedy Club's own Eventbrite page, Saturday Dec 19, 5:00 PM: \"Join us every Saturday at 5 pm! The cover is just $10!\" (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/pensacola-comedy-club-saturday-stand-up-early-edition-tickets-2004737344363"
+        },
+        {
+          "note": "Pensacola Comedy Club's own Eventbrite page, Sunday Dec 20, 6:00 PM: \"THE HURRICANE COOLER COMEDY SHOW ... starts at 6 pm, doors at 5:30 pm ... The cover is $10\" (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/pensacola-comedy-club-s-sunday-stand-up-the-hurricane-cooler-show-tickets-2003833428727"
+        }
+      ],
+      "checkedOn": "2026-12-14"
     },
     {
       "id": "ev_winterfest_grinch_photos_1204-2026-12-18",
@@ -10313,6 +10415,32 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_games_and_grub_kids_mario_kart_1218-2026-12-18",
+      "title": "Kids Mario Kart Tournament at Games and Grub",
+      "date": "2026-12-18",
+      "endDate": null,
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "when": "Friday 12/18 · 5:00 PM to 7:00 PM",
+      "venue": "Games and Grub",
+      "address": "1000 Gulf Beach Hwy, Pensacola, FL 32507",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "tba",
+        "label": "No published price"
+      },
+      "summary": "Games and Grub holds a Mario Kart tournament for kids ages 0 to 18 on Friday, December 18 at 5 PM, with age brackets to keep the racing fair. The winner takes home a Games and Grub gift card and a collectible mini Mario Kart. Tickets are sold through the shop's own Eventbrite page.",
+      "url": "https://coastaleventures.com/events/ev-games-and-grub-kids-mario-kart-1218.html",
+      "sources": [
+        {
+          "note": "Games and Grub's own Eventbrite page (organizer Games and Grub): \"Join us at Games and Grub on December 18th at 5 PM for an exciting Mario Kart Tournament for kids ages 0-18! ... age brackets available ... THE WINNER TAKES HOME: A Games and Grub Gift Card! A collectible Mini Mario Kart\" (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/mario-kart-tournament-for-kids-age-brackets-available-tickets-2005038437942"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_live_at_five_memorial_jam_1218-2026-12-18",
       "title": "Live at Five: the 2nd Annual Jacob Hall Memorial Jam",
       "date": "2026-12-18",
@@ -11222,6 +11350,32 @@
         {
           "note": "Fever's Candlelight listing for the city, read for the date and start time",
           "url": "https://feverup.com/en/pensacola/candlelight"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
+      "id": "ev_odd_colony_btb_comedy_1219-2026-12-19",
+      "title": "BTB Comedy year-end showcase at Odd Colony Brewing",
+      "date": "2026-12-19",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "when": "Saturday 12/19 · doors 7:30 PM, show 8:00 PM",
+      "venue": "Odd Colony Brewing Company",
+      "address": "260 N Palafox St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $10"
+      },
+      "summary": "BTB Comedy closes out the year with a stand-up showcase at Odd Colony Brewing Company on Saturday, December 19, featuring Jose Sanchez, Lamar Defore, Brice Jones and Jeremy Young. BTB Comedy's own Eventbrite page lists doors at 7:30 PM, a two-hour show and $10 tickets. The page invites you to grab a beer and says free parking is available.",
+      "url": "https://coastaleventures.com/events/ev-odd-colony-btb-comedy-1219.html",
+      "sources": [
+        {
+          "note": "BTB Comedy's own Eventbrite page (organizer BTB Comedy): \"We're closing out the year with a stacked BTB Comedy showcase at Old Colony Brewing Company! ... Jose Sanchez, Lamar Defore, Brice Jones, and Jeremy Young ... Saturday, December 19th Tickets are just $10\"; Doors at 7:30 PM; Odd Colony Brewing Company, 260 N Palafox st (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/comedy-at-odd-colony-tickets-2006612940321"
         }
       ],
       "checkedOn": "2026-12-14"
@@ -13275,6 +13429,32 @@
       "checkedOn": "2026-12-09"
     },
     {
+      "id": "ev_elea_jay_ugly_christmas_sweater_party_1219-2026-12-19",
+      "title": "Elea Jay Holiday Ugly Christmas Sweater Party",
+      "date": "2026-12-19",
+      "endDate": null,
+      "startTime": "14:00",
+      "endTime": "19:00",
+      "when": "Saturday 12/19 · 2:00 PM to 7:00 PM · doors 1:45 PM",
+      "venue": "Elea Jay Essentials",
+      "address": "315 W Garden St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "tba",
+        "label": "No published price"
+      },
+      "summary": "Elea Jay Essentials hosts a holiday pop-up on West Garden Street with an ugly Christmas sweater contest, music by Haley Morrissette, refreshments, holiday beverages and shopping with local businesses. A holiday photo keepsake is provided on site by D.J. Harris. The organizer's Eventbrite page lists all ages, doors at 1:45 PM and free parking.",
+      "url": "https://coastaleventures.com/events/ev-elea-jay-ugly-christmas-sweater-party-1219.html",
+      "sources": [
+        {
+          "note": "Elea Jay Essentials' own Eventbrite page (organizer Elea Jay Essentials): \"Sip, shop, and celebrate the holiday the Elea Jay Way! Ugly Christmas Sweater Contest, Music, Refreshments & more ... Music & Entertainment by Haley Morrissette\"; Dec 19, 2:00 to 7:00 PM; all ages; doors at 1:45 PM; 315 West Garden Street (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/the-elea-jay-holiday-ugly-christmas-sweater-party-tickets-2004271289380"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_gng_pokemon_league_challenge_1219-2026-12-19",
       "title": "Pokémon League Challenge at Gamers N Geeks (Dec 19)",
       "date": "2026-12-19",
@@ -13664,6 +13844,32 @@
         {
           "note": "Painting with a Twist Pensacola, event calendar",
           "url": "https://www.paintingwithatwist.com/studio/pensacola/calendar/"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
+      "id": "ev_do_the_crawl_ugly_sweater_pub_crawl_1219-2026-12-19",
+      "title": "Do The Ugly Sweater Pub Crawl in downtown Pensacola",
+      "date": "2026-12-19",
+      "endDate": null,
+      "startTime": "16:30",
+      "endTime": "21:00",
+      "when": "Saturday 12/19 · 4:30 PM to 9:00 PM",
+      "venue": "Perfect Plain Brewing Co. (listed location)",
+      "address": "50 E Garden St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "tba",
+        "label": "No published price"
+      },
+      "summary": "Do The Crawl's Ugly Sweater Pub Crawl runs through downtown Pensacola on Saturday, December 19, from 4:30 to 9 PM, with an express check-in, a best-dressed contest, social media challenges and digital geo charms to collect at the recommended stops. Do The Crawl's own Eventbrite page lists Perfect Plain Brewing Co. as the location, and says tickets are sold only online, none at the door. The ticket widget shows prices from about $19 to $24 with fees.",
+      "url": "https://coastaleventures.com/events/ev-do-the-crawl-ugly-sweater-pub-crawl-1219.html",
+      "sources": [
+        {
+          "note": "Do The Crawl's own Eventbrite page (organizer Do The Crawl): \"Do The Ugly Sweater Pub Crawl is coming to Downtown Pensacola ... Tickets are available exclusively through Eventbrite, or our website! No tickets sold at the door!\"; Dec 19, 4:30 to 9:00 PM; location Perfect Plain Brewing Co., 50 East Garden Street (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/do-the-ugly-sweater-pub-crawl-in-pensacola-tickets-1992177358106"
         }
       ],
       "checkedOn": "2026-12-14"
@@ -14979,6 +15185,36 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_wisteria_tavern_christmas_makers_market_1220-2026-12-20",
+      "title": "Wisteria Tavern Christmas Makers Market",
+      "date": "2026-12-20",
+      "endDate": null,
+      "startTime": "11:00",
+      "endTime": "15:00",
+      "when": "Sunday 12/20 · 11:00 AM to 3:00 PM",
+      "venue": "Wisteria Tavern",
+      "address": "3808 N 12th Ave, Pensacola, FL 32503",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "tba",
+        "label": "No published price"
+      },
+      "summary": "Wisteria Tavern holds a Christmas makers market on Sunday, December 20, from 11 AM to 3 PM, with local makers selling handmade gifts. The flyer lists live music, a food truck, hot spiked cocoa and fire pits, under the line Shop Local, Shop Handmade, Shop Small. Alcohol is served, and the tavern's page states no age limit.",
+      "url": "https://coastaleventures.com/events/ev-wisteria-tavern-christmas-makers-market-1220.html",
+      "sources": [
+        {
+          "note": "Wisteria Tavern's Facebook event page (screenshot of the page sent to us, read 2026-12-14): \"Wisteria Taverns Christmas Makers Market\", Sunday, December 20, 2026, 11 AM to 3 PM, public; flyer: Live music, Food truck, Hot spiked cocoa, Fire pits, Unique gifts, Shop Local, Shop Handmade, Shop Small",
+          "url": "https://www.facebook.com/search/events?q=Wisteria%20Taverns%20Christmas%20Makers%20Market"
+        },
+        {
+          "note": "Wisteria Tavern's own site, read 2026-12-14 for the address: \"3808 North 12th Avenue, Pensacola, FL\" (the event page's map line says 3809; the tavern's own site says 3808)",
+          "url": "https://www.wisteriatavern.com/"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_wharf_santa_photos_1113-2026-12-20",
       "title": "Photos with Santa at The Wharf",
       "date": "2026-12-20",
@@ -15654,6 +15890,32 @@
         {
           "note": "Winterfest Grinch tour page, read 12/14/2026 for the nights left (12/18 to 12/24) and their prices.",
           "url": "https://pensacolawinterfest.org/grinch-tour"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
+      "id": "ev_bike_pensacola_holiday_lights_ride_1220-2026-12-20",
+      "title": "Holiday Lights Small Group Ride with Bike Pensacola",
+      "date": "2026-12-20",
+      "endDate": null,
+      "startTime": "17:00",
+      "endTime": "18:30",
+      "when": "Sunday 12/20 · 5:00 PM to 6:30 PM",
+      "venue": "Odd Colony Brewing Company",
+      "address": "260 N Palafox St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $1"
+      },
+      "summary": "Bike Pensacola leads a slow \"party pace\" ride around downtown and historic neighborhoods to see holiday lights, ending with a trip down Palafox. The organizer's Eventbrite page lists Odd Colony Brewing Company as the location, caps the group at 20 and invites riders to wear reindeer antlers or decorate with lights. Registration is a donation of $1 or more, and every bike needs a front and rear light.",
+      "url": "https://coastaleventures.com/events/ev-bike-pensacola-holiday-lights-ride-1220.html",
+      "sources": [
+        {
+          "note": "Bike Pensacola's own Eventbrite page (organizer Bike Pensacola): \"We'll ride 'party pace' around downtown and historic neighborhoods to view holiday lights ... requires registration to limit the number of participants to 20 ... Tickets are available for a donation of $1 or more ... You must have a light on both the front and rear of your bicycle\"; Dec 20, 5:00 to 6:30 PM; Odd Colony Brewing Company (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/holiday-lights-small-group-ride-tickets-2006656284966"
         }
       ],
       "checkedOn": "2026-12-14"
@@ -25355,6 +25617,32 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_tipsy_scoop_ice_cream_cocktail_class_1226-2026-12-26",
+      "title": "Boozy Ice Cream Cocktail Making Class at Tipsy Scoop",
+      "date": "2026-12-26",
+      "endDate": null,
+      "startTime": "13:00",
+      "endTime": null,
+      "when": "Saturday 12/26 · 1:00 PM",
+      "venue": "Tipsy Scoop Pensacola",
+      "address": "194 N Palafox St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $65"
+      },
+      "summary": "Tipsy Scoop Barlour's own Eventbrite page lists a one-hour class on Saturday, December 26 at 1 PM, where you make two ice cream cocktails from its boozy ice creams, sorbets and candy toppings. The $65 ticket includes a keepsake Tipsy Scoop glass you decorate with acrylic paint pens and 15% off drinks and to-go pints during class. The page says valid ID showing 21 or older is required.",
+      "url": "https://coastaleventures.com/events/ev-tipsy-scoop-ice-cream-cocktail-class-1226.html",
+      "sources": [
+        {
+          "note": "Tipsy Scoop Pensacola's own Eventbrite page (organizer Tipsy Scoop Pensacola): \"Learn to make boozy ice cream cocktails at Tipsy Scoop Barlour in Pensacola ... Your $65 ticket includes: Making two ice cream cocktails. A keepsake Tipsy Scoop Barlour glass ... Must show valid ID 21+\"; Saturday, Dec 26, 1:00 to 2:00 PM; 194 North Palafox Street (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/boozy-ice-cream-cocktail-making-class-holiday-cheers-tickets-2005311076411"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_pwat_pensacola_kitten_flurries_family_paint_day_1226-2026-12-26",
       "title": "Kitten Flurries family paint day at Painting with a Twist Pensacola",
       "date": "2026-12-26",
@@ -31445,6 +31733,32 @@
       "checkedOn": "2026-12-14"
     },
     {
+      "id": "ev_hotel_margot_ski_club_nye_1231-2026-12-31",
+      "title": "Margot Ski Club New Year's Eve at Hotel Margot",
+      "date": "2026-12-31",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "when": "Thursday 12/31 · 9:00 PM to 12:30 AM",
+      "venue": "Hotel Margot",
+      "address": "200 N Palafox St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "tba",
+        "label": "No published price"
+      },
+      "summary": "Hotel Margot turns New Year's Eve into a vintage après-ski party called Margot Ski Club, with champagne, caviar, a live DJ, custom event merch and snowfall at midnight. The hotel's own Eventbrite page runs it from 9 PM to 12:30 AM on December 31, asks for your finest après-ski attire, and lists ages 21 and up. Passes come as Bunny Run or Black Diamond, and hotel guests can add a room with an access code.",
+      "url": "https://coastaleventures.com/events/ev-hotel-margot-ski-club-nye-1231.html",
+      "sources": [
+        {
+          "note": "Hotel Margot's own Eventbrite page (organizer Hotel Margot): \"NYE at Margot Ski Club. Champagne, caviar, a live DJ, custom event merch and snowfall at midnight ... Thursday, December 31, 2026 9:00 PM to 12:30 AM\"; Good to know: ages 21+; refunds up to 7 days before event (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/margot-ski-club-nye-party-tickets-2005981953021"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
       "id": "ev_pointe_new_years_eve_1231-2026-12-31",
       "title": "New Year's Eve at The Pointe, Gulf Breeze",
       "date": "2026-12-31",
@@ -33414,6 +33728,32 @@
         {
           "note": "Talk to the Moon Comedy Club FAQ, read for the 18+ age rule",
           "url": "https://www.talktothemooncomedyclub.com/faq"
+        }
+      ],
+      "checkedOn": "2026-12-14"
+    },
+    {
+      "id": "ev_seville_quarter_new_years_eve_1231-2026-12-31",
+      "title": "New Year's Eve at Seville Quarter",
+      "date": "2026-12-31",
+      "endDate": null,
+      "startTime": "19:00",
+      "endTime": null,
+      "when": "Thursday 12/31 · 7:00 PM",
+      "venue": "Seville Quarter",
+      "address": "130 E Government St, Pensacola, FL 32502",
+      "category": "event",
+      "categoryLabel": "Events and festivals",
+      "price": {
+        "kind": "priced",
+        "label": "from $100"
+      },
+      "summary": "Seville Quarter's own Eventbrite page lists its New Year's Eve Celebration on Thursday, December 31, starting at 7 PM and running about seven hours. The page promises live entertainment all night, party favors and a complimentary complex-wide champagne toast at midnight. It says you must be 21 or older to purchase. Entry comes with a membership package, a Regular card at $100 per person or a VIP card at $400 per person.",
+      "url": "https://coastaleventures.com/events/ev-seville-quarter-new-years-eve-1231.html",
+      "sources": [
+        {
+          "note": "Seville Quarter's own Eventbrite page (organizer Seville Quarter): \"Ring in the New Year at Seville Quarter on Thursday, December 31st starting at 7:00pm. MUST BE 21+ ... live entertainment all night long, party favors and complimentary complex-wide champagne toast at midnight ... Regular Membership Package ($100 per person) ... VIP Membership Package ($400 per person)\" (read 2026-12-14)",
+          "url": "https://www.eventbrite.com/e/2027-new-years-eve-celebration-at-seville-quarter-tickets-2005912801186"
         }
       ],
       "checkedOn": "2026-12-14"
