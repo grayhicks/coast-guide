@@ -327,6 +327,8 @@ html.gca_cold .bswash { opacity: 0; }
 html.hk_gd_cream .hk_sss_ic .sss_edge { stroke: rgb(255, 249, 236); }
 html.hk_gd_dark .hk_sss_ic .sss_edge { stroke: rgb(122, 100, 168); }
 .hk.hk .hero-date.hero-datebtn { min-height: 30px; top: 4.5px; min-width: var(--sss-dw); }
+.hk.hk .hero-datebtn.hk_toshare { padding-left: 4px; padding-right: 4px; }
+.hk.hk .hero-datebtn.hk_toshare::before { content: none; }
 .hk.hk .hk_sss_row { left: 0px; --sss-s: clamp(18px, calc((100vw - 215px - 4 * var(--sss-g)) / 5), 30px); }
 .hk.hk .hero.hero .hero-eyerain { left: 0px; }
 .hk.hk .hero-datebtn { padding-top: 5px; padding-bottom: 3px; }
@@ -3117,6 +3119,7 @@ html.hk_diag_nofilt .card, html.hk_diag_nofilt .card *, html.hk_diag_nofilt .dnx
 .hk.hk_day .dnx .dnseg { background: transparent; border: 1px solid rgba(156, 116, 38, 0.5); outline: rgba(156, 116, 38, 0.2) solid 1px; outline-offset: -4px; box-shadow: none; }
 .hk.hk_day .dnx .dnx_title .dnx_ttx { background-image: linear-gradient(102deg, rgb(110, 78, 18) 0%, rgb(140, 106, 30) 14%, rgb(176, 138, 58) 32%, rgb(210, 172, 88) 40%, rgb(184, 145, 62) 48%, rgb(156, 116, 38) 62%, rgb(140, 106, 30) 80%, rgb(94, 66, 14) 100%); }
 html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='24'%3E%3Cg stroke='%236E3A1E' stroke-opacity='.42' stroke-width='1.1' fill='none'%3E%3Cpath d='M0 .5h44M0 12.5h44'/%3E%3Cpath d='M11 0v12M33 0v12M0 12v12M22 12v12M44 12v12'/%3E%3C/g%3E%3C/svg%3E"); }
+.hk .card .hk_ph, .hk_ptph, .hk .hk_calthumb, .tcard .dnx_ph { container-type: size; }
 .hk .hk_calc.none:not(.past) { opacity: 0.6; }
 .hk .hk_calc.on { background: rgb(125, 211, 252); border-color: rgb(125, 211, 252); color: rgb(11, 26, 38); opacity: 1; }
 .hk.hk_day .hk_calc.on { background: rgb(28, 107, 181); border-color: rgb(28, 107, 181); color: rgb(255, 255, 255); }
@@ -3523,7 +3526,7 @@ html.hk_zoom .hero.hk_nhon { min-height: 420px; }
 .hk.hk.hk_gr_dark.hk_gr_dark .hk_info.dawn.hk_setroom .hk_setpages .hk_setpage.on { color: rgb(46, 36, 19); background: linear-gradient(rgb(231, 192, 103), rgb(210, 163, 63)); border-color: rgb(180, 144, 58); box-shadow: rgba(255, 241, 184, 0.5) 0px 0px 0px 1px inset; }
 .hk.hk_gr_dark .hk_info.dawn.hk_setroom .hk_setpage:not(.on) { border-color: rgba(227, 196, 113, 0.38); }
 .hk.hk_gr_dark .hk_info.dawn.hk_setroom .hk_setsec { border-bottom-color: transparent; background: radial-gradient(50% 100% at 50% 100%, rgba(231, 192, 103, 0.95) 0px, rgba(231, 192, 103, 0.9) 50%, rgba(231, 192, 103, 0) 100%) 50% 100% / 100% 3px no-repeat border-box border-box, linear-gradient(90deg, rgba(227, 196, 113, 0), rgba(227, 196, 113, 0.5) 16%, rgba(227, 196, 113, 0.5) 84%, rgba(227, 196, 113, 0)) 50% 100% / 100% 1px no-repeat border-box border-box; }
-.hk.hk_gr_dark .moremenu .mitem:not(.on) .mi { background: linear-gradient(rgb(59, 50, 31), rgb(31, 29, 26)); border-color: rgba(227, 196, 113, 0.58); box-shadow: rgba(255, 232, 176, 0.16) 0px 1px 0px inset; }
+.hk.hk_gr_dark .moremenu .mitem:not(.on) .mi { background: linear-gradient(rgb(38, 71, 107), rgb(23, 44, 69)); border-color: rgba(227, 196, 113, 0.58); box-shadow: rgba(255, 232, 176, 0.16) 0px 1px 0px inset; }
 .hk.hk_gr_dark .moremenu .mitem:not(.on):hover .mi { border-color: rgba(227, 196, 113, 0.82); }
 .hk.hk.hk.hk.hk.hk_cl_gold:not(.hk_sitecards) .card.card.card:not(.promo-card) :is(.blurb, .hourname, .hourtime, .ppline, .dnote, .dnote b, .opHrs) { color: rgb(243, 233, 210) !important; text-shadow: none !important; }
 .hk.hk.hk.hk.hk.hk_cl_gold:not(.hk_sitecards) .card.card.card:not(.promo-card) :is(.venue, .vloc, .venuetown, .venuesecondary, .plabel, .lanerow, .dcredit, .drow > span, .opbasis) { color: rgb(199, 188, 161) !important; }
@@ -3694,6 +3697,11 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 @media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
 @media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
 @media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
+.hk .hero [id$="_ad-night-ship"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(154.25px, 105.7px) scale(1.15) translate(-154.25px, -97.1px); }
+.hk .hero [id$="_ad-labels"] > text[x="120.6"][y="139.6"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(154.25px, 105.7px) scale(1.15) translate(-154.25px, -103.1px); }
+.hk .hero :is([id$="_ad-pier-sign"], [id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform-box: view-box; transform-origin: 0px 0px; transform: translate(384.7px, 139px) scale(1.3225) translate(-384.7px, -139px); }
+@media (max-width: 389px){.hk .hero :is([id$="_ad-pier-sign"], [id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform: translate(0px, 2.5px) translate(384.7px, 111.6px) scale(1.3225) translate(-384.7px, -111.6px); }}
+@media (max-width: 389px){.hk .hero :is([id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform: translate(0px, 2.5px); translate: calc(-195px + 50vw) calc(-53.04px + 13.6vw); }}
 .hk_xmg, .hk_xms { display: none; }
 html.hk_xmas .hero.hk_nhon > .hk_xms.hk_xms { display: none; }
 html.hk_xmas .hero.hk_nhon > .hk_xmg { --xm-hh: 298px; display: block; position: absolute; left: 50%; top: 38px; width: calc(var(--xm-hh) * .594); height: calc(var(--xm-hh) * .0936); margin-left: calc(var(--xm-hh) * -.297); z-index: 3; pointer-events: none; background: var(--xm-swag-day) 0 0/100% 100% no-repeat; }
