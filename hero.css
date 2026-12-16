@@ -3131,6 +3131,7 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 .hk_still .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-bob, html:not(.hk_mo) .hk_nhaldi .ga-drift, html:not(.hk_mo) .hk_nhaldi .ga-wing-n, html:not(.hk_mo) .hk_nhaldi .ga-wing-f, html:not(.hk_mo) .hk_nhaldi .ga-sway, html:not(.hk_mo) .hk_nhaldi .ga-glint-a, html:not(.hk_mo) .hk_nhaldi .ga-glint-b, html:not(.hk_mo) .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }}
+.hero.hk_nhon > .hk_obird { position: absolute; inset: 0px; z-index: 5; overflow: hidden; pointer-events: none; }
 .hero.hk_nhon .adcart { bottom: var(--nh-lane, 18px); }
 .hero.hk_nhon .adcart_art { transform: scale(calc(.62 * var(--nh-k, 1))); transform-origin: 0px 100%; }
 .hero.hk_nhon .hk_nh [id$="_ad-labels"] > text { transform-box: view-box; }
