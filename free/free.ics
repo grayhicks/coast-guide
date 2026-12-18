@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gulf Coast: free things
 BEGIN:VEVENT
-UID:ev_pensacola_christmas_market_1213-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
+UID:ev_pensacola_christmas_market_1213-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎄 Pensacola Christmas Market at Museum Plaza
 DESCRIPTION:A new European-style Christmas market opens at Museum Plaza in
@@ -26,9 +26,57 @@ URL:https://coastaleventures.com/events/ev-pensacola-christmas-market-1213
  .html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_foley_art_center_trim_a_tree_1113-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
+UID:ev_gallery_holidays-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T170000
+DTEND:20261218T210000
+SUMMARY:🎨 Gallery Night's Home for the Holidays
+DESCRIPTION:The December Gallery Night is the last of the year. Palafox is
+  closed off and dressed for Christmas\, with the galleries open late\, ca
+ rols in the street\, and food vendors down the block. It is the cheapest 
+ big holiday evening in the radius.\nPrice: Free\nArea: Pensacola\nTimes: 
+ Fri 12/18/2026 · 5-9 PM\nChecked against the venue's own page on 2026-12
+ -09\nhttps://coastaleventures.com/events/ev-gallery-holidays.html
+LOCATION:Palafox St\, Downtown\, S Palafox St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-gallery-holidays.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nl_sandshaker_live-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🎵 Weekend Live Music: Sandshaker Lounge
+DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
+ ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
+ t 25 minutes from the bridge.\nPrice: Free\nArea: Pensacola Beach & Perdi
+ do\nTimes: Every weekend · evenings\nChecked against the venue's own pag
+ e on 2026-12-14\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
+ tml
+LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\, 
+ FL 32561
+URL:https://coastaleventures.com/events/nl-sandshaker-live.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_decades_by_request_gulf_club_1002-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T200000
+DTEND:20261218T230000
+SUMMARY:🎵 The Decades by Request
+DESCRIPTION:DJ Matt mixes 80s\, 90s and 2000s hits with guests’ own requ
+ ests at The Gulf Club in Destin\, and dressing up is encouraged. It runs 
+ every Friday night through January 1 and is free to attend.\nPrice: Free\
+ nArea: Destin & Fort Walton\nTimes: Fridays · 8:00 PM to 11:00 PM\nCheck
+ ed against the venue's own page on 2026-12-14\nhttps://coastaleventures.c
+ om/events/ev-decades-by-request-gulf-club-1002.html
+LOCATION:The Gulf Club Restaurant and Sports Pub\, 960 US-98 Suite 112\, D
+ estin\, FL 32541
+URL:https://coastaleventures.com/events/ev-decades-by-request-gulf-club-10
+ 02.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_foley_art_center_trim_a_tree_1113-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎨 Trim-a-Tree at the Foley Art Center
 DESCRIPTION:Since 1967 the Foley Art Center has opened its Trim-a-Tree hol
@@ -45,151 +93,119 @@ URL:https://coastaleventures.com/events/ev-foley-art-center-trim-a-tree-11
  13.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_pokemon_league_at_gamemasters_guil_1008-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T150000
-DTEND:20261217T200000
-SUMMARY:🧸 Pokémon League at GameMasters Guild
-DESCRIPTION:Pokémon League at GameMasters Guild is free casual play for t
- he Pokémon TCG\, the Pokémon Champions video game and Pokémon GO. It r
- uns Thursdays from 3 to 8 PM and Saturdays from 12 to 2 PM in Crestview. 
- All ages are welcome\, and the shop calls it a family-friendly space. Pla
- yers get promo cards or special items while supplies last\, and a free Po
- kémon account is needed to qualify (children under 13 register under a p
- arent's account).\nPrice: Free\nTimes: Thursdays 3 PM-8 PM and Saturdays 
- 12 PM-2 PM\nChecked against the venue's own page on 2026-12-14\nhttps://c
- oastaleventures.com/events/ev-pokemon-league-at-gamemasters-guil-1008.htm
- l
+UID:ev_magic_commander_nights_and_command_1009-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T150000
+DTEND:20261218T210000
+SUMMARY:🎲 Magic Commander Nights and Commander Parties
+DESCRIPTION:Magic Commander Nights are free casual Magic: The Gathering Co
+ mmander play on Fridays from 3 to 9 PM at GameMasters Guild in Crestview.
+  Three Commander Parties are also free drop-in: Reality Fracture on Octob
+ er 9 and October 23\, and Star Trek on November 20. Players use the Wizar
+ ds Companion app\, and there are random promo drawings at the end of the 
+ night.\nPrice: Free\nTimes: Fridays · 3 PM-9 PM\nChecked against the ven
+ ue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-magic
+ -commander-nights-and-command-1009.html
 LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
-URL:https://coastaleventures.com/events/ev-pokemon-league-at-gamemasters-g
- uil-1008.html
+URL:https://coastaleventures.com/events/ev-magic-commander-nights-and-comm
+ and-1009.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_fleet_feet_pensacola_free_run_club_1006-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T181500
-DTEND:20261217T201500
-SUMMARY:🏅 Fleet Feet Pensacola Free Run Clubs
-DESCRIPTION:The Fleet Feet Pensacola Free Run Clubs meet Tuesday and Thurs
- day at 6:15 PM at the shop on West Garden Street. Tuesday offers a social
-  club\, a 1-mile walk\, a 1.8-mile run or walk\, or a 5K. Thursday offers
-  a 1-mile walk\, a 1.8-mile run or walk\, a 5K or a 10K. Both are free.\n
- Price: Free\nArea: Pensacola\nTimes: Tuesdays and Thursdays · 6:15 PM\nC
- hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
- es.com/events/ev-fleet-feet-pensacola-free-run-club-1006.html
-LOCATION:Fleet Feet Pensacola\, 236 West Garden Street\, Unit 1\, Pensacol
- a\, FL 32502
-URL:https://coastaleventures.com/events/ev-fleet-feet-pensacola-free-run-c
- lub-1006.html
+UID:ev_mary_esther_book_flood_1218-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎄 Jolabokaflod Christmas Book Flood at the Mary Esther Library
+DESCRIPTION:The Mary Esther Library borrows the Icelandic Christmas Eve tr
+ adition of Jolabokaflod\, the book flood\, when families give books and r
+ ead with hot cocoa. Visitors get free chocolate\, hot cocoa and books\, a
+ nd the giveaway wraps up at 6:00 PM on the last day. Library card holders
+  also take home a free book from the library bookstore. On Monday Decembe
+ r 21 from 3:00 PM to 5:00 PM\, local authors sign and sell books for holi
+ day gifts.\nPrice: Free\nTimes: Friday 12/18 to Tuesday 12/22 · library 
+ hours\, ending 6:00 PM on 12/22 · local authors Monday 12/21 · 3:00 PM 
+ to 5:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps://c
+ oastaleventures.com/events/ev-mary-esther-book-flood-1218.html
+LOCATION:Mary Esther Library\, 100 W. Hollywood Blvd\, Mary Esther\, FL 32
+ 569
+URL:https://coastaleventures.com/events/ev-mary-esther-book-flood-1218.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_3rd_planet_singo_music_bingo_1008-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T183000
-DTEND:20261217T203000
-SUMMARY:🎲 Singo Music Bingo at 3rd Planet Brewing
-DESCRIPTION:Challenge Entertainment hosts Singo music bingo at 3rd Planet 
- Brewing in Niceville every Thursday night at 6:30 PM. The host plays 150 
- hits as 45 second clips\, and players have several chances to win house c
- ash\, with prizes every round. The game is free to play.\nPrice: Free\nAr
- ea: Destin & Fort Walton\nTimes: Thursdays · 6:30 PM to 8:30 PM\nChecked
-  against the venue's own page on 2026-10-07\nhttps://coastaleventures.com
- /events/ev-3rd-planet-singo-music-bingo-1008.html
-LOCATION:3rd Planet Brewing\, 1400 E John Sims Pkwy\, Niceville\, FL 32578
-URL:https://coastaleventures.com/events/ev-3rd-planet-singo-music-bingo-10
- 08.html
+UID:ev_destin_commons_jolly_jubilee_1120-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
+DESCRIPTION:Destin Commons books free holiday performers on twelve select 
+ days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
+ and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
+ -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
+ Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
+ hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
+ Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
+ gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
+LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
+ 20.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_story_and_tinker_time_mess_1028-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T154500
-DTEND:20261217T163000
-SUMMARY:🔬 Story and Tinker Time at the Pensacola MESS Hall
-DESCRIPTION:Story and Tinker Time pairs a picture book with hands-on scien
- ce and engineering for children ages 3 to 6 and their caregivers. This fa
- ll's sessions feature static electricity\, gravity\, mirrors and weaving.
-  The program is free thanks to Nemours Children's Health.\nPrice: Free\nA
- rea: Pensacola\nTimes: Thursdays · 3:45 PM to 4:30 PM · through 12/17\n
- Checked against the venue's own page on 2026-12-14\nhttps://coastaleventu
- res.com/events/ev-story-and-tinker-time-mess-1028.html
-LOCATION:Pensacola MESS Hall\, 418 E Wright Street\, Pensacola\, FL 32501
-URL:https://coastaleventures.com/events/ev-story-and-tinker-time-mess-1028
- .html
+UID:ev_destin_commons_jolly_jubilee_1120-2026-12-19@coast-guide
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
+DESCRIPTION:Destin Commons books free holiday performers on twelve select 
+ days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
+ and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
+ -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
+ Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
+ hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
+ Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
+ gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
+LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
+ 20.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_thursday_night_bingo_the_pointe_1029-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T190000
-DTEND:20261217T210000
-SUMMARY:🎲 Thursday Night Bingo at THE POINTE
-DESCRIPTION:The Pointe in Gulf Breeze hosts bingo every Thursday night\, w
- ith six rounds that start at 7 PM. The restaurant calls it crazy fun and 
- a little rowdy\, and each round's winner gets a prize. The page says it i
- s free to play.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Thursda
- y 10/29 · 7:00 PM\nChecked against the venue's own page on 2026-12-14\nh
- ttps://coastaleventures.com/events/ev-thursday-night-bingo-the-pointe-102
- 9.html
-LOCATION:THE POINTE restaurant\, 1255 Country Club Road\, Gulf Breeze\, FL
-  32563
-URL:https://coastaleventures.com/events/ev-thursday-night-bingo-the-pointe
- -1029.html
+UID:ev_destin_commons_jolly_jubilee_1120-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
+DESCRIPTION:Destin Commons books free holiday performers on twelve select 
+ days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
+ and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
+ -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
+ Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
+ hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
+ Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
+ gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
+LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
+ 20.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_foley_third_thursday_merry_bright_1217-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T170000
-DTEND:20261217T190000
-SUMMARY:🎄 Downtown Foley Third Thursday: Merry and Bright Christmas Fes
- t
-DESCRIPTION:Foley Main Street's December Third Thursday is a Christmas eve
- ning in downtown Foley. The stores are decorated for the season and offer
-  Christmas specials. The event runs from 5:00 PM to 7:00 PM and is free.\
- nPrice: Free\nArea: Orange Beach & Gulf Shores\nTimes: Thursday 12/17 · 
- 5:00 PM to 7:00 PM\nChecked against the venue's own page on 2026-12-14\nh
- ttps://coastaleventures.com/events/ev-foley-third-thursday-merry-bright-1
- 217.html
-LOCATION:Downtown Foley\, 200 West Laurel Avenue\, Foley\, AL 36535
-URL:https://coastaleventures.com/events/ev-foley-third-thursday-merry-brig
- ht-1217.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_nmmog_speaker_series_1217-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T120000
-DTEND:20261217T140000
-SUMMARY:🎄 Speaker Series at the National Maritime Museum of the Gulf: C
- hristmas at Sea
-DESCRIPTION:The National Maritime Museum of the Gulf holds a free lunchtim
- e talk on Christmas at sea. The speaker is the museum's maritime historia
- n-in-residence. Sessions start at noon and run about one hour\, and guest
- s can bring lunch or order from the museum cafe in advance. Museum admiss
- ion is not included with the talk.\nPrice: Free\nArea: Mobile & Baldwin C
- ounty\nTimes: Thursday 12/17 · 12:00 PM\nChecked against the venue's own
-  page on 2026-12-14\nhttps://coastaleventures.com/events/ev-nmmog-speaker
- -series-1217.html
-LOCATION:National Maritime Museum of the Gulf\, 155 South Water Street\, M
- obile\, AL 36602
-URL:https://coastaleventures.com/events/ev-nmmog-speaker-series-1217.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_henderson_holidays_at_the_henderson_1201-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T160000
-DTEND:20261217T200000
-SUMMARY:🎄 Holidays at the Henderson Christmas village and Wonderlight W
- alk
-DESCRIPTION:Henderson Beach Resort turns its grounds into a Christmas vill
- age. A 100-foot arched walkway of lights called the Wonderlight Walk lead
- s to six cottages on the Piazza. A free holiday train runs all evening\, 
- and Santa takes free photos on Fridays and Saturdays. The village is open
-  Thursday through Sunday from 4 PM to 8 PM.\nPrice: Free\nArea: Destin & 
- Fort Walton\nTimes: Thursdays to Sundays 12/1 to 1/1 · 4:00 PM to 8:00 P
- M\nChecked against the venue's own page on 2026-12-14\nhttps://coastaleve
- ntures.com/events/ev-henderson-holidays-at-the-henderson-1201.html
-LOCATION:Henderson Beach Resort\, 200 Henderson Resort Way\, Destin\, FL 3
- 2541
-URL:https://coastaleventures.com/events/ev-henderson-holidays-at-the-hende
- rson-1201.html
+UID:ev_destin_commons_jolly_jubilee_1120-2026-12-23@coast-guide
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
+DESCRIPTION:Destin Commons books free holiday performers on twelve select 
+ days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
+ and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
+ -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
+ Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
+ hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
+ Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
+ gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
+LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
+ 20.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_henderson_holidays_at_the_henderson_1201-2026-12-18@coast-guide
@@ -372,9 +388,9 @@ URL:https://coastaleventures.com/events/ev-henderson-holidays-at-the-hende
  rson-1201.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
+UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:👪 Cocoa Crawl in Downtown Mobile
 DESCRIPTION:The Downtown Mobile Alliance's fourth Cocoa Crawl runs all of 
@@ -390,9 +406,9 @@ URL:https://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-120
  1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_fwb_festival_of_trees_1201-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
+UID:ev_fwb_festival_of_trees_1201-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎉 Festival of Trees holiday tree trek in Fort Walton Beach
 DESCRIPTION:The Fort Walton Beach Woman's Club presents its third Festival
@@ -406,262 +422,6 @@ DESCRIPTION:The Fort Walton Beach Woman's Club presents its third Festival
 LOCATION:Participating businesses around Fort Walton Beach\, Starts in For
  t Walton Beach\, FL 32548\; stops are at participating businesses
 URL:https://coastaleventures.com/events/ev-fwb-festival-of-trees-1201.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_museum_culture_heritage_akwtheartist_1211-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261220
-SUMMARY:📜 AKWtheartist exhibition opening at the Museum of Culture and 
- Heritage
-DESCRIPTION:Pensacola artist AKWtheartist opens Beyond the Frame: The Wild
-  and Splendid Imagination of AKWtheartist at the Museum of Culture and He
- ritage. The reception includes a video montage\, a conversation with the 
- artist and one-night-only limited edition prints. The exhibition stays on
-  view from December 11 to December 19.\nPrice: Free\nArea: Pensacola\nTim
- es: Friday 12/11 · opening reception 5:30 PM to 7:30 PM\, on view throug
- h 12/19\nChecked against the venue's own page on 2026-12-14\nhttps://coas
- taleventures.com/events/ev-museum-culture-heritage-akwtheartist-1211.html
-LOCATION:Museum of Culture and Heritage\, 200 Church Street\, Pensacola\, 
- FL 32502
-URL:https://coastaleventures.com/events/ev-museum-culture-heritage-akwthea
- rtist-1211.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_ttm_free_open_mics_1209-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T190000
-DTEND:20261217T210000
-SUMMARY:🎤 Free comedy open mics\, Wednesday and Thursday at Talk to the
-  Moon
-DESCRIPTION:Local comics try out new material on the club's stage every We
- dnesday and Thursday at 7:00 PM\, and watching is free. The Wednesday mic
-  gives each comic five minutes and caps the list at 16. The Thursday mic 
- is open to everyone who signs up. The club asks for ages 18 and up.\nPric
- e: Free\nArea: Pensacola\nTimes: Wednesdays and Thursdays · 7:00 PM\nChe
- cked against the venue's own page on 2026-12-14\nhttps://coastaleventures
- .com/events/ev-ttm-free-open-mics-1209.html
-LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
-  500 E Heinberg St\, Pensacola\, FL 32502
-URL:https://coastaleventures.com/events/ev-ttm-free-open-mics-1209.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_valparaiso_library_crafty_corner_1217-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T110000
-DTEND:20261217T120000
-SUMMARY:🎨 Crafty Corner holiday crafts at the Valparaiso Library
-DESCRIPTION:The Valparaiso Library's last Crafty Corner of 2026 uses lefto
- ver supplies from the year for many different projects. It is for ages 12
-  and up\, and space is limited. Registration is required on the library c
- alendar and closes at 4:00 PM the day before.\nPrice: Free\nTimes: Thursd
- ay 12/17 · 11:00 AM to 12:00 PM\nChecked against the venue's own page on
-  2026-12-09\nhttps://coastaleventures.com/events/ev-valparaiso-library-cr
- afty-corner-1217.html
-LOCATION:Valparaiso Library\, 459 Valparaiso Pkwy\, Valparaiso\, FL 32580
-URL:https://coastaleventures.com/events/ev-valparaiso-library-crafty-corne
- r-1217.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_bicentennial_park_christmas_lights_1214-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎄 Christmas at Bicentennial Park Light Display
-DESCRIPTION:Baldwin County Bicentennial Park in Stockton hosts Christmas a
- t Bicentennial Park\, a holiday light display with the theme A Christmas 
- Kingdom: Lights\, Wonder\, and Tradition. The county lists nightly hours 
- of 5 to 9 PM through December 23\, with drive-through and trolley ride op
- tions and no charge to enter.\nPrice: Free\nTimes: Now through Wednesday 
- 12/23 · 5:00 PM to 9:00 PM\nChecked against the venue's own page on 2026
- -12-14\nhttps://coastaleventures.com/events/ev-bicentennial-park-christma
- s-lights-1214.html
-LOCATION:Baldwin County Bicentennial Park\, 51233 State Highway 225\, Stoc
- kton\, AL
-URL:https://coastaleventures.com/events/ev-bicentennial-park-christmas-lig
- hts-1214.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_arc_gateway_tree_of_lights_1217-2026-12-17@coast-guide
-DTSTAMP:20261217T000000Z
-DTSTART:20261217T180000
-DTEND:20261217T190000
-SUMMARY:🎄 Tree of Lights with The Arc Gateway
-DESCRIPTION:The Arc Gateway brings its yearly Tree of Lights to the Pensac
- ola Christmas Market on Thursday\, December 17\, from 6 to 7 PM. The hour
-  has the tree lighting\, tributes read aloud by a WEAR-TV 3 news anchor\,
-  and Christmas caroling by The Arc Gateway's clients\, families and frien
- ds. It is free\, and the market around it is free to walk into.\nPrice: F
- ree\nArea: Pensacola\nTimes: Thursday 12/17 · 6:00 PM to 7:00 PM\nChecke
- d against the venue's own page on 2026-12-14\nhttps://coastaleventures.co
- m/events/ev-arc-gateway-tree-of-lights-1217.html
-LOCATION:Museum Plaza (Pensacola Christmas Market)\, 300 S Tarragona St\, 
- Pensacola\, FL 32502
-URL:https://coastaleventures.com/events/ev-arc-gateway-tree-of-lights-1217
- .html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_gallery_holidays-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T170000
-DTEND:20261218T210000
-SUMMARY:🎨 Gallery Night's Home for the Holidays
-DESCRIPTION:The December Gallery Night is the last of the year. Palafox is
-  closed off and dressed for Christmas\, with the galleries open late\, ca
- rols in the street\, and food vendors down the block. It is the cheapest 
- big holiday evening in the radius.\nPrice: Free\nArea: Pensacola\nTimes: 
- Fri 12/18/2026 · 5-9 PM\nChecked against the venue's own page on 2026-12
- -09\nhttps://coastaleventures.com/events/ev-gallery-holidays.html
-LOCATION:Palafox St\, Downtown\, S Palafox St\, Pensacola\, FL 32502
-URL:https://coastaleventures.com/events/ev-gallery-holidays.html
-END:VEVENT
-BEGIN:VEVENT
-UID:nl_sandshaker_live-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🎵 Weekend Live Music: Sandshaker Lounge
-DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
- ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
- t 25 minutes from the bridge.\nPrice: Free\nArea: Pensacola Beach & Perdi
- do\nTimes: Every weekend · evenings\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
- tml
-LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\, 
- FL 32561
-URL:https://coastaleventures.com/events/nl-sandshaker-live.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_decades_by_request_gulf_club_1002-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T200000
-DTEND:20261218T230000
-SUMMARY:🎵 The Decades by Request
-DESCRIPTION:DJ Matt mixes 80s\, 90s and 2000s hits with guests’ own requ
- ests at The Gulf Club in Destin\, and dressing up is encouraged. It runs 
- every Friday night through January 1 and is free to attend.\nPrice: Free\
- nArea: Destin & Fort Walton\nTimes: Fridays · 8:00 PM to 11:00 PM\nCheck
- ed against the venue's own page on 2026-12-14\nhttps://coastaleventures.c
- om/events/ev-decades-by-request-gulf-club-1002.html
-LOCATION:The Gulf Club Restaurant and Sports Pub\, 960 US-98 Suite 112\, D
- estin\, FL 32541
-URL:https://coastaleventures.com/events/ev-decades-by-request-gulf-club-10
- 02.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_magic_commander_nights_and_command_1009-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T150000
-DTEND:20261218T210000
-SUMMARY:🎲 Magic Commander Nights and Commander Parties
-DESCRIPTION:Magic Commander Nights are free casual Magic: The Gathering Co
- mmander play on Fridays from 3 to 9 PM at GameMasters Guild in Crestview.
-  Three Commander Parties are also free drop-in: Reality Fracture on Octob
- er 9 and October 23\, and Star Trek on November 20. Players use the Wizar
- ds Companion app\, and there are random promo drawings at the end of the 
- night.\nPrice: Free\nTimes: Fridays · 3 PM-9 PM\nChecked against the ven
- ue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-magic
- -commander-nights-and-command-1009.html
-LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
-URL:https://coastaleventures.com/events/ev-magic-commander-nights-and-comm
- and-1009.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_mary_esther_book_flood_1218-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261223
-SUMMARY:🎄 Jolabokaflod Christmas Book Flood at the Mary Esther Library
-DESCRIPTION:The Mary Esther Library borrows the Icelandic Christmas Eve tr
- adition of Jolabokaflod\, the book flood\, when families give books and r
- ead with hot cocoa. Visitors get free chocolate\, hot cocoa and books\, a
- nd the giveaway wraps up at 6:00 PM on the last day. Library card holders
-  also take home a free book from the library bookstore. On Monday Decembe
- r 21 from 3:00 PM to 5:00 PM\, local authors sign and sell books for holi
- day gifts.\nPrice: Free\nTimes: Friday 12/18 to Tuesday 12/22 · library 
- hours\, ending 6:00 PM on 12/22 · local authors Monday 12/21 · 3:00 PM 
- to 5:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps://c
- oastaleventures.com/events/ev-mary-esther-book-flood-1218.html
-LOCATION:Mary Esther Library\, 100 W. Hollywood Blvd\, Mary Esther\, FL 32
- 569
-URL:https://coastaleventures.com/events/ev-mary-esther-book-flood-1218.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_jolly_jubilee_1120-2026-12-18@coast-guide
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
-DESCRIPTION:Destin Commons books free holiday performers on twelve select 
- days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
- and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
- -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
- Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
- hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
- Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
- gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
- staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
- 20.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_jolly_jubilee_1120-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
-DESCRIPTION:Destin Commons books free holiday performers on twelve select 
- days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
- and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
- -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
- Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
- hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
- Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
- gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
- staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
- 20.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_jolly_jubilee_1120-2026-12-20@coast-guide
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
-DESCRIPTION:Destin Commons books free holiday performers on twelve select 
- days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
- and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
- -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
- Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
- hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
- Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
- gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
- staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
- 20.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_jolly_jubilee_1120-2026-12-23@coast-guide
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
-DESCRIPTION:Destin Commons books free holiday performers on twelve select 
- days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
- and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
- -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
- Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
- hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
- Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
- gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
- staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
- 20.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_moes_daphne_december_movie_nights_1204-2026-12-18@coast-guide
@@ -741,6 +501,26 @@ URL:https://coastaleventures.com/events/ev-bar45-friday-live-music-1204.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_museum_culture_heritage_akwtheartist_1211-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:📜 AKWtheartist exhibition opening at the Museum of Culture and 
+ Heritage
+DESCRIPTION:Pensacola artist AKWtheartist opens Beyond the Frame: The Wild
+  and Splendid Imagination of AKWtheartist at the Museum of Culture and He
+ ritage. The reception includes a video montage\, a conversation with the 
+ artist and one-night-only limited edition prints. The exhibition stays on
+  view from December 11 to December 19.\nPrice: Free\nArea: Pensacola\nTim
+ es: Friday 12/11 · opening reception 5:30 PM to 7:30 PM\, on view throug
+ h 12/19\nChecked against the venue's own page on 2026-12-14\nhttps://coas
+ taleventures.com/events/ev-museum-culture-heritage-akwtheartist-1211.html
+LOCATION:Museum of Culture and Heritage\, 200 Church Street\, Pensacola\, 
+ FL 32502
+URL:https://coastaleventures.com/events/ev-museum-culture-heritage-akwthea
+ rtist-1211.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_christmas_movie_night_on_the_trail_1218-2026-12-18@coast-guide
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T163000
@@ -775,6 +555,25 @@ LOCATION:Bamboo Willie's Beachside Bar\, 400 Quietwater Beach Rd\, Pensaco
  la Beach\, FL 32561
 URL:https://coastaleventures.com/events/ev-bamboowillies-one-tripper-1218.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bicentennial_park_christmas_lights_1214-2026-12-18@coast-guide
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Christmas at Bicentennial Park Light Display
+DESCRIPTION:Baldwin County Bicentennial Park in Stockton hosts Christmas a
+ t Bicentennial Park\, a holiday light display with the theme A Christmas 
+ Kingdom: Lights\, Wonder\, and Tradition. The county lists nightly hours 
+ of 5 to 9 PM through December 23\, with drive-through and trolley ride op
+ tions and no charge to enter.\nPrice: Free\nTimes: Now through Wednesday 
+ 12/23 · 5:00 PM to 9:00 PM\nChecked against the venue's own page on 2026
+ -12-14\nhttps://coastaleventures.com/events/ev-bicentennial-park-christma
+ s-lights-1214.html
+LOCATION:Baldwin County Bicentennial Park\, 51233 State Highway 225\, Stoc
+ kton\, AL
+URL:https://coastaleventures.com/events/ev-bicentennial-park-christmas-lig
+ hts-1214.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_palafox-2026-12-19@coast-guide
@@ -1185,6 +984,24 @@ URL:https://coastaleventures.com/events/ev-weekly-trivia-tuesdays-perfect-
  pla-1006.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_fleet_feet_pensacola_free_run_club_1006-2026-12-22@coast-guide
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T181500
+DTEND:20261222T201500
+SUMMARY:🏅 Fleet Feet Pensacola Free Run Clubs
+DESCRIPTION:The Fleet Feet Pensacola Free Run Clubs meet Tuesday and Thurs
+ day at 6:15 PM at the shop on West Garden Street. Tuesday offers a social
+  club\, a 1-mile walk\, a 1.8-mile run or walk\, or a 5K. Thursday offers
+  a 1-mile walk\, a 1.8-mile run or walk\, a 5K or a 10K. Both are free.\n
+ Price: Free\nArea: Pensacola\nTimes: Tuesdays and Thursdays · 6:15 PM\nC
+ hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ es.com/events/ev-fleet-feet-pensacola-free-run-club-1006.html
+LOCATION:Fleet Feet Pensacola\, 236 West Garden Street\, Unit 1\, Pensacol
+ a\, FL 32502
+URL:https://coastaleventures.com/events/ev-fleet-feet-pensacola-free-run-c
+ lub-1006.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_valparaiso_library_acrylic_art_class_1222-2026-12-22@coast-guide
 DTSTAMP:20261222T000000Z
 DTSTART:20261222T110000
@@ -1236,6 +1053,59 @@ LOCATION:The Gulf Club Restaurant and Sports Pub\, 960 US-98 Suite 112\, D
  estin\, FL 32541
 URL:https://coastaleventures.com/events/ev-gulfclub-music-trivia-bamf-1007
  .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ttm_free_open_mics_1209-2026-12-23@coast-guide
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T190000
+DTEND:20261223T210000
+SUMMARY:🎤 Free comedy open mics\, Wednesday and Thursday at Talk to the
+  Moon
+DESCRIPTION:Local comics try out new material on the club's stage every We
+ dnesday and Thursday at 7:00 PM\, and watching is free. The Wednesday mic
+  gives each comic five minutes and caps the list at 16. The Thursday mic 
+ is open to everyone who signs up. The club asks for ages 18 and up.\nPric
+ e: Free\nArea: Pensacola\nTimes: Wednesdays and Thursdays · 7:00 PM\nChe
+ cked against the venue's own page on 2026-12-14\nhttps://coastaleventures
+ .com/events/ev-ttm-free-open-mics-1209.html
+LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
+  500 E Heinberg St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-ttm-free-open-mics-1209.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_3rd_planet_singo_music_bingo_1008-2026-12-24@coast-guide
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T183000
+DTEND:20261224T203000
+SUMMARY:🎲 Singo Music Bingo at 3rd Planet Brewing
+DESCRIPTION:Challenge Entertainment hosts Singo music bingo at 3rd Planet 
+ Brewing in Niceville every Thursday night at 6:30 PM. The host plays 150 
+ hits as 45 second clips\, and players have several chances to win house c
+ ash\, with prizes every round. The game is free to play.\nPrice: Free\nAr
+ ea: Destin & Fort Walton\nTimes: Thursdays · 6:30 PM to 8:30 PM\nChecked
+  against the venue's own page on 2026-10-07\nhttps://coastaleventures.com
+ /events/ev-3rd-planet-singo-music-bingo-1008.html
+LOCATION:3rd Planet Brewing\, 1400 E John Sims Pkwy\, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-3rd-planet-singo-music-bingo-10
+ 08.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_thursday_night_bingo_the_pointe_1029-2026-12-24@coast-guide
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T190000
+DTEND:20261224T210000
+SUMMARY:🎲 Thursday Night Bingo at THE POINTE
+DESCRIPTION:The Pointe in Gulf Breeze hosts bingo every Thursday night\, w
+ ith six rounds that start at 7 PM. The restaurant calls it crazy fun and 
+ a little rowdy\, and each round's winner gets a prize. The page says it i
+ s free to play.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Thursda
+ y 10/29 · 7:00 PM\nChecked against the venue's own page on 2026-12-14\nh
+ ttps://coastaleventures.com/events/ev-thursday-night-bingo-the-pointe-102
+ 9.html
+LOCATION:THE POINTE restaurant\, 1255 Country Club Road\, Gulf Breeze\, FL
+  32563
+URL:https://coastaleventures.com/events/ev-thursday-night-bingo-the-pointe
+ -1029.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_firstpres_fwb_christmas_eve_candlelight_1224-2026-12-24@coast-guide

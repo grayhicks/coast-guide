@@ -25,84 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_valparaiso_library_anime_club-2026-12-17@coastaleventures.com
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T150000
-DTEND;TZID=America/Chicago:20261217T160000
-SUMMARY:Anime Club at the Valparaiso Library
-LOCATION:Valparaiso Library\, 459 Valparaiso Pkwy\, Valparaiso\, FL 32580
-DESCRIPTION:Thursdays · 3:00 PM to 4:00 PM\, through 12/17\n\nThe Valparai
- so Library's Anime Club meets every Thursday afternoon for middle and high
-  school students\, ages 11 to 17. The club watches anime rated from G to P
- G-13 and TV-14\, and manga is on hand to read during meetings.\n\nPrice: N
- o published price\n\nDetails: https://coastaleventures.com/events/ev-valpa
- raiso-library-anime-club.html
-URL:https://coastaleventures.com/events/ev-valparaiso-library-anime-club.ht
- ml
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_niceville_library_polar_express_1217-2026-12-17@coastaleventures.com
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T174500
-SUMMARY:Family Movie at the Niceville Library: The Polar Express
-LOCATION:Niceville Library\, 206 N Partin Dr\, Niceville\, FL 32578
-DESCRIPTION:Thursday 12/17 · 4:00 PM to 5:45 PM\n\nThe Niceville Library s
- hows The Polar Express at 4:00 PM on Thursday\, December 17. The film is r
- ated G and refreshments are served. The calendar lists the program for sch
- ool-age children and families.\n\nPrice: No published price\n\nDetails: ht
- tps://coastaleventures.com/events/ev-niceville-library-polar-express-1217.
- html
-URL:https://coastaleventures.com/events/ev-niceville-library-polar-express-
- 1217.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_jay_winter_movie_night_santa_clause_1217-2026-12-17@coastaleventures
- .com
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T160000
-DTEND;TZID=America/Chicago:20261217T170000
-SUMMARY:Winter Movie Night: The Santa Clause at the Jay Library
-LOCATION:Jay Library\, 5259 Booker Ln.\, Jay\, FL 32565
-DESCRIPTION:Thursday 12/17 · 4:00 PM\n\nThe Jay Library shows The Santa Cl
- ause\, rated PG\, at its Winter Outdoor Movie Night. Refreshments are prov
- ided. The listing runs from 4:00 to 6:00 PM.\n\nPrice: No published price\
- n\nDetails: https://coastaleventures.com/events/ev-jay-winter-movie-night-
- santa-clause-1217.html
-URL:https://coastaleventures.com/events/ev-jay-winter-movie-night-santa-cla
- use-1217.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_niceville_documentary_tudor_christmas_1217-2026-12-17@coastaleventur
- es.com
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T170000
-DTEND;TZID=America/Chicago:20261217T180000
-SUMMARY:Documentary of the Month: Lucy Worsley's 12 Days of Tudor Christmas
-LOCATION:Niceville Public Library\, 206 Partin Drive North\, Niceville\, FL
-  32578
-DESCRIPTION:Thursday 12/17 · 5:00 PM\n\nThe Niceville Library screens a do
- cumentary in which Lucy Worsley recreates how Christmas was celebrated in 
- the age of Henry VIII. She eats\, drinks\, sings and dances through each o
- f the twelve days of Christmas as people did 500 years ago. The Okaloosa l
- ibrary calendar lists the showing as adults only\, age 18 and up.\n\nPrice
- : No published price\n\nDetails: https://coastaleventures.com/events/ev-ni
- ceville-documentary-tudor-christmas-1217.html
-URL:https://coastaleventures.com/events/ev-niceville-documentary-tudor-chri
- stmas-1217.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_christmas_movie_night_on_the_trail_1218-2026-12-18@coastaleventures.
  com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas Movie Night on the Trail in Orange Beach
@@ -123,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_library_charlie_brown_movie_1218-2026-12-18@coastaleventures.
  com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261218T153000
 DTEND;TZID=America/Chicago:20261218T163000
 SUMMARY:Charlie Brown movie at the Loxley Public Library
@@ -140,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_destin_commons_movie_home_alone_1218-2026-12-18@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261218T173000
 DTEND;TZID=America/Chicago:20261218T183000
 SUMMARY:Movie Night: Elf at Destin Commons
@@ -159,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_moes_daphne_december_movie_nights_1204-2026-12-18@coastaleventures.c
  om
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T190000
 SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
@@ -178,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_movie_on_the_beach_hurlburt_1219-2026-12-19@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261219T170000
 DTEND;TZID=America/Chicago:20261219T200000
 SUMMARY:Movie on the Beach (December)
@@ -199,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1220-2026-12-20@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:It's a Wonderful Life on the big screen at the Crescent Theater
@@ -217,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261220T140000
 DTEND;TZID=America/Chicago:20261220T150000
 SUMMARY:Holiday movies on the big screen at Laguna's
@@ -237,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -255,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -276,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261222T160000
 DTEND;TZID=America/Chicago:20261222T170000
 SUMMARY:Movie Night at Milton Library
@@ -293,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
@@ -311,7 +236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
@@ -330,7 +255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T170000
 SUMMARY:Movie Night at Milton Library
@@ -347,7 +272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library
