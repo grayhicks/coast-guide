@@ -25,85 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_christmas_movie_night_on_the_trail_1218-2026-12-18@coastaleventures.
- com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Christmas Movie Night on the Trail in Orange Beach
-LOCATION:Al's Parkour Park on the Backcountry Trail\, 4385 William Silvers 
- Parkway\, Orange Beach\, AL 36561
-DESCRIPTION:Friday 12/18 · 4:30 PM\, movie at 5:00 PM\n\nThe Backcountry T
- rail Foundation and Orange Beach Coastal Resources show the movie Elf outd
- oors at Al's Parkour Park. The event starts at 4:30 PM\, the movie begins 
- at 5:00 PM\, and there is popcorn\, hot chocolate and a warm fire. Bring a
-  blanket or a chair and come early to set up.\n\nPrice: Free\n\nDetails: h
- ttps://coastaleventures.com/events/ev-christmas-movie-night-on-the-trail-1
- 218.html
-URL:https://coastaleventures.com/events/ev-christmas-movie-night-on-the-tra
- il-1218.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_loxley_library_charlie_brown_movie_1218-2026-12-18@coastaleventures.
- com
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T153000
-DTEND;TZID=America/Chicago:20261218T163000
-SUMMARY:Charlie Brown movie at the Loxley Public Library
-LOCATION:Loxley Public Library\, 1001 E. Loxley Avenue\, Loxley\, AL 36551
-DESCRIPTION:Friday 12/18 · 3:30 PM to 4:30 PM\n\nThe Loxley Public Library
-  shows a Charlie Brown movie on Friday afternoon. The city calendar lists 
- the hour and does not name the title.\n\nPrice: No published price\n\nDeta
- ils: https://coastaleventures.com/events/ev-loxley-library-charlie-brown-m
- ovie-1218.html
-URL:https://coastaleventures.com/events/ev-loxley-library-charlie-brown-mov
- ie-1218.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_movie_home_alone_1218-2026-12-18@coastaleventures.com
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T173000
-DTEND;TZID=America/Chicago:20261218T183000
-SUMMARY:Movie Night: Elf at Destin Commons
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-DESCRIPTION:Friday 12/18 · 5:30 PM\n\nDestin Commons kicks off winter brea
- k with Elf on the lawn on Friday\, December 18\, at 5:30 PM. Bring blanket
- s and lawn chairs and come early for a spot. AMC Destin Commons hands out 
- free popcorn\, and Crepe Hut and Wetzel's Pretzels take 50% off during the
-  movie.\n\nPrice: No published price\n\nDetails: https://coastaleventures.
- com/events/ev-destin-commons-movie-home-alone-1218.html
-URL:https://coastaleventures.com/events/ev-destin-commons-movie-home-alone-
- 1218.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_moes_daphne_december_movie_nights_1204-2026-12-18@coastaleventures.c
- om
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=America/Chicago:20261218T180000
-DTEND;TZID=America/Chicago:20261218T190000
-SUMMARY:Family movie nights at Moe's Original BBQ in Daphne
-LOCATION:Moe's Original BBQ\, Daphne\, 6423 Bayfront Park Drive\, Daphne\, 
- AL 36526
-DESCRIPTION:Fridays 12/4\, 12/11 and 12/18 · 6:00 PM\n\nMoe's Original BBQ
-  in Daphne shows holiday movies outdoors on three December Fridays from 6:
- 00 to 8:00 PM. The lineup is How the Grinch Stole Christmas on 12/4\, The 
- Polar Express on 12/11 and A Christmas Story on 12/18. Popcorn is free.\n\
- nPrice: Free\n\nDetails: https://coastaleventures.com/events/ev-moes-daphn
- e-december-movie-nights-1204.html
-URL:https://coastaleventures.com/events/ev-moes-daphne-december-movie-night
- s-1204.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_movie_on_the_beach_hurlburt_1219-2026-12-19@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261219T170000
 DTEND;TZID=America/Chicago:20261219T200000
 SUMMARY:Movie on the Beach (December)
@@ -124,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1220-2026-12-20@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:It's a Wonderful Life on the big screen at the Crescent Theater
@@ -142,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261220T140000
 DTEND;TZID=America/Chicago:20261220T150000
 SUMMARY:Holiday movies on the big screen at Laguna's
@@ -162,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -180,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -201,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261222T160000
 DTEND;TZID=America/Chicago:20261222T170000
 SUMMARY:Movie Night at Milton Library
@@ -218,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
@@ -236,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
@@ -255,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T170000
 SUMMARY:Movie Night at Milton Library
@@ -272,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library
