@@ -25,29 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_movie_on_the_beach_hurlburt_1219-2026-12-19@coastaleventures.com
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=America/Chicago:20261219T170000
-DTEND;TZID=America/Chicago:20261219T200000
-SUMMARY:Movie on the Beach (December)
-LOCATION:Hurlburt Outdoor Recreation & Marina\, 100 Corlew Rd\, Hurlburt Fi
- eld\, FL 32544
-DESCRIPTION:Saturday 12/19 · 5:00 PM to 8:00 PM\n\nHurlburt Outdoor Recrea
- tion & Marina screens a movie on the sand the third Saturday of every mont
- h. It is free and open to all ages\, the movie begins at sunset\, and KT's
-  Kraken Tiki Bar is open until 7 PM. Bring beach chairs and blankets. Base
-  access: the page does not say who may enter. Hurlburt Field is an active 
- installation\, so a DoD ID holder or sponsor is the practical way in.\n\nP
- rice: Free\n\nDetails: https://coastaleventures.com/events/ev-movie-on-the
- -beach-hurlburt-1219.html
-URL:https://coastaleventures.com/events/ev-movie-on-the-beach-hurlburt-1219
- .html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1220-2026-12-20@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:It's a Wonderful Life on the big screen at the Crescent Theater
@@ -65,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20261220T140000
 DTEND;TZID=America/Chicago:20261220T150000
 SUMMARY:Holiday movies on the big screen at Laguna's
@@ -85,7 +64,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -103,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -124,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20261222T160000
 DTEND;TZID=America/Chicago:20261222T170000
 SUMMARY:Movie Night at Milton Library
@@ -141,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
@@ -159,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
@@ -178,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T170000
 SUMMARY:Movie Night at Milton Library
@@ -195,7 +174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library

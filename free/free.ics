@@ -5,54 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gulf Coast: free things
 BEGIN:VEVENT
-UID:ev_palafox-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T090000
-DTEND:20261219T140000
-SUMMARY:🛒 Palafox Market
-DESCRIPTION:A big Saturday market fills downtown with produce\, local make
- rs\, art\, and food. A free trolley runs between plazas. It is stroller-f
- riendly.\nPrice: Free\nArea: Pensacola\nTimes: Saturdays · 9 AM-2 PM\nCh
- ecked against the venue's own page on 2026-12-14\nhttps://coastaleventure
- s.com/events/ev-palafox.html
-LOCATION:MLK Jr. Plaza + Plaza Ferdinand\, Downtown Pensacola\, 200 N Pala
- fox St\, Pensacola\, FL 32502
-URL:https://coastaleventures.com/events/ev-palafox.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_grandblvd_mkt-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T090000
-DTEND:20261219T130000
-SUMMARY:🛒 Grand Boulevard Farmers' Market
-DESCRIPTION:A Saturday farmers and makers market fills the Sandestin green
- \, with local honey\, produce\, and kettle corn. Pair it with a Destin/Ba
- ytowne day.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturdays ·
-  9 AM-1 PM\nChecked against the venue's own page on 2026-12-14\nhttps://c
- oastaleventures.com/events/ev-grandblvd-mkt.html
-LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Blvd\, Mira
- mar Beach\, FL 32550
-URL:https://coastaleventures.com/events/ev-grandblvd-mkt.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_parkrun-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T073000
-DTEND:20261219T093000
-SUMMARY:🏃 Parkrun: Free Timed 5K (Rec Plex North)
-DESCRIPTION:A free\, timed\, all-comers 5K runs every Saturday. Walk\, run
- \, or push the jogging stroller. The kids can earn official times too\, w
- ith one-time free barcode registration.\nPrice: Free\nArea: Pensacola\nTi
- mes: Saturdays · 7:30 AM\nChecked against the venue's own page on 2026-1
- 2-14\nhttps://coastaleventures.com/events/ev-parkrun.html
-LOCATION:UWF Rec Plex North Field\, 11000 University Pkwy\, Pensacola\, FL
-  32514
-URL:https://coastaleventures.com/events/ev-parkrun.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_pensacola_christmas_market_1213-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
+UID:ev_pensacola_christmas_market_1213-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎄 Pensacola Christmas Market at Museum Plaza
 DESCRIPTION:A new European-style Christmas market opens at Museum Plaza in
@@ -71,10 +26,10 @@ URL:https://coastaleventures.com/events/ev-pensacola-christmas-market-1213
  .html
 END:VEVENT
 BEGIN:VEVENT
-UID:nl_sandshaker_live-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:nl_sandshaker_live-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:🎵 Weekend Live Music: Sandshaker Lounge
 DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
  ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
@@ -87,9 +42,9 @@ LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\,
 URL:https://coastaleventures.com/events/nl-sandshaker-live.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_foley_art_center_trim_a_tree_1113-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
+UID:ev_foley_art_center_trim_a_tree_1113-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎨 Trim-a-Tree at the Foley Art Center
 DESCRIPTION:Since 1967 the Foley Art Center has opened its Trim-a-Tree hol
@@ -106,28 +61,44 @@ URL:https://coastaleventures.com/events/ev-foley-art-center-trim-a-tree-11
  13.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_grand_boulevard_farmers_market_1024-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T090000
-DTEND:20261219T130000
-SUMMARY:🛒 Grand Boulevard Farmers Market
-DESCRIPTION:Grand Boulevard holds an open-air farmers market every Saturda
- y morning in Grand Park\, between Cantina Laredo and Tommy Bahama. Vendor
- s sell produce\, meats\, dairy\, eggs\, honey\, baked goods\, artisanal f
- oods and handmade goods. The market runs year-round in a walkable shoppin
- g district.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturdays ·
-  9:00 AM to 1:00 PM\nChecked against the venue's own page on 2026-12-14\n
- https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-102
- 4.html
-LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Boulevard\,
-  Miramar Beach\, FL 32550
-URL:https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-
- 1024.html
+UID:ev_disney_lorcana_league_1010-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🎲 Disney Lorcana League
+DESCRIPTION:Disney Lorcana League is casual league play at GameMasters Gui
+ ld in Crestview. Players earn league points toward prizes and promo cards
+ \, and you can borrow a deck or buy one. The shop describes it as great f
+ or families. Casual play is free\, tournaments vary in price\, and a free
+  Carde.io account is needed to earn promos.\nPrice: Free\nTimes: Sundays 
+ (confirm the time with the store)\nChecked against the venue's own page o
+ n 2026-12-14\nhttps://coastaleventures.com/events/ev-disney-lorcana-leagu
+ e-1010.html
+LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
+URL:https://coastaleventures.com/events/ev-disney-lorcana-league-1010.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_mary_esther_book_flood_1218-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
+UID:ev_pokemon_league_at_trinity_games_1004-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T130000
+DTEND:20261220T160000
+SUMMARY:🎲 Pokémon League at Trinity Games
+DESCRIPTION:Pokémon League at Trinity Games is a free weekly play session
+  every Sunday from 1-4 PM at the shop in Pensacola. Trinity Games is a Wi
+ zards-certified Magic and trading card store with open play tables. The s
+ hop also runs other Pokémon events.\nPrice: Free\nArea: Pensacola\nTimes
+ : Sundays · 1 PM-4 PM\nChecked against the venue's own page on 2026-10-0
+ 3\nhttps://coastaleventures.com/events/ev-pokemon-league-at-trinity-games
+ -1004.html
+LOCATION:Trinity Games\, 2400 W Michigan Ave Unit 27\, Pensacola\, FL 3252
+ 6
+URL:https://coastaleventures.com/events/ev-pokemon-league-at-trinity-games
+ -1004.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mary_esther_book_flood_1218-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261223
 SUMMARY:🎄 Jolabokaflod Christmas Book Flood at the Mary Esther Library
 DESCRIPTION:The Mary Esther Library borrows the Icelandic Christmas Eve tr
@@ -144,25 +115,6 @@ LOCATION:Mary Esther Library\, 100 W. Hollywood Blvd\, Mary Esther\, FL 32
  569
 URL:https://coastaleventures.com/events/ev-mary-esther-book-flood-1218.htm
  l
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_jolly_jubilee_1120-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:🎵 Jolly Jubilee holiday music series at Destin Commons
-DESCRIPTION:Destin Commons books free holiday performers on twelve select 
- days in the season\, and the ones left are 12/12\, 12/18\, 12/19\, 12/20 
- and 12/23. The Cincinnati Christmas Carolers and Joe Occhipinti trade two
- -hour sets\, usually 1:00 PM to 3:00 PM and 4:00 PM to 6:00 PM\, and the 
- Niceville Jazz Band plays Saturday 12/12 from 4:00 PM to 6:00 PM. Times s
- hift on some days\, so check the schedule for yours.\nPrice: Free\nArea: 
- Destin & Fort Walton\nTimes: Friday 11/20 · 4:00 PM · select days throu
- gh 12/23\nChecked against the venue's own page on 2026-12-14\nhttps://coa
- staleventures.com/events/ev-destin-commons-jolly-jubilee-1120.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
- 20.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_destin_commons_jolly_jubilee_1120-2026-12-20@coast-guide
@@ -201,63 +153,6 @@ DESCRIPTION:Destin Commons books free holiday performers on twelve select
 LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
 URL:https://coastaleventures.com/events/ev-destin-commons-jolly-jubilee-11
  20.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_pma_art_academy_for_autism_1219-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T103000
-DTEND:20261219T123000
-SUMMARY:🎨 Art Academy for Autism at Pensacola Museum of Art
-DESCRIPTION:Art Academy for Autism is a monthly arts program for children 
- and young adults on the autism spectrum. The December 19 sessions are spl
- it by age: ages 5-9 at 10:30 AM\, ages 10-15 at 12:30 PM and ages 16 and 
- up at 2:30 PM. There is no fee\, and registration is required for each se
- ssion.\nPrice: Free\nArea: Pensacola\nTimes: Saturday 12/19 · 10:30 AM\n
- Checked against the venue's own page on 2026-12-14\nhttps://coastaleventu
- res.com/events/ev-pma-art-academy-for-autism-1219.html
-LOCATION:Pensacola Museum of Art\, 407 S Jefferson St\, Pensacola\, FL 325
- 02
-URL:https://coastaleventures.com/events/ev-pma-art-academy-for-autism-1219
- .html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_audubon_christmas_bird_count_1219-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:🎄 Christmas Bird Count with Choctawhatchee Audubon
-DESCRIPTION:Choctawhatchee Audubon takes part in the worldwide Christmas B
- ird Count on December 19. The count circle is centered north of the Marle
- r Bridge and covers Fort Walton Beach\, Valparaiso\, Niceville and Destin
- . All experience levels are welcome. You can count at your own feeder\, b
- ird within the circle on your own\, or ask to be teamed with a local bird
- er.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturday 12/19\nChec
- ked against the venue's own page on 2026-12-14\nhttps://coastaleventures.
- com/events/ev-audubon-christmas-bird-count-1219.html
-LOCATION:Christmas Bird Count circle\, Destin to Niceville\, Destin\, FL 3
- 2541 (count circle centered north of the Marler Bridge over East Pass)
-URL:https://coastaleventures.com/events/ev-audubon-christmas-bird-count-12
- 19.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_henderson_holidays_at_the_henderson_1201-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T160000
-DTEND:20261219T200000
-SUMMARY:🎄 Holidays at the Henderson Christmas village and Wonderlight W
- alk
-DESCRIPTION:Henderson Beach Resort turns its grounds into a Christmas vill
- age. A 100-foot arched walkway of lights called the Wonderlight Walk lead
- s to six cottages on the Piazza. A free holiday train runs all evening\, 
- and Santa takes free photos on Fridays and Saturdays. The village is open
-  Thursday through Sunday from 4 PM to 8 PM.\nPrice: Free\nArea: Destin & 
- Fort Walton\nTimes: Thursdays to Sundays 12/1 to 1/1 · 4:00 PM to 8:00 P
- M\nChecked against the venue's own page on 2026-12-14\nhttps://coastaleve
- ntures.com/events/ev-henderson-holidays-at-the-henderson-1201.html
-LOCATION:Henderson Beach Resort\, 200 Henderson Resort Way\, Destin\, FL 3
- 2541
-URL:https://coastaleventures.com/events/ev-henderson-holidays-at-the-hende
- rson-1201.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_henderson_holidays_at_the_henderson_1201-2026-12-20@coast-guide
@@ -400,9 +295,9 @@ URL:https://coastaleventures.com/events/ev-henderson-holidays-at-the-hende
  rson-1201.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
+UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20270101
 SUMMARY:👪 Cocoa Crawl in Downtown Mobile
 DESCRIPTION:The Downtown Mobile Alliance's fourth Cocoa Crawl runs all of 
@@ -418,9 +313,9 @@ URL:https://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-120
  1.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_fwb_festival_of_trees_1201-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
+UID:ev_fwb_festival_of_trees_1201-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎉 Festival of Trees holiday tree trek in Fort Walton Beach
 DESCRIPTION:The Fort Walton Beach Woman's Club presents its third Festival
@@ -434,192 +329,6 @@ DESCRIPTION:The Fort Walton Beach Woman's Club presents its third Festival
 LOCATION:Participating businesses around Fort Walton Beach\, Starts in For
  t Walton Beach\, FL 32548\; stops are at participating businesses
 URL:https://coastaleventures.com/events/ev-fwb-festival-of-trees-1201.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_wildlife_sanctuary_owliday_nights_1211-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T163000
-DTEND:20261219T183000
-SUMMARY:🌿 Owl-iday Nights light walks at the Wildlife Sanctuary
-DESCRIPTION:The Wildlife Sanctuary of Northwest Florida opens four evening
- s for a stroll through its grounds under holiday lights. Visitors hear th
- e sounds of the sanctuary after sundown and may catch hoots from the resi
- dent owls. Admission is free and donations to the wildlife hospital are w
- elcome. The calendar shows two different end times\, so confirm before yo
- u go.\nPrice: Free\nArea: Pensacola\nTimes: Fri 12/11\, Sat 12/12\, Fri 1
- 2/18 and Sat 12/19 · 4:30 PM\nChecked against the venue's own page on 20
- 26-12-14\nhttps://coastaleventures.com/events/ev-wildlife-sanctuary-owlid
- ay-nights-1211.html
-LOCATION:Wildlife Sanctuary of Northwest Florida\, 105 N S St\, Pensacola\
- , FL 32505
-URL:https://coastaleventures.com/events/ev-wildlife-sanctuary-owliday-nigh
- ts-1211.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_ocean_hour_december_cleanups_1205-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261227
-SUMMARY:🤝 Ocean Hour Saturday cleanups in December
-DESCRIPTION:Ocean Hour volunteers pick up litter for an hour on Saturday m
- ornings at a different spot each week. On December 5 one crew meets at th
- e Bob Sikes Fishing Pier parking lot on Pensacola Beach. The group suppli
- es cleanup gear\, so bring closed toe shoes\, water and sunscreen.\nPrice
- : Free\nArea: Pensacola Beach & Perdido\nTimes: Saturdays 12/5\, 12/12\, 
- 12/19 and 12/26 · 8:45 AM\nChecked against the venue's own page on 2026-
- 12-14\nhttps://coastaleventures.com/events/ev-ocean-hour-december-cleanup
- s-1205.html
-LOCATION:Ocean Hour cleanup sites around Pensacola\, 400 Pensacola Beach B
- lvd\, Pensacola Beach\, FL 32561
-URL:https://coastaleventures.com/events/ev-ocean-hour-december-cleanups-12
- 05.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_bar45_line_dancing_1205-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T160000
-DTEND:20261219T180000
-SUMMARY:💃 Saturday line dancing at Bar45 inside One Club Gulf Shores
-DESCRIPTION:Bar45 hosts a line dancing night every Saturday inside One Clu
- b Gulf Shores. Happy hour runs from 4:00 PM to 6:00 PM\, then a professio
- nal instructor teaches the steps starting at 7:00 PM. The listing says be
- ginners are welcome and admission is free.\nPrice: Free\nArea: Orange Bea
- ch & Gulf Shores\nTimes: Saturdays · happy hour 4:00 PM to 6:00 PM\, dan
- ce lesson 7:00 PM to 9:00 PM\nChecked against the venue's own page on 202
- 6-12-02\nhttps://coastaleventures.com/events/ev-bar45-line-dancing-1205.h
- tml
-LOCATION:Bar45 at One Club Gulf Shores\, 20050 Oak Road East\, Gulf Shores
- \, AL 36542
-URL:https://coastaleventures.com/events/ev-bar45-line-dancing-1205.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_mary_esther_lego_free_play_1219-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T100000
-DTEND:20261219T120000
-SUMMARY:🔬 Lego Free Play at the Mary Esther Library
-DESCRIPTION:The Mary Esther Public Library sets out a variety of Lego piec
- es and mini figures for open building. No registration is needed. Larger 
- blocks are available for younger siblings.\nPrice: Free\nTimes: Saturday 
- 12/19 · 10:00 AM to 12:00 PM\nChecked against the venue's own page on 20
- 26-12-14\nhttps://coastaleventures.com/events/ev-mary-esther-lego-free-pl
- ay-1219.html
-LOCATION:Mary Esther Public Library\, 100 Hollywood Blvd\, Mary Esther\, F
- L 32569
-URL:https://coastaleventures.com/events/ev-mary-esther-lego-free-play-1219
- .html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_museum_culture_heritage_akwtheartist_1211-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T173000
-DTEND:20261219T193000
-SUMMARY:📜 AKWtheartist exhibition opening at the Museum of Culture and 
- Heritage
-DESCRIPTION:Pensacola artist AKWtheartist opens Beyond the Frame: The Wild
-  and Splendid Imagination of AKWtheartist at the Museum of Culture and He
- ritage. The reception includes a video montage\, a conversation with the 
- artist and one-night-only limited edition prints. The exhibition stays on
-  view from December 11 to December 19.\nPrice: Free\nArea: Pensacola\nTim
- es: Friday 12/11 · opening reception 5:30 PM to 7:30 PM\, on view throug
- h 12/19\nChecked against the venue's own page on 2026-12-14\nhttps://coas
- taleventures.com/events/ev-museum-culture-heritage-akwtheartist-1211.html
-LOCATION:Museum of Culture and Heritage\, 200 Church Street\, Pensacola\, 
- FL 32502
-URL:https://coastaleventures.com/events/ev-museum-culture-heritage-akwthea
- rtist-1211.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_fwb_library_read_dogs_1219-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T103000
-DTEND:20261219T130000
-SUMMARY:🧸 R.E.A.D. reading to a therapy dog at the Fort Walton Beach Li
- brary
-DESCRIPTION:Children read one on one with a trained therapy dog for 20 min
- utes each\, in the library's children's story room. Suggested ages are 4 
- to 12 and the child should be reading or learning to read. Registration i
- s required\, and a parent stays with the child.\nPrice: Free\nArea: Desti
- n & Fort Walton\nTimes: Saturday 12/19 · 10:30 AM to 1:00 PM\nChecked ag
- ainst the venue's own page on 2026-12-09\nhttps://coastaleventures.com/ev
- ents/ev-fwb-library-read-dogs-1219.html
-LOCATION:Fort Walton Beach Library\, 185 Miracle Strip Parkway SE\, Fort W
- alton Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-fwb-library-read-dogs-1219.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_movie_on_the_beach_hurlburt_1219-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T170000
-DTEND:20261219T200000
-SUMMARY:🎬 Movie on the Beach (December)
-DESCRIPTION:Hurlburt Outdoor Recreation & Marina screens a movie on the sa
- nd the third Saturday of every month. It is free and open to all ages\, t
- he movie begins at sunset\, and KT's Kraken Tiki Bar is open until 7 PM. 
- Bring beach chairs and blankets. Base access: the page does not say who m
- ay enter. Hurlburt Field is an active installation\, so a DoD ID holder o
- r sponsor is the practical way in.\nPrice: Free\nArea: Destin & Fort Walt
- on\nTimes: Saturday 12/19 · 5:00 PM to 8:00 PM\nChecked against the venu
- e's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-movie-
- on-the-beach-hurlburt-1219.html
-LOCATION:Hurlburt Outdoor Recreation & Marina\, 100 Corlew Rd\, Hurlburt F
- ield\, FL 32544
-URL:https://coastaleventures.com/events/ev-movie-on-the-beach-hurlburt-121
- 9.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_bicentennial_park_christmas_lights_1214-2026-12-19@coast-guide
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261224
-SUMMARY:🎄 Christmas at Bicentennial Park Light Display
-DESCRIPTION:Baldwin County Bicentennial Park in Stockton hosts Christmas a
- t Bicentennial Park\, a holiday light display with the theme A Christmas 
- Kingdom: Lights\, Wonder\, and Tradition. The county lists nightly hours 
- of 5 to 9 PM through December 23\, with drive-through and trolley ride op
- tions and no charge to enter.\nPrice: Free\nTimes: Now through Wednesday 
- 12/23 · 5:00 PM to 9:00 PM\nChecked against the venue's own page on 2026
- -12-14\nhttps://coastaleventures.com/events/ev-bicentennial-park-christma
- s-lights-1214.html
-LOCATION:Baldwin County Bicentennial Park\, 51233 State Highway 225\, Stoc
- kton\, AL
-URL:https://coastaleventures.com/events/ev-bicentennial-park-christmas-lig
- hts-1214.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_disney_lorcana_league_1010-2026-12-20@coast-guide
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:🎲 Disney Lorcana League
-DESCRIPTION:Disney Lorcana League is casual league play at GameMasters Gui
- ld in Crestview. Players earn league points toward prizes and promo cards
- \, and you can borrow a deck or buy one. The shop describes it as great f
- or families. Casual play is free\, tournaments vary in price\, and a free
-  Carde.io account is needed to earn promos.\nPrice: Free\nTimes: Sundays 
- (confirm the time with the store)\nChecked against the venue's own page o
- n 2026-12-14\nhttps://coastaleventures.com/events/ev-disney-lorcana-leagu
- e-1010.html
-LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
-URL:https://coastaleventures.com/events/ev-disney-lorcana-league-1010.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_pokemon_league_at_trinity_games_1004-2026-12-20@coast-guide
-DTSTAMP:20261220T000000Z
-DTSTART:20261220T130000
-DTEND:20261220T160000
-SUMMARY:🎲 Pokémon League at Trinity Games
-DESCRIPTION:Pokémon League at Trinity Games is a free weekly play session
-  every Sunday from 1-4 PM at the shop in Pensacola. Trinity Games is a Wi
- zards-certified Magic and trading card store with open play tables. The s
- hop also runs other Pokémon events.\nPrice: Free\nArea: Pensacola\nTimes
- : Sundays · 1 PM-4 PM\nChecked against the venue's own page on 2026-10-0
- 3\nhttps://coastaleventures.com/events/ev-pokemon-league-at-trinity-games
- -1004.html
-LOCATION:Trinity Games\, 2400 W Michigan Ave Unit 27\, Pensacola\, FL 3252
- 6
-URL:https://coastaleventures.com/events/ev-pokemon-league-at-trinity-games
- -1004.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_tacky_jacks_orange_beach_lunch_with_santa_1220-2026-12-20@coast-gui
@@ -639,6 +348,25 @@ LOCATION:Tacky Jacks Orange Beach\, 27206 Safe Harbor Drive\, Orange Beach
  \, AL 36561
 URL:https://coastaleventures.com/events/ev-tacky-jacks-orange-beach-lunch-
  with-santa-1220.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bicentennial_park_christmas_lights_1214-2026-12-20@coast-guide
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261224
+SUMMARY:🎄 Christmas at Bicentennial Park Light Display
+DESCRIPTION:Baldwin County Bicentennial Park in Stockton hosts Christmas a
+ t Bicentennial Park\, a holiday light display with the theme A Christmas 
+ Kingdom: Lights\, Wonder\, and Tradition. The county lists nightly hours 
+ of 5 to 9 PM through December 23\, with drive-through and trolley ride op
+ tions and no charge to enter.\nPrice: Free\nTimes: Now through Wednesday 
+ 12/23 · 5:00 PM to 9:00 PM\nChecked against the venue's own page on 2026
+ -12-14\nhttps://coastaleventures.com/events/ev-bicentennial-park-christma
+ s-lights-1214.html
+LOCATION:Baldwin County Bicentennial Park\, 51233 State Highway 225\, Stoc
+ kton\, AL
+URL:https://coastaleventures.com/events/ev-bicentennial-park-christmas-lig
+ hts-1214.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_emerald_collectibles_pokemon_casual_league_1220-2026-12-20@coast-gu
@@ -1036,6 +764,51 @@ URL:https://coastaleventures.com/events/ev-bar45-friday-live-music-1204.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_palafox-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T090000
+DTEND:20261226T140000
+SUMMARY:🛒 Palafox Market
+DESCRIPTION:A big Saturday market fills downtown with produce\, local make
+ rs\, art\, and food. A free trolley runs between plazas. It is stroller-f
+ riendly.\nPrice: Free\nArea: Pensacola\nTimes: Saturdays · 9 AM-2 PM\nCh
+ ecked against the venue's own page on 2026-12-14\nhttps://coastaleventure
+ s.com/events/ev-palafox.html
+LOCATION:MLK Jr. Plaza + Plaza Ferdinand\, Downtown Pensacola\, 200 N Pala
+ fox St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-palafox.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grandblvd_mkt-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T090000
+DTEND:20261226T130000
+SUMMARY:🛒 Grand Boulevard Farmers' Market
+DESCRIPTION:A Saturday farmers and makers market fills the Sandestin green
+ \, with local honey\, produce\, and kettle corn. Pair it with a Destin/Ba
+ ytowne day.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturdays ·
+  9 AM-1 PM\nChecked against the venue's own page on 2026-12-14\nhttps://c
+ oastaleventures.com/events/ev-grandblvd-mkt.html
+LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Blvd\, Mira
+ mar Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-grandblvd-mkt.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_parkrun-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T073000
+DTEND:20261226T093000
+SUMMARY:🏃 Parkrun: Free Timed 5K (Rec Plex North)
+DESCRIPTION:A free\, timed\, all-comers 5K runs every Saturday. Walk\, run
+ \, or push the jogging stroller. The kids can earn official times too\, w
+ ith one-time free barcode registration.\nPrice: Free\nArea: Pensacola\nTi
+ mes: Saturdays · 7:30 AM\nChecked against the venue's own page on 2026-1
+ 2-14\nhttps://coastaleventures.com/events/ev-parkrun.html
+LOCATION:UWF Rec Plex North Field\, 11000 University Pkwy\, Pensacola\, FL
+  32514
+URL:https://coastaleventures.com/events/ev-parkrun.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2026-12-26@coast-guide
 DTSTAMP:20261226T000000Z
 DTSTART:20261226T080000
@@ -1053,6 +826,62 @@ LOCATION:Fort Walton Beach Landing Park\, 139 Brooks St SE\, Fort Walton B
  each\, FL 32547
 URL:https://coastaleventures.com/events/ev-downtown-fwb-saturday-market-09
  12.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grand_boulevard_farmers_market_1024-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T090000
+DTEND:20261226T130000
+SUMMARY:🛒 Grand Boulevard Farmers Market
+DESCRIPTION:Grand Boulevard holds an open-air farmers market every Saturda
+ y morning in Grand Park\, between Cantina Laredo and Tommy Bahama. Vendor
+ s sell produce\, meats\, dairy\, eggs\, honey\, baked goods\, artisanal f
+ oods and handmade goods. The market runs year-round in a walkable shoppin
+ g district.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturdays ·
+  9:00 AM to 1:00 PM\nChecked against the venue's own page on 2026-12-14\n
+ https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-102
+ 4.html
+LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Boulevard\,
+  Miramar Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-
+ 1024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ocean_hour_december_cleanups_1205-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T084500
+DTEND:20261226T104500
+SUMMARY:🤝 Ocean Hour Saturday cleanups in December
+DESCRIPTION:Ocean Hour volunteers pick up litter for an hour on Saturday m
+ ornings at a different spot each week. On December 5 one crew meets at th
+ e Bob Sikes Fishing Pier parking lot on Pensacola Beach. The group suppli
+ es cleanup gear\, so bring closed toe shoes\, water and sunscreen.\nPrice
+ : Free\nArea: Pensacola Beach & Perdido\nTimes: Saturdays 12/5\, 12/12\, 
+ 12/19 and 12/26 · 8:45 AM\nChecked against the venue's own page on 2026-
+ 12-14\nhttps://coastaleventures.com/events/ev-ocean-hour-december-cleanup
+ s-1205.html
+LOCATION:Ocean Hour cleanup sites around Pensacola\, 400 Pensacola Beach B
+ lvd\, Pensacola Beach\, FL 32561
+URL:https://coastaleventures.com/events/ev-ocean-hour-december-cleanups-12
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bar45_line_dancing_1205-2026-12-26@coast-guide
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T160000
+DTEND:20261226T180000
+SUMMARY:💃 Saturday line dancing at Bar45 inside One Club Gulf Shores
+DESCRIPTION:Bar45 hosts a line dancing night every Saturday inside One Clu
+ b Gulf Shores. Happy hour runs from 4:00 PM to 6:00 PM\, then a professio
+ nal instructor teaches the steps starting at 7:00 PM. The listing says be
+ ginners are welcome and admission is free.\nPrice: Free\nArea: Orange Bea
+ ch & Gulf Shores\nTimes: Saturdays · happy hour 4:00 PM to 6:00 PM\, dan
+ ce lesson 7:00 PM to 9:00 PM\nChecked against the venue's own page on 202
+ 6-12-02\nhttps://coastaleventures.com/events/ev-bar45-line-dancing-1205.h
+ tml
+LOCATION:Bar45 at One Club Gulf Shores\, 20050 Oak Road East\, Gulf Shores
+ \, AL 36542
+URL:https://coastaleventures.com/events/ev-bar45-line-dancing-1205.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_andy_ds_roadhouse_horseshoe_kitty_1226-2026-12-26@coast-guide
@@ -1821,5 +1650,24 @@ LOCATION:Coastal Arts Center of Orange Beach\, 26389 Canal Rd\, Orange Bea
  ch\, AL 36561
 URL:https://coastaleventures.com/events/ev-orange-beach-festival-of-art-03
  13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_opera_at_the_library_hansel_gretel_0320-2027-03-20@coast-guide
+DTSTAMP:20270320T000000Z
+DTSTART:20270320T110000
+DTEND:20270320T130000
+SUMMARY:🎨 Opera at the Library: Hansel and Gretel vs. The Witch
+DESCRIPTION:Pensacola Opera performs a 40 minute retelling of Hansel and G
+ retel for audiences of all ages at the downtown Pensacola Library. The sh
+ ow asks whether the children learned to find their own way out of the woo
+ ds and whether the Witch became a force for good. Library shows are compl
+ etely free with no RSVP or tickets required\, though the company offers a
+ n optional RSVP so it can plan for attendance.\nPrice: Free\nArea: Pensac
+ ola\nTimes: Saturday 3/20 · 11:00 AM\nChecked against the venue's own pa
+ ge on 2026-12-14\nhttps://coastaleventures.com/events/ev-opera-at-the-lib
+ rary-hansel-gretel-0320.html
+LOCATION:Pensacola Library\, 239 N Spring St.\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-opera-at-the-library-hansel-gre
+ tel-0320.html
 END:VEVENT
 END:VCALENDAR
