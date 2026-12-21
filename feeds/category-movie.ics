@@ -25,46 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_crescent_its_a_wonderful_life_1220-2026-12-20@coastaleventures.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:It's a Wonderful Life on the big screen at the Crescent Theater
-LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL 36602
-DESCRIPTION:Sunday 12/20 · 2:00 PM and 6:00 PM\n\nThe Crescent Theater sho
- ws Frank Capra's Christmas classic with James Stewart as George Bailey on 
- its big screen\, with two showings on Sunday 12/20 at 2:00 PM and 6:00 PM.
-  The theater rates it all ages. A second matinee runs Thursday 12/24 at 2:
- 00 PM.\n\nPrice: from $8\n\nDetails: https://coastaleventures.com/events/e
- v-crescent-its-a-wonderful-life-1220.html
-URL:https://coastaleventures.com/events/ev-crescent-its-a-wonderful-life-12
- 20.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_lagunas_holiday_movies_1206-2026-12-20@coastaleventures.com
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=America/Chicago:20261220T140000
-DTEND;TZID=America/Chicago:20261220T150000
-SUMMARY:Holiday movies on the big screen at Laguna's
-LOCATION:Laguna's Beach Bar + Grill\, 460 Pensacola Beach Blvd\, Pensacola 
- Beach\, FL 32561
-DESCRIPTION:Sundays 12/6\, 12/13 and 12/20 · 2:00 PM\n\nLaguna's shows a h
- oliday movie at 2:00 PM on three Sundays: The Polar Express (G) on Decembe
- r 6\, How the Grinch Stole Christmas (PG) on December 13 and Elf (PG) on D
- ecember 20. Hot chocolate\, popcorn and other snacks are for sale\, and ou
- tside food and drinks are not allowed.\n\nPrice: No published price\n\nDet
- ails: https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.h
- tml
-URL:https://coastaleventures.com/events/ev-lagunas-holiday-movies-1206.html
-CATEGORIES:Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_daphne_library_movie_pajama_party_1221-2026-12-21@coastaleventures.c
  om
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T150000
 SUMMARY:Movie Pajama Party: Toy Story 5 at the Daphne Public Library
@@ -82,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
  res.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/Chicago:20261222T103000
 DTEND;TZID=America/Chicago:20261222T114500
 SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
@@ -103,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/Chicago:20261222T160000
 DTEND;TZID=America/Chicago:20261222T170000
 SUMMARY:Movie Night at Milton Library
@@ -120,7 +83,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
@@ -138,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
@@ -157,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T170000
 SUMMARY:Movie Night at Milton Library
@@ -174,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/Chicago:20270123T100000
 DTEND;TZID=America/Chicago:20270123T110000
 SUMMARY:Family Movie: Moana at the Mary Esther Library
