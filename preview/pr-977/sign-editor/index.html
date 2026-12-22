@@ -127,7 +127,7 @@ button:disabled{opacity:.4}
   }
   function redrawOthers() { hkPlace(root, D.boards[st.ph], work[st.biz][st.ph], lib(), { phase: st.ph }); }
   function handles() { var p = piece(), hW = $("hW"), hH = $("hH"); if (!st.prop || !p || st.all || p.hide) { hW.style.display = hH.style.display = "none"; return; }
-    var g = root.querySelector('.hk_sp[data-piece="' + p.id + '"]'); if (!g) { hW.style.display = hH.style.display = "none"; return; }
+    var g = root.querySelector('[data-spboard="' + st.prop + '"] .hk_sp[data-piece="' + p.id + '"]'); if (!g) { hW.style.display = hH.style.display = "none"; return; }
     var f = F(), w = p.w * f[2], h = w / lib()[p.id].ar * (p.sy || 1), m = g.getScreenCTM(), wr = $("stagewrap").getBoundingClientRect();
     var at = function (el, x, y) { el.style.display = "flex"; el.style.left = (m.a * x + m.c * y + m.e - wr.left) + "px"; el.style.top = (m.b * x + m.d * y + m.f - wr.top) + "px"; };
     /* the dots sit a thumb's edge OUTSIDE the piece, so a small piece can still be taken hold of by its middle */
@@ -164,10 +164,19 @@ button:disabled{opacity:.4}
     return g; }
   function start(e) {
     if (!root) return; var t = e.touches ? Array.prototype.slice.call(e.touches) : [e]; if (e.cancelable) e.preventDefault();
+    /* A finger that lands on a piece keeps sending its movement to THAT drawn piece, and the piece is redrawn (so thrown away) the moment it is touched.
+       Without this the drag died under his finger. The thrown-away piece passes the movement on itself. */
+    if (e.touches && e.target && !e.target.__hkfwd) { var tg = e.target; tg.__hkfwd = 1;
+      tg.addEventListener("touchmove", function (ev) { if (!tg.isConnected) move(ev); }, { passive: false });
+      tg.addEventListener("touchend", function (ev) { if (!tg.isConnected) end(ev); }); tg.addEventListener("touchcancel", function (ev) { if (!tg.isConnected) end(ev); }); }
     if (!st.prop) { gs = { tap: true, x: t[0].clientX, y: t[0].clientY, target: e.target }; return; }
     var hd = e.target.closest && e.target.closest(".hd");
-    if (hd && piece() && t.length === 1) {   /* a second finger that lands on a gold dot is still a pinch */ var g = root.querySelector('.hk_sp[data-piece="' + st.sel + '"]'); mark(); gs = { mode: hd.id === "hW" ? "w" : "h", inv: g.getScreenCTM().inverse(), p0: clone(piece()) }; return; }
-    if (t.length === 1) { var hit = e.target.closest && e.target.closest(".hk_sp"); if (hit && !st.all) { st.sel = hit.getAttribute("data-piece"); }
+    if (hd && piece() && t.length === 1) {   /* a second finger that lands on a gold dot is still a pinch */ var g = root.querySelector('[data-spboard="' + st.prop + '"] .hk_sp[data-piece="' + st.sel + '"]'); mark(); gs = { mode: hd.id === "hW" ? "w" : "h", inv: g.getScreenCTM().inverse(), p0: clone(piece()) }; return; }
+    if (t.length === 1) { var hit = e.target.closest && e.target.closest(".hk_sp"); if (hit && !hit.closest('[data-spboard="' + st.prop + '"]')) hit = null;   /* a piece on some other sign never takes the tap */
+      /* something in the scene drawn over the sign (a light, a rope) can lie over a piece: the finger still means the piece under it */
+      if (!hit) { var cand = root.querySelectorAll('[data-spboard="' + st.prop + '"] .hk_sp'); var inside = function (el) { var cr = el.getBoundingClientRect(); return t[0].clientX >= cr.left && t[0].clientX <= cr.right && t[0].clientY >= cr.top && t[0].clientY <= cr.bottom; };
+        for (var ci = cand.length - 1; ci >= 0; ci--) { if (cand[ci].getAttribute("pointer-events") === "none" || !inside(cand[ci])) continue; if (!hit) hit = cand[ci]; if (cand[ci].getAttribute("data-piece") === st.sel) { hit = cand[ci]; break; } } }   /* the piece he already holds wins where two overlap */
+      if (hit && !st.all) { st.sel = hit.getAttribute("data-piece"); }
       var ps = targets(); if (!ps.length) { draw(); return; } mark(); var b0 = toBoard(t[0].clientX, t[0].clientY);
       gs = { mode: "move", b0: b0, start: ps.map(function (p) { return { p: p, x: p.x, y: p.y }; }), moved: false }; draw(); return; }
     if (t.length >= 2) { var ps2 = targets(); if (!ps2.length) return; if (!gs || gs.mode !== "move" || !gs.moved) { if (gs && gs.mode === "move") undo.pop(); mark(); }
@@ -193,7 +202,8 @@ button:disabled{opacity:.4}
     if (was.tap) { var hit = was.target.closest && was.target.closest("[data-spprop]"), key = hit && hit.getAttribute("data-spprop");
       if (!key) { /* a tap near a sign counts: the nearest sign within a thumb's width */
         var best = null, bd = 60; Object.keys(D.boards[st.ph]).forEach(function (k) { if (k.charAt(0) === "_") return; var el = root.querySelector('[data-spboard="' + k + '"]'); if (!el) return; var r = el.getBoundingClientRect(), d = Math.hypot((r.left + r.right) / 2 - was.x, (r.top + r.bottom) / 2 - was.y); if (d < bd) { bd = d; best = k; } }); key = best; }
-      if (key && D.boards[st.ph][key]) { st.prop = key; var b = board(), first = b.pieces.filter(function (p) { return !p.hide; })[0]; st.sel = first ? first.id : null; st.all = false; view(); draw(); } return; }
+      /* the sign opens with nothing picked, so no gold dots sit over the words: they come once he taps a piece (Main, 12/22) */
+      if (key && D.boards[st.ph][key]) { st.prop = key; st.sel = null; st.all = false; view(); draw(); } return; }
     guides(null); if (was.mode === "move" && !was.moved) undo.pop(); $("undo").disabled = !undo.length; draw();
   }
   var sw = $("stagewrap");
@@ -234,28 +244,36 @@ button:disabled{opacity:.4}
       draw(a === "centre" ? { x: 0.5, y: 0.5 } : null); if (a === "centre") setTimeout(function () { guides(null); }, 900); }
   });
 
-  /* ---- save: only what changed from the first placement, one board whole at a time ---- */
-  function changed(only) { var out = {}; Object.keys(work).forEach(function (slug) { if (only && slug !== only) return; ["day", "night"].forEach(function (ph) { Object.keys(work[slug][ph]).forEach(function (k) {
-      if (JSON.stringify(work[slug][ph][k]) !== JSON.stringify(D.defaults[slug][ph][k])) { ((out[slug] = out[slug] || {})[ph] = out[slug][ph] || {})[k] = work[slug][ph][k]; } }); }); }); return out; }
-  /* THE ONE PLACE A SAVE LEAVES THE PHONE. Main can replace window.hkSignSave to save with no GitHub step; it is given the
-     save as an object and a file name, and returns words to show Gray. The default opens GitHub's new-file page, filled in,
-     the way Edit layout does (J68): he taps the green button there and nothing is copied by hand. */
-  window.hkSignSave = window.hkSignSave || function (payload, name) {
-    var repo = (location.search.match(/[?&]repo=([^&]+)/) || [])[1] || "grayhicks/gca-widget";
-    var url = "https://github.com/" + repo + "/new/main?filename=content/sponsors/placements/saves/" + name + "&value=" + encodeURIComponent(JSON.stringify(payload));
-    window.__hkSignLastSave = { url: url, payload: payload, name: name };
-    if (url.length > 7600) return null;
-    try { window.open(url, "_blank", "noopener"); } catch (e) {}
-    return "GitHub opened. Tap the green \u201cCommit changes\u201d button there and it is saved.";
-  };
-  function save() { var stamp = new Date().toISOString().replace(/[:.]/g, "-"), all = changed(), n = Object.keys(all).length;
-    if (!n) { $("saved").textContent = "Nothing has been moved yet, so there is nothing to save."; return; }
-    var msg = window.hkSignSave({ v: 1, at: stamp, data: all }, stamp + ".json");
-    if (msg == null) { /* too much for one link: this business now, the rest on the next taps */
-      var one = changed(st.biz); if (!Object.keys(one).length) { var nx = Object.keys(all)[0]; one = changed(nx); }
-      var who = Object.keys(one)[0]; msg = window.hkSignSave({ v: 1, at: stamp, data: one }, stamp + "-" + who + ".json");
-      msg = (msg || "That sign has too many changes for one save. Tell Main.") + " Saved " + D.names[who] + " only: pick the next business and tap Save again."; }
-    $("saved").textContent = msg; }
+  /* ---- save: only the boards he changed, packed small (sign_draw.js pack) ---- */
+  var BRANCH = "claude/j107-five-pitches", LIMIT = +((location.search.match(/[?&]limit=(\d+)/) || [])[1] || 7000), SENT = "hk_sign_editor_sent_v1";
+  function changedBoards() { var out = []; Object.keys(work).forEach(function (slug) { ["day", "night"].forEach(function (ph) { Object.keys(work[slug][ph]).forEach(function (k) {
+      if (JSON.stringify(work[slug][ph][k]) !== JSON.stringify(D.defaults[slug][ph][k])) out.push([slug, ph, k]); }); }); }); return out; }
+  var urlFor = function (text, name) { var repo = (location.search.match(/[?&]repo=([^&]+)/) || [])[1] || "grayhicks/gca-widget";
+    return "https://github.com/" + repo + "/new/" + BRANCH + "?filename=content/sponsors/placements/saves/" + name + "&value=" + encodeURIComponent(text); };
+  /* THE ONE PLACE A SAVE LEAVES THE PHONE. Main can replace window.hkSignSave to save with no GitHub step: it is given the
+     packed text and a file name and returns true when it has taken it. The default opens GitHub's new-file page on the pull
+     request's own branch (never main, so a save cannot start a live deploy), filled in, the way Edit layout does (J68). */
+  window.hkSignSave = window.hkSignSave || function (text, name) { var url = urlFor(text, name); (window.__hkSignSaves = window.__hkSignSaves || []).push({ url: url, text: text, name: name }); try { window.open(url, "_blank", "noopener"); } catch (e) {} return true; };
+  /* what one tap of Save sends: everything, if it fits one link; else the next business not yet sent; else, for a business too
+     big for a link, its next few boards. The page cannot see GitHub, so it never says "saved": it says what it opened, what
+     to tap there, and what is still to send. Nothing is cleared from the phone, so Save always works again. */
+  function save() {
+    var all = changedBoards(); if (!all.length) { $("saved").textContent = "Nothing has been moved yet, so there is nothing to save."; return; }
+    var sig = function (q) { return q.join("/") + "=" + JSON.stringify(work[q[0]][q[1]][q[2]]); };
+    var sent = {}; try { sent = JSON.parse(localStorage.getItem(SENT) || "{}"); } catch (e) {}
+    var todo = all.filter(function (q) { return sent[q.join("/")] !== sig(q); });
+    var again = !todo.length; if (again) { todo = all; sent = {}; }
+    var fits = function (qs) { return urlFor(hkSign.pack(qs, work, D.defaults, D.pieces), "0000-00-00T00-00-00-000Z-00.sp").length <= LIMIT; };
+    var batch = todo;
+    if (!fits(batch)) { var first = todo[0][0]; batch = todo.filter(function (q) { return q[0] === first; });      /* one business */
+      if (!fits(batch)) { var some = []; for (var i = 0; i < batch.length; i++) { if (!fits(some.concat([batch[i]]))) break; some.push(batch[i]); } batch = some.length ? some : [batch[0]]; } }   /* a few of its boards */
+    var stamp = new Date().toISOString().replace(/[:.]/g, "-"), n = (+localStorage.getItem(SENT + "_n") || 0) + 1; try { localStorage.setItem(SENT + "_n", n); } catch (e) {}
+    window.hkSignSave(hkSign.pack(batch, work, D.defaults, D.pieces), stamp + "-" + String(n).padStart(2, "0") + ".sp");
+    batch.forEach(function (q) { sent[q.join("/")] = sig(q); }); try { localStorage.setItem(SENT, JSON.stringify(sent)); } catch (e) {}
+    var left = todo.filter(function (q) { return batch.indexOf(q) < 0; }), names = function (qs) { var o = []; qs.forEach(function (q) { if (o.indexOf(D.names[q[0]]) < 0) o.push(D.names[q[0]]); }); return o.join(", "); };
+    $("saved").textContent = "Opened a page for " + names(batch) + " (" + batch.length + (batch.length === 1 ? " sign" : " signs") + "). Tap the green \u201cCommit changes\u201d button on the page that opened."
+      + (left.length ? " Still to send: " + names(left) + " (" + left.length + (left.length === 1 ? " sign" : " signs") + "). Come back here and tap Save again for the next." : " That is all of it. Your work stays on this phone, and Save will send it all again any time.");
+  }
 
   /* ---- start ---- */
   fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {
@@ -263,7 +281,7 @@ button:disabled{opacity:.4}
     try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) work[s][ph][b] = k.work[s][ph][b]; }); }); }); } catch (e) {}
     var row = $("bizrow"); Object.keys(D.names).forEach(function (s) { var b = document.createElement("button"); b.textContent = D.names[s]; b.setAttribute("data-biz", s); row.appendChild(b); });
     st.biz = (location.hash.match(/biz=([a-z-]+)/) || [])[1] || Object.keys(D.names)[0]; if (!D.names[st.biz]) st.biz = Object.keys(D.names)[0];
-    window.__hkSign = { st: st, work: function () { return work; }, changed: changed };
+    window.__hkSign = { st: st, work: function () { return work; }, changed: changedBoards };
     mount();
   });
   window.addEventListener("resize", function () { if (root) { view(); handles(); } });

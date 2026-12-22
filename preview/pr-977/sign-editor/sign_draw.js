@@ -55,7 +55,7 @@
       var w = p.w * F[2], h = w / piece.ar * (p.sy || 1), cx = F[0] + p.x * F[2], cy = F[1] + p.y * F[3];
       var g = el("g", { "class": "hk_sp" + (opt.sel === p.id ? " hk_spsel" : ""), "data-piece": p.id, "data-i": i,
         transform: "translate(" + r4(cx) + " " + r4(cy) + ") rotate(" + (p.rot || 0) + ") skewX(" + (p.lean || 0) + ")" });
-      if (p.hide) g.setAttribute("opacity", "0.22");
+      if (p.hide) { g.setAttribute("opacity", "0.22"); if (opt.sel !== p.id) g.setAttribute("pointer-events", "none"); }   /* a hidden piece's ghost never takes the finger from the piece he can see; he picks it from the list */
       var href = versionFor(piece, p, faceLum), dim = opt.phase === "night" ? "filter:brightness(.82) saturate(.92)" : "";
       if (!p.bend) g.appendChild(el("image", { href: href, x: r4(-w / 2), y: r4(-h / 2), width: r4(w), height: r4(h), preserveAspectRatio: "none", style: dim }));
       else { /* an arc: the piece in upright strips, each riding a curve, so lettering follows the canopy or the banner's wave */
@@ -87,5 +87,36 @@
   function fitOne(p, piece, F) { var q = Object.assign({}, p, { x: 0.5, y: 0.5 }), c = corners(q, piece, F), xs = c.map(function (v) { return v[0]; }), ys = c.map(function (v) { return v[1]; });
     var s = Math.min(0.85 * F[2] / (Math.max.apply(null, xs) - Math.min.apply(null, xs)), 0.85 * F[3] / (Math.max.apply(null, ys) - Math.min.apply(null, ys))); q.w = r4(p.w * s); return q; }
 
-  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, lum: lum };
+  /* ---- THE PACKED SAVE (12/22, Main: a business with every board touched made a 13,071-character link; the limit is 7,600).
+     One line of text that a link carries as it is: only letters, digits and - _ . ! ~ * ' ( ), none of which a link has to
+     escape. Shape:   v2  then, per business  *<code>  then, per board  !<d|n><board letter>(<face hex or 0>)  then, per piece in
+     drawing order  '<piece number>.<x>.<y>.<w>[.<sy>[.<rot>[.<lean>[.<bend>[.<flags>]]]]]   (x, y, w in ten-thousandths, sy in
+     thousandths, rot and bend in tenths; trailing values still at 1, 0, 0, 0, 0 are left off; flags 1 hidden, 2 other version,
+     4 own version)  or  '<piece number>_  for a piece still exactly where it started. A board in a save replaces that board whole. */
+  var BIZ = { "frisky-boat-tours": "fm", "seville-quarter": "sq", "bongos-fun-center": "bf", "bamboo-willies": "bw", "perfect-plain": "pp" };
+  var BRD = { plane: "p", parasail: "a", sign: "g", cart: "c", beachday: "l", beachnight: "b", ship: "h", funnel: "f" };
+  var inv = function (o) { var r = {}; for (var k in o) r[o[k]] = k; return r; };
+  function packBoard(slug, ph, key, b, def, pieces) {
+    var ids = pieces[slug].map(function (e) { return e.id; }), dp = {}; (def && def.pieces || []).forEach(function (p) { dp[p.id] = JSON.stringify(p); });
+    var s = "!" + ph.charAt(0) + BRD[key] + "(" + (b.face ? String(b.face).replace("#", "") : "0") + ")";
+    b.pieces.forEach(function (p) { var n = ids.indexOf(p.id).toString(36); if (dp[p.id] === JSON.stringify(p)) { s += "'" + n + "_"; return; }
+      var f = (p.hide ? 1 : 0) + (p.alt === true ? 2 : 0) + (p.alt === false ? 4 : 0), v = [Math.round(p.x * 1e4), Math.round(p.y * 1e4), Math.round(p.w * 1e4), Math.round((p.sy == null ? 1 : p.sy) * 1e4), Math.round((p.rot || 0) * 10), Math.round(p.lean || 0), Math.round((p.bend || 0) * 10), f], d = [null, null, null, 10000, 0, 0, 0, 0];
+      while (v.length > 3 && v[v.length - 1] === d[v.length - 1]) v.pop(); s += "'" + n + "." + v.join("."); });
+    return s; }
+  /* boards: [[slug, ph, key], ...] -> the packed line */
+  function pack(boards, work, defaults, pieces) { var out = "v2", last = null;
+    boards.forEach(function (q) { if (q[0] !== last) { out += "*" + BIZ[q[0]]; last = q[0]; } out += packBoard(q[0], q[1], q[2], work[q[0]][q[1]][q[2]], defaults[q[0]] && defaults[q[0]][q[1]] && defaults[q[0]][q[1]][q[2]], pieces); }); return out; }
+  /* the packed line -> { slug: { day|night: { board: { face, pieces } } } }, the same shape the first saves had */
+  function unpack(text, defaults, pieces) { text = String(text).trim(); if (text.slice(0, 2) !== "v2") throw new Error("not a packed sign save"); var BZ = inv(BIZ), BD = inv(BRD), out = {};
+    text.slice(2).split("*").filter(Boolean).forEach(function (bz) { var parts = bz.split("!"), slug = BZ[parts[0]]; if (!slug) throw new Error("unknown business " + parts[0]); var ids = pieces[slug].map(function (e) { return e.id; });
+      parts.slice(1).forEach(function (bs) { var ph = bs.charAt(0) === "n" ? "night" : "day", key = BD[bs.charAt(1)], m = bs.match(/^..\(([0-9a-fA-F]+)\)(.*)$/); if (!key || !m) throw new Error("bad board " + bs.slice(0, 12));
+        var def = {}; ((defaults[slug] && defaults[slug][ph] && defaults[slug][ph][key] || {}).pieces || []).forEach(function (p) { def[p.id] = p; });
+        var b = { face: m[1] === "0" ? "" : "#" + m[1], pieces: [] };
+        m[2].split("'").filter(Boolean).forEach(function (ps) { if (ps.slice(-1) === "_") { var id0 = ids[parseInt(ps.slice(0, -1), 36)]; b.pieces.push(JSON.parse(JSON.stringify(def[id0]))); return; }
+          var v = ps.split("."), id = ids[parseInt(v[0], 36)], n = v.slice(1).map(Number), f = n[7] || 0, p = { id: id, x: n[0] / 1e4, y: n[1] / 1e4, w: n[2] / 1e4, sy: n[3] == null ? 1 : n[3] / 1e4, rot: (n[4] || 0) / 10, lean: n[5] || 0, bend: (n[6] || 0) / 10 };
+          if (f & 1) p.hide = true; if (f & 2) p.alt = true; if (f & 4) p.alt = false; b.pieces.push(p); });
+        ((out[slug] = out[slug] || {})[ph] = out[slug][ph] || {})[key] = b; }); });
+    return out; }
+
+  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, lum: lum, pack: pack, unpack: unpack };
 })(typeof window !== "undefined" ? window : globalThis);
