@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Coastal Eventures//Events feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coastal Eventures: Movies
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev_fwb_library_nightmare_before_christmas_1222-2026-12-22@coastaleventu
+ res.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261222T103000
+DTEND;TZID=America/Chicago:20261222T114500
+SUMMARY:Family Movie at the Fort Walton Beach Library: The Nightmare Before
+  Christmas
+LOCATION:Fort Walton Beach Library\, 185 Miracle Strip Parkway SE\, Fort Wa
+ lton Beach\, FL 32548
+DESCRIPTION:Tuesday 12/22 · 10:30 AM to 11:45 AM\n\nThe Fort Walton Beach 
+ Library shows The Nightmare Before Christmas\, rated PG\, on Tuesday\, Dec
+ ember 22\, as part of its winter break Family Movie Series. The movie star
+ ts at 10:30 AM and guests can join at any time. Kids get popcorn and color
+ ing sheets while they watch.\n\nPrice: No published price\n\nDetails: http
+ s://coastaleventures.com/events/ev-fwb-library-nightmare-before-christmas-
+ 1222.html
+URL:https://coastaleventures.com/events/ev-fwb-library-nightmare-before-chr
+ istmas-1222.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_milton_movie_night_1222-2026-12-22@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261222T160000
+DTEND;TZID=America/Chicago:20261222T170000
+SUMMARY:Movie Night at Milton Library
+LOCATION:Milton Library\, 5541 Alabama Street\, Milton\, FL 32570
+DESCRIPTION:Tuesday 12/22 · 4:00 PM to 6:00 PM · Tuesday 12/29 · 4:00 PM
+  to 6:00 PM\n\nThe Milton Library shows a movie at 4:00 PM on two Tuesdays
+  at the end of December\, and the Friends of the Milton Library provide re
+ freshments. The county page does not name either film. The window on the c
+ alendar runs from 4:00 PM to 6:00 PM.\n\nPrice: No published price\n\nDeta
+ ils: https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+URL:https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_crescent_its_a_wonderful_life_1224-2026-12-24@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:It's a Wonderful Life Christmas Eve matinee at the Crescent Theater
+LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL 36602
+DESCRIPTION:Thursday 12/24 · 2:00 PM (doors 1:30 PM)\n\nThe Crescent Theat
+ er shows It's a Wonderful Life with James Stewart on its big screen Christ
+ mas Eve afternoon at 2:00 PM. The theater rates it all ages and prices kid
+ s 12 and under at $8. It makes a quiet plan before Christmas dinner.\n\nPr
+ ice: from $8\n\nDetails: https://coastaleventures.com/events/ev-crescent-i
+ ts-a-wonderful-life-1224.html
+URL:https://coastaleventures.com/events/ev-crescent-its-a-wonderful-life-12
+ 24.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_crescent_limo_ride_film_1228-2026-12-28@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:Limo Ride: The Greatest Bar Story Ever Told at the Crescent Theater
+LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL 36602
+DESCRIPTION:Monday 12/28 and Tuesday 12/29 · 7:00 PM (doors 6:00 PM)\n\nLi
+ mo Ride tells the true story of ten friends whose New Year's tradition of 
+ running into the Gulf of Mexico goes badly wrong after they hire a sketchy
+  limousine. The story is told by the people who lived it\, with a feature-
+ length re-creation. It plays the Crescent Theater two nights\, and guests 
+ must be 18 or older.\n\nPrice: from $15\n\nDetails: https://coastaleventur
+ es.com/events/ev-crescent-limo-ride-film-1228.html
+URL:https://coastaleventures.com/events/ev-crescent-limo-ride-film-1228.htm
+ l
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_milton_movie_night_1222-2026-12-29@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261229T160000
+DTEND;TZID=America/Chicago:20261229T170000
+SUMMARY:Movie Night at Milton Library
+LOCATION:Milton Library\, 5541 Alabama Street\, Milton\, FL 32570
+DESCRIPTION:Tuesday 12/22 · 4:00 PM to 6:00 PM · Tuesday 12/29 · 4:00 PM
+  to 6:00 PM\n\nThe Milton Library shows a movie at 4:00 PM on two Tuesdays
+  at the end of December\, and the Friends of the Milton Library provide re
+ freshments. The county page does not name either film. The window on the c
+ alendar runs from 4:00 PM to 6:00 PM.\n\nPrice: No published price\n\nDeta
+ ils: https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+URL:https://coastaleventures.com/events/ev-milton-movie-night-1222.html
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mary_esther_library_moana_0123-2027-01-23@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270123T100000
+DTEND;TZID=America/Chicago:20270123T110000
+SUMMARY:Family Movie: Moana at the Mary Esther Library
+LOCATION:Mary Esther Library\, 100 W. Hollywood Blvd\, Mary Esther\, FL 325
+ 69
+DESCRIPTION:Saturday 1/23 · 10:00 AM\n\nThe Mary Esther Library shows the 
+ live action Moana on a Saturday morning. The film is rated PG and runs 1 h
+ our and 55 minutes. It follows the daughter of a Polynesian chief who leav
+ es her island to find adventure and save her community. The library page o
+ ffers online registration.\n\nPrice: No published price\n\nDetails: https:
+ //coastaleventures.com/events/ev-mary-esther-library-moana-0123.html
+URL:https://coastaleventures.com/events/ev-mary-esther-library-moana-0123.h
+ tml
+CATEGORIES:Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

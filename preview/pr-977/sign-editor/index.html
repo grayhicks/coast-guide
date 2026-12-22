@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<title>Sign editor · Coastal Eventures</title>
+<style>
+/* The sign editor (R-886, Gray 12/22). Made for a thumb on the closed Fold (360 to 390 px) and the open one (about 700).
+   Every button is 44 px or taller and says what it does in words. */
+:root{--navy:#14263A;--ink:#F4EEDD;--gold:#F2C14E;--line:#31475E;--panel:#1B3149;--red:#FF4B4B}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--navy);color:var(--ink);font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
+body{min-height:100vh;display:flex;flex-direction:column}
+h1{font-size:16px;line-height:20px;padding:8px 10px 2px}
+.row{display:flex;gap:6px;padding:6px 8px;overflow-x:auto;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+button{min-height:44px;min-width:44px;flex:none;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 14.5px/1.15 inherit;font-family:inherit;white-space:nowrap;touch-action:manipulation}
+button.on{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+button.go{background:#1E7A5A;border-color:#1E7A5A;color:#fff}
+button:disabled{opacity:.4}
+#stagewrap{position:relative;background:#0b1620;touch-action:none;user-select:none;-webkit-user-select:none}
+#stage{width:100%;overflow:hidden;touch-action:none}
+#stage svg{display:block;width:100%;height:100%;touch-action:none}
+.hk_sp{cursor:grab}
+.hd{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;display:none;align-items:center;justify-content:center;touch-action:none;z-index:5}
+.hd i{width:22px;height:22px;border-radius:50%;background:var(--gold);border:3px solid #1a1405;box-shadow:0 2px 6px #000a;display:block}
+.hd b{position:absolute;top:36px;left:50%;transform:translateX(-50%);font-size:11px;background:#000a;color:#fff;padding:1px 5px;border-radius:5px;white-space:nowrap}
+#hint{padding:6px 10px;font-size:14px;color:#C9D6E2;min-height:32px}
+#hint.bad{color:var(--red);font-weight:800}
+#tools{display:none;flex-direction:column}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px 8px}
+.grid button{white-space:normal;padding:4px 4px;font-size:13.5px}
+.lab{padding:8px 10px 0;font-size:12.5px;letter-spacing:.3px;color:#9FB2C5;font-weight:800}
+.sw{width:44px;min-width:44px;padding:0;border:2px solid #0008}.sw.on{outline:3px solid var(--gold);outline-offset:1px}
+.sw.asis{width:auto;padding:6px 10px}
+#bar{position:sticky;bottom:0;display:flex;gap:6px;padding:8px;background:#0E1C2B;border-top:1px solid var(--line);margin-top:auto;z-index:6}
+#bar button{flex:1 1 0;padding:6px 4px;white-space:normal}
+#saved{padding:6px 10px;font-size:13.5px;color:#BFE3D3;min-height:0}
+@media (min-width:640px){
+  body.sign{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);grid-template-rows:auto auto auto 1fr auto;column-gap:4px}
+  body.sign h1,body.sign #bizrow,body.sign #bar{grid-column:1 / -1}
+  body.sign #stagewrap{grid-column:1;grid-row:3 / 5;align-self:start}
+  body.sign #phaserow{grid-column:2;grid-row:3}
+  body.sign #side{grid-column:2;grid-row:4;overflow:auto}
+}
+</style></head><body>
+<h1 id="title">Sign editor</h1>
+<div class="row" id="bizrow"></div>
+<div class="row" id="phaserow"><button data-ph="day" class="on">Day</button><button data-ph="night">Night</button><button id="back" style="display:none">See whole beach</button></div>
+<div id="stagewrap"><div id="stage"></div>
+  <div class="hd" id="hW"><i></i><b>wider</b></div><div class="hd" id="hH"><i></i><b>taller</b></div></div>
+<div id="side">
+<div id="hint">Loading the beach…</div>
+<div id="tools">
+  <div class="lab">PIECES ON THIS SIGN (tap one, or drag it)</div>
+  <div class="row" id="layers"></div>
+  <div class="row"><button data-act="all">Move all together</button><button data-act="hide">Hide</button><button data-act="front">Bring to front</button><button data-act="alt">Light / dark version</button></div>
+  <div class="lab">FIT</div>
+  <div class="grid"><button data-act="centre">Centre</button><button data-act="fit">Fit</button><button data-act="bigger">Bigger</button><button data-act="smaller">Smaller</button>
+    <button data-act="wider">Wider</button><button data-act="narrower">Narrower</button><button data-act="taller">Taller</button><button data-act="shorter">Shorter</button></div>
+  <div class="lab">TURN AND SHAPE</div>
+  <div class="grid"><button data-act="tiltl">Tilt left</button><button data-act="tiltr">Tilt right</button><button data-act="leanl">Lean left</button><button data-act="leanr">Lean right</button>
+    <button data-act="bendu">Bend up</button><button data-act="bendd">Bend down</button><button data-act="flat">Straighten</button><button data-act="resetsign">Reset this sign</button></div>
+  <div class="lab">NUDGE ONE STEP</div>
+  <div class="grid"><button data-act="left">Left</button><button data-act="right">Right</button><button data-act="up">Up</button><button data-act="down">Down</button></div>
+  <div class="lab">SIGN COLOUR</div>
+  <div class="row" id="colors"></div>
+  <div class="row"><button data-act="tonight" id="tonight">Use on night too</button></div>
+</div>
+<div id="saved"></div>
+</div>
+<div id="bar"><button data-act="undo" id="undo" disabled>Undo</button><button data-act="save" class="go">Save</button></div>
+
+<script src="sign_draw.js"></script>
+<script src="paint.js"></script>
+<script>
+(function () {
+  "use strict";
+  var LS = "hk_sign_editor_v1", D = null, scenes = {}, root = null, work = null, undo = [];
+  var st = { biz: null, ph: "day", prop: null, sel: null, all: false };
+  var $ = function (id) { return document.getElementById(id); }, stage = $("stage"), hint = $("hint");
+  var NAMES = { plane: "Banner plane", parasail: "Parasail", sign: "Pier sign", cart: "Cooler cart", beachday: "Lifeguard stand", beachnight: "Beach sign", ship: "Night ship", funnel: "Ship's funnel" };
+  var clone = function (o) { return JSON.parse(JSON.stringify(o)); }, r4 = function (v) { return Math.round(v * 10000) / 10000; };
+  var say = function (t, bad) { hint.textContent = t; hint.className = bad ? "bad" : ""; };
+  var lib = function () { var o = {}; D.pieces[st.biz].forEach(function (e) { o[e.id] = { ar: e.ar, tone: e.tone, alt: !!e.alt, href: "pieces/" + e.file, altHref: e.alt ? "pieces/" + e.alt : "", label: e.label }; }); return o; };
+  var board = function () { return st.prop ? work[st.biz][st.ph][st.prop] : null; };
+  var F = function () { var b = D.boards[st.ph][st.prop]; return b.face || b.box; };
+  var piece = function () { var b = board(); return b && b.pieces.filter(function (p) { return p.id === st.sel; })[0] || null; };
+  var targets = function () { var b = board(); if (!b) return []; return st.all ? b.pieces.filter(function (p) { return !p.hide; }) : (piece() ? [piece()] : []); };
+
+  /* ---- keeping: every change is written to the phone at once ---- */
+  var keep = function () { try { localStorage.setItem(LS, JSON.stringify({ v: 1, work: work, at: Date.now() })); } catch (e) {} };
+  var mark = function () { undo.push(JSON.stringify({ w: work[st.biz], sel: st.sel })); if (undo.length > 80) undo.shift(); $("undo").disabled = false; };
+
+  /* ---- the scene ---- */
+  function loadScene(cb) { var k = st.ph; if (scenes[k]) return cb(); fetch("scene_" + k + ".svg").then(function (r) { return r.text(); }).then(function (t) { scenes[k] = t; cb(); }); }
+  function mount() {
+    loadScene(function () {
+      stage.innerHTML = scenes[st.ph]; root = stage.querySelector("svg"); root.removeAttribute("width"); root.removeAttribute("height");
+      root.__vb = root.getAttribute("viewBox"); root.__par = root.getAttribute("preserveAspectRatio");
+      /* the whole prop in their colours, painted once on a fresh copy of the scene (the painter reads the scene's own colours) */
+      hkPlace(root, D.boards[st.ph], work[st.biz][st.ph], lib(), { phase: st.ph });
+      if (D.packs[st.biz]) hkPackPaint(root, D.packs[st.biz], D.refs, st.ph, true);
+      if (st.prop && !D.boards[st.ph][st.prop]) st.prop = null;
+      view(); draw();
+    });
+  }
+  function view() {
+    var wide = window.innerWidth >= 640;
+    if (!st.prop) { root.setAttribute("viewBox", root.__vb); root.setAttribute("preserveAspectRatio", root.__par); stage.style.aspectRatio = ""; stage.style.height = Math.round(stage.clientWidth * 296 / 430) + "px"; return; }   /* a whole number of pixels, the same as render.js, so the two pictures can be laid over each other */
+    /* this sign fills the screen: the box of its face, in the scene's own units, with room round it for fingers */
+    root.setAttribute("viewBox", root.__vb); root.setAttribute("preserveAspectRatio", root.__par);
+    var par = root.querySelector('[data-spboard="' + st.prop + '"]'), f = F(), m = root.getScreenCTM().inverse().multiply(par.getScreenCTM());
+    var xs = [], ys = []; [[f[0], f[1]], [f[0] + f[2], f[1]], [f[0], f[1] + f[3]], [f[0] + f[2], f[1] + f[3]]].forEach(function (q) { xs.push(m.a * q[0] + m.c * q[1] + m.e); ys.push(m.b * q[0] + m.d * q[1] + m.f); });
+    var x1 = Math.min.apply(null, xs), x2 = Math.max.apply(null, xs), y1 = Math.min.apply(null, ys), y2 = Math.max.apply(null, ys), w = x2 - x1, h = y2 - y1;
+    var mx = w * 0.3, my = Math.max(h * 0.55, w * 0.18);
+    root.setAttribute("viewBox", r4(x1 - mx) + " " + r4(y1 - my) + " " + r4(w + 2 * mx) + " " + r4(h + 2 * my)); root.setAttribute("preserveAspectRatio", "xMidYMid meet");
+    stage.style.aspectRatio = ""; stage.style.height = Math.round(Math.min(window.innerHeight * (wide ? 0.62 : 0.44), stage.clientWidth * (h + 2 * my) / (w + 2 * mx))) + "px";
+  }
+  function guides(g) { Array.prototype.forEach.call(root.querySelectorAll(".hk_guide"), function (e) { e.remove(); }); if (!g || !st.prop) return;
+    var par = root.querySelector('[data-spboard="' + st.prop + '"]'), f = F(), NS = "http://www.w3.org/2000/svg";
+    var line = function (x1, y1, x2, y2) { var l = document.createElementNS(NS, "line"); l.setAttribute("class", "hk_guide"); l.setAttribute("x1", x1); l.setAttribute("y1", y1); l.setAttribute("x2", x2); l.setAttribute("y2", y2); l.setAttribute("stroke", "#ff3df2"); l.setAttribute("stroke-width", "1.6"); l.setAttribute("vector-effect", "non-scaling-stroke"); par.appendChild(l); };
+    if (g.x != null) line(f[0] + g.x * f[2], f[1] - f[3], f[0] + g.x * f[2], f[1] + 2 * f[3]);
+    if (g.y != null) line(f[0] - f[2], f[1] + g.y * f[3], f[0] + 2 * f[2], f[1] + g.y * f[3]); }
+  function draw(g) {
+    if (!root) return; var L = lib();
+    if (st.prop) { hkDrawBoard(root, st.prop, F(), board(), L, { phase: st.ph, edit: true, sel: st.all ? null : st.sel }); }
+    guides(g); handles(); ui(); keep();
+  }
+  function redrawOthers() { hkPlace(root, D.boards[st.ph], work[st.biz][st.ph], lib(), { phase: st.ph }); }
+  function handles() { var p = piece(), hW = $("hW"), hH = $("hH"); if (!st.prop || !p || st.all || p.hide) { hW.style.display = hH.style.display = "none"; return; }
+    var g = root.querySelector('.hk_sp[data-piece="' + p.id + '"]'); if (!g) { hW.style.display = hH.style.display = "none"; return; }
+    var f = F(), w = p.w * f[2], h = w / lib()[p.id].ar * (p.sy || 1), m = g.getScreenCTM(), wr = $("stagewrap").getBoundingClientRect();
+    var at = function (el, x, y) { el.style.display = "flex"; el.style.left = (m.a * x + m.c * y + m.e - wr.left) + "px"; el.style.top = (m.b * x + m.d * y + m.f - wr.top) + "px"; };
+    /* the dots sit a thumb's edge OUTSIDE the piece, so a small piece can still be taken hold of by its middle */
+    var c0 = [m.e - wr.left, m.f - wr.top], out = function (el) { var x = parseFloat(el.style.left) - c0[0], y = parseFloat(el.style.top) - c0[1], d = Math.hypot(x, y) || 1; el.style.left = (c0[0] + x * (d + 20) / d) + "px"; el.style.top = (c0[1] + y * (d + 20) / d) + "px"; };
+    at(hW, w / 2, 0); out(hW); at(hH, 0, h / 2); out(hH); }
+  function ui() {
+    document.body.className = st.prop ? "sign" : ""; $("tools").style.display = st.prop ? "flex" : "none"; $("back").style.display = st.prop ? "" : "none";
+    $("title").textContent = st.prop ? NAMES[st.prop] + " · " + D.names[st.biz] + " · " + (st.ph === "day" ? "day" : "night") : "Sign editor · tap a sign to fit its logo";
+    Array.prototype.forEach.call(document.querySelectorAll("#phaserow [data-ph]"), function (b) { b.className = b.getAttribute("data-ph") === st.ph ? "on" : ""; });
+    Array.prototype.forEach.call(document.querySelectorAll("#bizrow button"), function (b) { b.className = b.getAttribute("data-biz") === st.biz ? "on" : ""; });
+    if (!st.prop) { say("Tap a sign on the beach. Day and Night each have their own signs."); return; }
+    var b = board(), L = lib(), lay = $("layers"); lay.innerHTML = "";
+    b.pieces.forEach(function (p) { var x = document.createElement("button"); x.textContent = L[p.id].label + (p.hide ? " (hidden)" : ""); x.className = (!st.all && st.sel === p.id) ? "on" : ""; x.onclick = function () { st.sel = p.id; st.all = false; draw(); }; lay.appendChild(x); });
+    document.querySelector('[data-act="all"]').className = st.all ? "on" : "";
+    var p = piece(); document.querySelector('[data-act="hide"]').textContent = p && p.hide ? "Bring back" : "Hide";
+    document.querySelector('[data-act="alt"]').style.display = p && L[p.id].alt ? "" : "none";
+    var co = $("colors"); co.innerHTML = "";
+    var mk = function (c, label) { var x = document.createElement("button"); x.className = "sw" + (label ? " asis" : "") + ((b.face || "") === c ? " on" : ""); if (c) x.style.background = c; x.textContent = label || ""; x.setAttribute("aria-label", label || ("Sign colour " + c)); x.onclick = function () { mark(); b.face = c; draw(); }; co.appendChild(x); };
+    D.meta[st.biz].colors.forEach(function (c) { mk(c); }); mk("", "As the beach draws it");
+    var night = { sign: "sign", cart: "cart", beachday: "beachnight" }[st.prop]; $("tonight").style.display = st.ph === "day" && night && D.boards.night[night] ? "" : "none";
+    var out = b.pieces.some(function (q) { return !q.hide && hkSign.outside(q, L[q.id], F()); });
+    if (out) say("Red box: that piece runs past the edge of the sign.", true);
+    else if (st.all) say("Moving every piece together. One finger moves, two fingers size and turn.");
+    else if (p) say(L[p.id].label + ": one finger moves, two fingers size and turn. Gold dots stretch.");
+    else say("Tap a piece on the sign, or pick one from the list.");
+  }
+
+  /* ---- fingers ---- */
+  var gs = null;
+  var toBoard = function (cx, cy) { var par = root.querySelector('[data-spboard="' + st.prop + '"]'), pt = root.createSVGPoint(); pt.x = cx; pt.y = cy; return pt.matrixTransform(par.getScreenCTM().inverse()); };
+  function snap(p, L, f) { var g = {}, T = 0.022, hw = p.w / 2, hh = p.w * f[2] / L[p.id].ar * (p.sy || 1) / f[3] / 2, flat = Math.abs(p.rot || 0) < 0.6 && Math.abs(p.lean || 0) < 0.6;
+    if (Math.abs(p.x - 0.5) < T) { p.x = 0.5; g.x = 0.5; } else if (flat && Math.abs(p.x - hw) < T) { p.x = r4(hw); g.x = 0; } else if (flat && Math.abs(p.x + hw - 1) < T) { p.x = r4(1 - hw); g.x = 1; }
+    if (Math.abs(p.y - 0.5) < T) { p.y = 0.5; g.y = 0.5; } else if (flat && Math.abs(p.y - hh) < T) { p.y = r4(hh); g.y = 0; } else if (flat && Math.abs(p.y + hh - 1) < T) { p.y = r4(1 - hh); g.y = 1; }
+    return g; }
+  function start(e) {
+    if (!root) return; var t = e.touches ? Array.prototype.slice.call(e.touches) : [e]; if (e.cancelable) e.preventDefault();
+    if (!st.prop) { gs = { tap: true, x: t[0].clientX, y: t[0].clientY, target: e.target }; return; }
+    var hd = e.target.closest && e.target.closest(".hd");
+    if (hd && piece() && t.length === 1) {   /* a second finger that lands on a gold dot is still a pinch */ var g = root.querySelector('.hk_sp[data-piece="' + st.sel + '"]'); mark(); gs = { mode: hd.id === "hW" ? "w" : "h", inv: g.getScreenCTM().inverse(), p0: clone(piece()) }; return; }
+    if (t.length === 1) { var hit = e.target.closest && e.target.closest(".hk_sp"); if (hit && !st.all) { st.sel = hit.getAttribute("data-piece"); }
+      var ps = targets(); if (!ps.length) { draw(); return; } mark(); var b0 = toBoard(t[0].clientX, t[0].clientY);
+      gs = { mode: "move", b0: b0, start: ps.map(function (p) { return { p: p, x: p.x, y: p.y }; }), moved: false }; draw(); return; }
+    if (t.length >= 2) { var ps2 = targets(); if (!ps2.length) return; if (!gs || gs.mode !== "move" || !gs.moved) { if (gs && gs.mode === "move") undo.pop(); mark(); }
+      var dx = t[1].clientX - t[0].clientX, dy = t[1].clientY - t[0].clientY, cx = ps2.reduce(function (a, p) { return a + p.x; }, 0) / ps2.length, cy = ps2.reduce(function (a, p) { return a + p.y; }, 0) / ps2.length;
+      gs = { mode: "pinch", d0: Math.hypot(dx, dy) || 1, a0: Math.atan2(dy, dx), cx: cx, cy: cy, start: ps2.map(function (p) { return { p: p, w: p.w, rot: p.rot || 0, x: p.x, y: p.y }; }) }; }
+  }
+  function move(e) {
+    if (!gs || !root) return; var t = e.touches ? Array.prototype.slice.call(e.touches) : [e]; if (e.cancelable) e.preventDefault();
+    if (gs.tap) { if (Math.hypot(t[0].clientX - gs.x, t[0].clientY - gs.y) > 10) gs.tap = false; return; }
+    var f = F(), L = lib(), g = null;
+    if (gs.mode === "move" && t.length === 1) { var b = toBoard(t[0].clientX, t[0].clientY), dx = (b.x - gs.b0.x) / f[2], dy = (b.y - gs.b0.y) / f[3]; gs.moved = true;
+      gs.start.forEach(function (s) { s.p.x = r4(s.x + dx); s.p.y = r4(s.y + dy); }); if (gs.start.length === 1) g = snap(gs.start[0].p, L, f); }
+    else if (gs.mode === "pinch" && t.length >= 2) { var ddx = t[1].clientX - t[0].clientX, ddy = t[1].clientY - t[0].clientY, s = Math.hypot(ddx, ddy) / gs.d0, a = (Math.atan2(ddy, ddx) - gs.a0) * 180 / Math.PI;
+      if (Math.abs(a) < 2.5) a = 0;                                     /* a pinch that is not a twist stays level */
+      gs.start.forEach(function (q) { q.p.w = r4(Math.max(0.02, q.w * s)); q.p.rot = Math.round((q.rot + a) * 10) / 10; if (gs.start.length > 1) { q.p.x = r4(gs.cx + (q.x - gs.cx) * s); q.p.y = r4(gs.cy + (q.y - gs.cy) * s); } }); }
+    else if (gs.mode === "w" || gs.mode === "h") { var p = piece(), pt = root.createSVGPoint(); pt.x = t[0].clientX; pt.y = t[0].clientY; var l = pt.matrixTransform(gs.inv), ar = L[p.id].ar, w0 = gs.p0.w * f[2], h0 = w0 / ar * (gs.p0.sy || 1);
+      if (gs.mode === "w") { var w = Math.max(0.03 * f[2], 2 * Math.abs(l.x)); p.w = r4(w / f[2]); p.sy = r4(h0 * ar / w); }      /* wider or narrower, the height held */
+      else { var h = Math.max(0.03 * f[3], 2 * Math.abs(l.y)); p.sy = r4(h * ar / w0); } }
+    draw(g);
+  }
+  function end(e) {
+    if (!gs) return; var was = gs; if (e.touches && e.touches.length) { if (was.mode === "pinch") gs = null; return; } gs = null;
+    if (was.tap) { var hit = was.target.closest && was.target.closest("[data-spprop]"), key = hit && hit.getAttribute("data-spprop");
+      if (!key) { /* a tap near a sign counts: the nearest sign within a thumb's width */
+        var best = null, bd = 60; Object.keys(D.boards[st.ph]).forEach(function (k) { if (k.charAt(0) === "_") return; var el = root.querySelector('[data-spboard="' + k + '"]'); if (!el) return; var r = el.getBoundingClientRect(), d = Math.hypot((r.left + r.right) / 2 - was.x, (r.top + r.bottom) / 2 - was.y); if (d < bd) { bd = d; best = k; } }); key = best; }
+      if (key && D.boards[st.ph][key]) { st.prop = key; var b = board(), first = b.pieces.filter(function (p) { return !p.hide; })[0]; st.sel = first ? first.id : null; st.all = false; view(); draw(); } return; }
+    guides(null); if (was.mode === "move" && !was.moved) undo.pop(); $("undo").disabled = !undo.length; draw();
+  }
+  var sw = $("stagewrap");
+  sw.addEventListener("touchstart", start, { passive: false }); sw.addEventListener("touchmove", move, { passive: false }); sw.addEventListener("touchend", end); sw.addEventListener("touchcancel", end);
+  var md = false; sw.addEventListener("mousedown", function (e) { md = true; start(e); }); window.addEventListener("mousemove", function (e) { if (md) move(e); }); window.addEventListener("mouseup", function (e) { if (md) { md = false; end(e); } });
+
+  /* ---- buttons ---- */
+  var ACT = {
+    centre: function (p) { p.x = 0.5; p.y = 0.5; }, fit: function (p, L, f) { Object.assign(p, hkSign.fitOne(p, L[p.id], f)); },
+    bigger: function (p) { p.w = r4(p.w * 1.06); }, smaller: function (p) { p.w = r4(p.w / 1.06); },
+    wider: function (p) { p.w = r4(p.w * 1.06); p.sy = r4((p.sy || 1) / 1.06); }, narrower: function (p) { p.w = r4(p.w / 1.06); p.sy = r4((p.sy || 1) * 1.06); },
+    taller: function (p) { p.sy = r4((p.sy || 1) * 1.06); }, shorter: function (p) { p.sy = r4((p.sy || 1) / 1.06); },
+    tiltl: function (p) { p.rot = Math.round(((p.rot || 0) - 1) * 10) / 10; }, tiltr: function (p) { p.rot = Math.round(((p.rot || 0) + 1) * 10) / 10; },
+    leanl: function (p) { p.lean = (p.lean || 0) + 2; }, leanr: function (p) { p.lean = (p.lean || 0) - 2; },
+    bendu: function (p) { p.bend = Math.round(((p.bend || 0) + 0.1) * 10) / 10; }, bendd: function (p) { p.bend = Math.round(((p.bend || 0) - 0.1) * 10) / 10; },
+    flat: function (p) { p.rot = 0; p.lean = 0; p.bend = 0; p.sy = 1; },
+    left: function (p) { p.x = r4(p.x - 0.005); }, right: function (p) { p.x = r4(p.x + 0.005); }, up: function (p) { p.y = r4(p.y - 0.005); }, down: function (p) { p.y = r4(p.y + 0.005); } };
+  document.addEventListener("click", function (e) {
+    var bt = e.target.closest("button"); if (!bt) return; var a = bt.getAttribute("data-act"), ph = bt.getAttribute("data-ph"), bz = bt.getAttribute("data-biz");
+    if (bz) { st.biz = bz; st.prop = null; st.sel = null; undo = []; $("undo").disabled = true; mount(); return; }
+    if (ph) { st.ph = ph; if (st.prop && !D.boards[ph][st.prop]) st.prop = null; mount(); return; }
+    if (bt.id === "back") { st.prop = null; st.sel = null; redrawOthers(); view(); draw(); return; }
+    if (!a) return;
+    if (a === "save") return save();
+    if (a === "undo") { var u = undo.pop(); if (u) { u = JSON.parse(u); work[st.biz] = u.w; st.sel = u.sel; } $("undo").disabled = !undo.length; if (st.prop) draw(); else { redrawOthers(); draw(); } return; }
+    if (!st.prop) return; var b = board(), L = lib(), f = F();
+    if (a === "all") { st.all = !st.all; draw(); return; }
+    if (a === "resetsign") { mark(); work[st.biz][st.ph][st.prop] = clone(D.defaults[st.biz][st.ph][st.prop]); var f1 = board().pieces.filter(function (p) { return !p.hide; })[0]; st.sel = f1 ? f1.id : null; draw(); return; }
+    if (a === "tonight") { var map = { sign: "sign", cart: "cart", beachday: "beachnight" }, to = map[st.prop]; if (!to) return; mark(); work[st.biz].night[to] = clone(work[st.biz].day[st.prop]); keep(); $("saved").textContent = "Copied to the night " + NAMES[to].toLowerCase() + "."; return; }
+    var p = piece();
+    if (a === "hide") { if (!p) return; mark(); p.hide = !p.hide; draw(); return; }
+    if (a === "front") { if (!p) return; mark(); b.pieces.splice(b.pieces.indexOf(p), 1); b.pieces.push(p); draw(); return; }
+    if (a === "alt") { if (!p) return; mark(); p.alt = !(p.alt === true); draw(); return; }
+    if (ACT[a]) { var ps = targets(); if (!ps.length) { say("Pick a piece first."); return; } mark();
+      if (st.all && (a === "bigger" || a === "smaller")) { var k = a === "bigger" ? 1.06 : 1 / 1.06, cx = ps.reduce(function (s, q) { return s + q.x; }, 0) / ps.length, cy = ps.reduce(function (s, q) { return s + q.y; }, 0) / ps.length; ps.forEach(function (q) { q.w = r4(q.w * k); q.x = r4(cx + (q.x - cx) * k); q.y = r4(cy + (q.y - cy) * k); }); }
+      else if (st.all && a === "centre") { var x1 = 9, x2 = -9, y1 = 9, y2 = -9; ps.forEach(function (q) { hkSign.corners(q, L[q.id], [0, 0, f[2], f[3]]).forEach(function (c) { x1 = Math.min(x1, c[0] / f[2]); x2 = Math.max(x2, c[0] / f[2]); y1 = Math.min(y1, c[1] / f[3]); y2 = Math.max(y2, c[1] / f[3]); }); }); var ox = 0.5 - (x1 + x2) / 2, oy = 0.5 - (y1 + y2) / 2; ps.forEach(function (q) { q.x = r4(q.x + ox); q.y = r4(q.y + oy); }); }
+      else ps.forEach(function (q) { ACT[a](q, L, f); });
+      draw(a === "centre" ? { x: 0.5, y: 0.5 } : null); if (a === "centre") setTimeout(function () { guides(null); }, 900); }
+  });
+
+  /* ---- save: only what changed from the first placement, one board whole at a time ---- */
+  function changed(only) { var out = {}; Object.keys(work).forEach(function (slug) { if (only && slug !== only) return; ["day", "night"].forEach(function (ph) { Object.keys(work[slug][ph]).forEach(function (k) {
+      if (JSON.stringify(work[slug][ph][k]) !== JSON.stringify(D.defaults[slug][ph][k])) { ((out[slug] = out[slug] || {})[ph] = out[slug][ph] || {})[k] = work[slug][ph][k]; } }); }); }); return out; }
+  /* THE ONE PLACE A SAVE LEAVES THE PHONE. Main can replace window.hkSignSave to save with no GitHub step; it is given the
+     save as an object and a file name, and returns words to show Gray. The default opens GitHub's new-file page, filled in,
+     the way Edit layout does (J68): he taps the green button there and nothing is copied by hand. */
+  window.hkSignSave = window.hkSignSave || function (payload, name) {
+    var repo = (location.search.match(/[?&]repo=([^&]+)/) || [])[1] || "grayhicks/gca-widget";
+    var url = "https://github.com/" + repo + "/new/main?filename=content/sponsors/placements/saves/" + name + "&value=" + encodeURIComponent(JSON.stringify(payload));
+    window.__hkSignLastSave = { url: url, payload: payload, name: name };
+    if (url.length > 7600) return null;
+    try { window.open(url, "_blank", "noopener"); } catch (e) {}
+    return "GitHub opened. Tap the green \u201cCommit changes\u201d button there and it is saved.";
+  };
+  function save() { var stamp = new Date().toISOString().replace(/[:.]/g, "-"), all = changed(), n = Object.keys(all).length;
+    if (!n) { $("saved").textContent = "Nothing has been moved yet, so there is nothing to save."; return; }
+    var msg = window.hkSignSave({ v: 1, at: stamp, data: all }, stamp + ".json");
+    if (msg == null) { /* too much for one link: this business now, the rest on the next taps */
+      var one = changed(st.biz); if (!Object.keys(one).length) { var nx = Object.keys(all)[0]; one = changed(nx); }
+      var who = Object.keys(one)[0]; msg = window.hkSignSave({ v: 1, at: stamp, data: one }, stamp + "-" + who + ".json");
+      msg = (msg || "That sign has too many changes for one save. Tell Main.") + " Saved " + D.names[who] + " only: pick the next business and tap Save again."; }
+    $("saved").textContent = msg; }
+
+  /* ---- start ---- */
+  fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {
+    D = d; work = clone(D.defaults);
+    try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) work[s][ph][b] = k.work[s][ph][b]; }); }); }); } catch (e) {}
+    var row = $("bizrow"); Object.keys(D.names).forEach(function (s) { var b = document.createElement("button"); b.textContent = D.names[s]; b.setAttribute("data-biz", s); row.appendChild(b); });
+    st.biz = (location.hash.match(/biz=([a-z-]+)/) || [])[1] || Object.keys(D.names)[0]; if (!D.names[st.biz]) st.biz = Object.keys(D.names)[0];
+    window.__hkSign = { st: st, work: function () { return work; }, changed: changed };
+    mount();
+  });
+  window.addEventListener("resize", function () { if (root) { view(); handles(); } });
+})();
+</script>
+</body></html>

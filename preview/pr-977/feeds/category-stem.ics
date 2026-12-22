@@ -1,0 +1,891 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Coastal Eventures//Events feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coastal Eventures: STEM and learning
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2026-12-22@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261222T160000
+DTEND;TZID=America/Chicago:20261222T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mpl_chess_for_everyone_ben_may_1028-2026-12-23@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261223T180000
+DTEND;TZID=America/Chicago:20261223T193000
+SUMMARY:Chess for Everyone at Ben May Main Library
+LOCATION:Ben May Main Library\, Armbrecht Briskman Meeting Room\, 701 Gover
+ nment Street\, Mobile\, AL 36602
+DESCRIPTION:Wednesdays · 6:00 PM to 7:30 PM\n\nThe Ben May Main Library ho
+ sts a weekly chess club in its meeting room on Wednesday evenings. Beginne
+ rs and experienced players are both welcome\, and no experience is needed.
+  The club runs from 6:00 to 7:30 PM.\n\nPrice: No published price\n\nDetai
+ ls: https://coastaleventures.com/events/ev-mpl-chess-for-everyone-ben-may-
+ 1028.html
+URL:https://coastaleventures.com/events/ev-mpl-chess-for-everyone-ben-may-1
+ 028.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2026-12-24@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261224T101500
+DTEND;TZID=America/Chicago:20261224T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2026-12-24@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261224T150000
+DTEND;TZID=America/Chicago:20261224T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2026-12-29@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261229T160000
+DTEND;TZID=America/Chicago:20261229T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mpl_chess_for_everyone_ben_may_1028-2026-12-30@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261230T180000
+DTEND;TZID=America/Chicago:20261230T193000
+SUMMARY:Chess for Everyone at Ben May Main Library
+LOCATION:Ben May Main Library\, Armbrecht Briskman Meeting Room\, 701 Gover
+ nment Street\, Mobile\, AL 36602
+DESCRIPTION:Wednesdays · 6:00 PM to 7:30 PM\n\nThe Ben May Main Library ho
+ sts a weekly chess club in its meeting room on Wednesday evenings. Beginne
+ rs and experienced players are both welcome\, and no experience is needed.
+  The club runs from 6:00 to 7:30 PM.\n\nPrice: No published price\n\nDetai
+ ls: https://coastaleventures.com/events/ev-mpl-chess-for-everyone-ben-may-
+ 1028.html
+URL:https://coastaleventures.com/events/ev-mpl-chess-for-everyone-ben-may-1
+ 028.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_exploreum_noon_year_1231-2026-12-31@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261231T093000
+DTEND;TZID=America/Chicago:20261231T140000
+SUMMARY:Happy Noon Year at the Exploreum Science Center
+LOCATION:Exploreum Science Center\, 65 Government Street\, Mobile\, AL 3660
+ 2
+DESCRIPTION:Thursday 12/31 · 9:30 AM to 2:00 PM\n\nThe Exploreum rings in 
+ the year at noon with element themed science demos\, hands-on STEM activit
+ ies and a family countdown to noon. The Elemental film plays in the dome t
+ heater at 10:00 AM and 2:00 PM\, with advance tickets encouraged. Holly Jo
+ lly Snowcones are on sale\, and the museum closes at 2:00 PM after the eve
+ nt.\n\nPrice: from $12\n\nDetails: https://coastaleventures.com/events/ev-
+ exploreum-noon-year-1231.html
+URL:https://coastaleventures.com/events/ev-exploreum-noon-year-1231.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2026-12-31@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261231T101500
+DTEND;TZID=America/Chicago:20261231T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ecsc_noon_years_eve_1231-2026-12-31@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261231T110000
+DTEND;TZID=America/Chicago:20261231T130000
+SUMMARY:Noon Year's Eve at the Emerald Coast Science Center
+LOCATION:Emerald Coast Science Center\, 31 Memorial Parkway SW\, Fort Walto
+ n Beach\, FL 32548
+DESCRIPTION:Thursday 12/31 · 11:00 AM to 1:00 PM\n\nThe Emerald Coast Scie
+ nce Center counts down to 2027 at noon instead of midnight. Kids make fire
+ works in a jar\, drink sparkling cider and take home party favors. Preregi
+ stration is required\, so book before the day.\n\nPrice: from $15\n\nDetai
+ ls: https://coastaleventures.com/events/ev-ecsc-noon-years-eve-1231.html
+URL:https://coastaleventures.com/events/ev-ecsc-noon-years-eve-1231.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2026-12-31@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20261231T150000
+DTEND;TZID=America/Chicago:20261231T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-05@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270105T160000
+DTEND;TZID=America/Chicago:20270105T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-01-07@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270107T101500
+DTEND;TZID=America/Chicago:20270107T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-07@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270107T150000
+DTEND;TZID=America/Chicago:20270107T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-12@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270112T160000
+DTEND;TZID=America/Chicago:20270112T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-01-14@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270114T101500
+DTEND;TZID=America/Chicago:20270114T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-14@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270114T150000
+DTEND;TZID=America/Chicago:20270114T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_homeschool_explorations_sound_off_0111-2027-01-19@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270119T090000
+DTEND;TZID=America/Chicago:20270119T130000
+SUMMARY:Homeschool Explorations: Sound Off! at the Pensacola MESS Hall
+LOCATION:Pensacola MESS Hall\, 418 E Wright Street\, Pensacola\, FL 32501
+DESCRIPTION:Tuesday 1/19 · 9:00 AM to 1:00 PM\n\nThe Pensacola MESS Hall r
+ uns Home School Science Explorations for students ages 7-12. Students dete
+ ct sound\, make sound and see sound in a loud but not too loud day of expe
+ riments. The class is a drop-off classroom program from 9 AM to 1 PM\, and
+  the museum exhibits are not open for exploration during it.\n\nPrice: fro
+ m $35\n\nDetails: https://coastaleventures.com/events/ev-homeschool-explor
+ ations-sound-off-0111.html
+URL:https://coastaleventures.com/events/ev-homeschool-explorations-sound-of
+ f-0111.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-19@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270119T160000
+DTEND;TZID=America/Chicago:20270119T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-01-21@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270121T101500
+DTEND;TZID=America/Chicago:20270121T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-21@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270121T150000
+DTEND;TZID=America/Chicago:20270121T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-26@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270126T160000
+DTEND;TZID=America/Chicago:20270126T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-01-28@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270128T101500
+DTEND;TZID=America/Chicago:20270128T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-28@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270128T150000
+DTEND;TZID=America/Chicago:20270128T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_homeschool_explorations_watery_world_0201-2027-02-01@coastaleventure
+ s.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270201T090000
+DTEND;TZID=America/Chicago:20270201T130000
+SUMMARY:Homeschool Explorations: Watery World at the Pensacola MESS Hall
+LOCATION:Pensacola MESS Hall\, 418 E Wright Street\, Pensacola\, FL 32501
+DESCRIPTION:Monday 2/1 · 9:00 AM to 1:00 PM\n\nThe Pensacola MESS Hall run
+ s Home School Science Explorations for students ages 7-12. Students invest
+ igate and experiment with water in surprising ways. The class is a drop-of
+ f classroom program from 9 AM to 1 PM\, and the museum exhibits are not op
+ en for exploration during it.\n\nPrice: from $35\n\nDetails: https://coast
+ aleventures.com/events/ev-homeschool-explorations-watery-world-0201.html
+URL:https://coastaleventures.com/events/ev-homeschool-explorations-watery-w
+ orld-0201.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-02@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270202T160000
+DTEND;TZID=America/Chicago:20270202T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-02-04@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270204T101500
+DTEND;TZID=America/Chicago:20270204T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-04@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270204T150000
+DTEND;TZID=America/Chicago:20270204T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-09@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270209T160000
+DTEND;TZID=America/Chicago:20270209T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-02-11@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270211T101500
+DTEND;TZID=America/Chicago:20270211T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-11@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270211T150000
+DTEND;TZID=America/Chicago:20270211T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-16@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270216T160000
+DTEND;TZID=America/Chicago:20270216T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-02-18@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270218T101500
+DTEND;TZID=America/Chicago:20270218T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-18@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270218T150000
+DTEND;TZID=America/Chicago:20270218T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bellingrath_naturenauts_soil_sleuths_0219-2027-02-19@coastaleventure
+ s.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270219T100000
+DTEND;TZID=America/Chicago:20270219T110000
+SUMMARY:NatureNauts Academy: Soil Sleuths at Bellingrath
+LOCATION:Bellingrath Gardens and Home\, 12401 Bellingrath Gardens Road\, Th
+ eodore\, AL 36582
+DESCRIPTION:Friday 2/19 · 10:00 AM\n\nBellingrath's NatureNauts Academy is
+  a monthly nature science workshop for kindergarten through eighth grade\,
+  led by educators. Students dig into how soil works. The session runs 10:0
+ 0 AM to 11:30 AM\, an adult chaperone must stay\, and garden admission is 
+ included in the ticket.\n\nPrice: No published price\n\nDetails: https://c
+ oastaleventures.com/events/ev-bellingrath-naturenauts-soil-sleuths-0219.ht
+ ml
+URL:https://coastaleventures.com/events/ev-bellingrath-naturenauts-soil-sle
+ uths-0219.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-23@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270223T160000
+DTEND;TZID=America/Chicago:20270223T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-02-25@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270225T101500
+DTEND;TZID=America/Chicago:20270225T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-25@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270225T150000
+DTEND;TZID=America/Chicago:20270225T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-02@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270302T160000
+DTEND;TZID=America/Chicago:20270302T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-03-04@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270304T101500
+DTEND;TZID=America/Chicago:20270304T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-04@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270304T150000
+DTEND;TZID=America/Chicago:20270304T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_homeschool_explorations_explore_space_0308-2027-03-08@coastaleventur
+ es.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270308T090000
+DTEND;TZID=America/Chicago:20270308T130000
+SUMMARY:Homeschool Explorations: Mission: Explore Space at the Pensacola ME
+ SS Hall
+LOCATION:Pensacola MESS Hall\, 418 E Wright Street\, Pensacola\, FL 32501
+DESCRIPTION:Monday 3/8 · 9:00 AM to 1:00 PM\n\nThe Pensacola MESS Hall run
+ s Home School Science Explorations for students ages 7-12. Students explor
+ e space without needing a rocket\, with out of this world hands-on activit
+ ies. The class is a drop-off classroom program from 9 AM to 1 PM\, and the
+  museum exhibits are not open for exploration during it.\n\nPrice: from $3
+ 5\n\nDetails: https://coastaleventures.com/events/ev-homeschool-exploratio
+ ns-explore-space-0308.html
+URL:https://coastaleventures.com/events/ev-homeschool-explorations-explore-
+ space-0308.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-09@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270309T160000
+DTEND;TZID=America/Chicago:20270309T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-03-11@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270311T101500
+DTEND;TZID=America/Chicago:20270311T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-11@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270311T150000
+DTEND;TZID=America/Chicago:20270311T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-16@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270316T160000
+DTEND;TZID=America/Chicago:20270316T170000
+SUMMARY:LEGO Fun Tuesday at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Tuesdays · 4:00 PM to 5:00 PM\n\nSemmes Regional Library runs 
+ a LEGO building challenge meant to encourage imagination alongside buildin
+ g skill\, for ages 6 through 18. It meets Tuesdays at 4 PM.\n\nPrice: No p
+ ublished price\n\nDetails: https://coastaleventures.com/events/ev-lego-fun
+ -tuesday-at-semmes-0908.html
+URL:https://coastaleventures.com/events/ev-lego-fun-tuesday-at-semmes-0908.
+ html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-03-18@coastaleventures.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270318T101500
+DTEND;TZID=America/Chicago:20270318T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-18@coastaleventures.c
+ om
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270318T150000
+DTEND;TZID=America/Chicago:20270318T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_homeschool_explorations_explore_nature_0405-2027-04-05@coastaleventu
+ res.com
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Chicago:20270405T090000
+DTEND;TZID=America/Chicago:20270405T130000
+SUMMARY:Homeschool Explorations: Explore Nature at the Pensacola MESS Hall
+LOCATION:Pensacola MESS Hall\, 418 E Wright Street\, Pensacola\, FL 32501
+DESCRIPTION:Monday 4/5 · 9:00 AM to 1:00 PM\n\nThe Pensacola MESS Hall run
+ s Home School Science Explorations for students ages 7-12. Students explor
+ e living things on land and in the sea in a day of hands-on biology. The c
+ lass is a drop-off classroom program from 9 AM to 1 PM\, and the museum ex
+ hibits are not open for exploration during it.\n\nPrice: from $35\n\nDetai
+ ls: https://coastaleventures.com/events/ev-homeschool-explorations-explore
+ -nature-0405.html
+URL:https://coastaleventures.com/events/ev-homeschool-explorations-explore-
+ nature-0405.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
