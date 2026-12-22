@@ -82,14 +82,19 @@ button:disabled{opacity:.4}
 (function () {
   "use strict";
   var LS = "hk_sign_editor_v1", D = null, scenes = {}, root = null, work = null, undo = [];
-  var st = { biz: null, ph: "day", prop: null, sel: null, all: false };
+  var st = { biz: null, ph: "day", prop: null, sub: null, sel: null, all: false };
+  /* The ship opens as ONE sign: its hull words and its smokestack emblem (Gray, 12/22: "it wouldnt let me update the emblem on
+     the ship"; the smokestack was 8 px wide and a tap on it opened the hull). The emblem is still kept as its own small sign in
+     the saves ("funnel"), so st.sub says which of the two the picked piece is on. K() is the sign the picked piece is on. */
+  var SUBS = { ship: ["funnel"] }, K = function () { return st.sub || st.prop; }, group = function () { return st.prop ? [st.prop].concat((SUBS[st.prop] || []).filter(function (k) { return D.boards[st.ph][k]; })) : []; };
+  var Fof = function (k) { var b = D.boards[st.ph][k]; return b.face || b.box; };
   var $ = function (id) { return document.getElementById(id); }, stage = $("stage"), hint = $("hint");
   var NAMES = { plane: "Banner plane", parasail: "Parasail", sign: "Pier sign", cart: "Cooler cart", beachday: "Lifeguard stand", beachnight: "Beach sign", ship: "Night ship", funnel: "Ship's funnel" };
   var clone = function (o) { return JSON.parse(JSON.stringify(o)); }, r4 = function (v) { return Math.round(v * 10000) / 10000; };
   var say = function (t, bad) { hint.textContent = t; hint.className = bad ? "bad" : ""; };
   var lib = function () { var o = {}; D.pieces[st.biz].forEach(function (e) { o[e.id] = { ar: e.ar, tone: e.tone, alt: !!e.alt, href: "pieces/" + e.file, altHref: e.alt ? "pieces/" + e.alt : "", label: e.label }; }); return o; };
-  var board = function () { return st.prop ? work[st.biz][st.ph][st.prop] : null; };
-  var F = function () { var b = D.boards[st.ph][st.prop]; return b.face || b.box; };
+  var board = function () { return st.prop ? work[st.biz][st.ph][K()] : null; };
+  var F = function () { return Fof(K()); };
   var piece = function () { var b = board(); return b && b.pieces.filter(function (p) { return p.id === st.sel; })[0] || null; };
   var targets = function () { var b = board(); if (!b) return []; return st.all ? b.pieces.filter(function (p) { return !p.hide; }) : (piece() ? [piece()] : []); };
 
@@ -115,27 +120,27 @@ button:disabled{opacity:.4}
     if (!st.prop) { root.setAttribute("viewBox", root.__vb); root.setAttribute("preserveAspectRatio", root.__par); stage.style.aspectRatio = ""; stage.style.height = Math.round(stage.clientWidth * 296 / 430) + "px"; return; }   /* a whole number of pixels, the same as render.js, so the two pictures can be laid over each other */
     /* this sign fills the screen: the box of its face, in the scene's own units, with room round it for fingers */
     root.setAttribute("viewBox", root.__vb); root.setAttribute("preserveAspectRatio", root.__par);
-    var par = root.querySelector('[data-spboard="' + st.prop + '"]'), f = F(), m = root.getScreenCTM().inverse().multiply(par.getScreenCTM());
-    var xs = [], ys = []; [[f[0], f[1]], [f[0] + f[2], f[1]], [f[0], f[1] + f[3]], [f[0] + f[2], f[1] + f[3]]].forEach(function (q) { xs.push(m.a * q[0] + m.c * q[1] + m.e); ys.push(m.b * q[0] + m.d * q[1] + m.f); });
+    var xs = [], ys = []; group().forEach(function (gk) { var par = root.querySelector('[data-spboard="' + gk + '"]'), f = Fof(gk), m = root.getScreenCTM().inverse().multiply(par.getScreenCTM());
+      [[f[0], f[1]], [f[0] + f[2], f[1]], [f[0], f[1] + f[3]], [f[0] + f[2], f[1] + f[3]]].forEach(function (q) { xs.push(m.a * q[0] + m.c * q[1] + m.e); ys.push(m.b * q[0] + m.d * q[1] + m.f); }); });
     var x1 = Math.min.apply(null, xs), x2 = Math.max.apply(null, xs), y1 = Math.min.apply(null, ys), y2 = Math.max.apply(null, ys), w = x2 - x1, h = y2 - y1;
-    var mx = w * 0.3, my = Math.max(h * 0.55, w * 0.18);
+    var mx = w * 0.3, my = Math.max(h * 0.55, w * 0.18); if (SUBS[st.prop]) { mx = w * 0.05; my = h * 0.22; }   /* the ship fills the screen edge to edge, so the smokestack is big enough for a finger */
     root.setAttribute("viewBox", r4(x1 - mx) + " " + r4(y1 - my) + " " + r4(w + 2 * mx) + " " + r4(h + 2 * my)); root.setAttribute("preserveAspectRatio", "xMidYMid meet");
     stage.style.aspectRatio = ""; stage.style.height = Math.round(Math.min(window.innerHeight * (wide ? 0.62 : 0.44), stage.clientWidth * (h + 2 * my) / (w + 2 * mx))) + "px";
   }
   function guides(g) { Array.prototype.forEach.call(root.querySelectorAll(".hk_guide"), function (e) { e.remove(); }); if (!g || !st.prop) return;
-    var par = root.querySelector('[data-spboard="' + st.prop + '"]'), f = F(), NS = "http://www.w3.org/2000/svg";
+    var par = root.querySelector('[data-spboard="' + K() + '"]'), f = F(), NS = "http://www.w3.org/2000/svg";
     var line = function (x1, y1, x2, y2) { var l = document.createElementNS(NS, "line"); l.setAttribute("class", "hk_guide"); l.setAttribute("x1", x1); l.setAttribute("y1", y1); l.setAttribute("x2", x2); l.setAttribute("y2", y2); l.setAttribute("stroke", "#ff3df2"); l.setAttribute("stroke-width", "1.6"); l.setAttribute("vector-effect", "non-scaling-stroke"); par.appendChild(l); };
     if (g.x != null) line(f[0] + g.x * f[2], f[1] - f[3], f[0] + g.x * f[2], f[1] + 2 * f[3]);
     if (g.y != null) line(f[0] - f[2], f[1] + g.y * f[3], f[0] + 2 * f[2], f[1] + g.y * f[3]); }
   function draw(g) {
     if (!root) return; var L = lib();
-    if (st.prop) { hkDrawBoard(root, st.prop, F(), board(), L, { phase: st.ph, edit: true, sel: st.all ? null : st.sel }); }
+    group().forEach(function (gk) { hkDrawBoard(root, gk, Fof(gk), work[st.biz][st.ph][gk], L, { phase: st.ph, edit: true, sel: gk === K() && !st.all ? st.sel : null }); });
     if (st.prop) hkSign.syncTwin(work[st.biz], D.boards, st.ph, st.prop);   /* its other half (day or night) takes the same layout, every time (R-888) */
     guides(g); handles(); ui(); keep();
   }
   function redrawOthers() { hkPlace(root, D.boards[st.ph], work[st.biz][st.ph], lib(), { phase: st.ph }); }
   function handles() { var p = piece(), hW = $("hW"), hH = $("hH"); if (!st.prop || !p || st.all || p.hide) { hW.style.display = hH.style.display = "none"; return; }
-    var g = root.querySelector('[data-spboard="' + st.prop + '"] .hk_sp[data-piece="' + p.id + '"]'); if (!g) { hW.style.display = hH.style.display = "none"; return; }
+    var g = root.querySelector('[data-spboard="' + K() + '"] .hk_sp[data-piece="' + p.id + '"]'); if (!g) { hW.style.display = hH.style.display = "none"; return; }
     var f = F(), w = p.w * f[2], h = w / lib()[p.id].ar * (p.sy || 1), m = g.getScreenCTM(), wr = $("stagewrap").getBoundingClientRect();
     var at = function (el, x, y) { el.style.display = "flex"; el.style.left = (m.a * x + m.c * y + m.e - wr.left) + "px"; el.style.top = (m.b * x + m.d * y + m.f - wr.top) + "px"; };
     /* the dots sit a thumb's edge OUTSIDE the piece, so a small piece can still be taken hold of by its middle */
@@ -148,7 +153,10 @@ button:disabled{opacity:.4}
     Array.prototype.forEach.call(document.querySelectorAll("#bizrow button"), function (b) { b.className = b.getAttribute("data-biz") === st.biz ? "on" : ""; });
     if (!st.prop) { say("Tap a sign on the beach. Day and Night each have their own signs."); return; }
     var b = board(), L = lib(), lay = $("layers"); lay.innerHTML = "";
-    b.pieces.forEach(function (p) { var x = document.createElement("button"); x.textContent = L[p.id].label + (p.hide ? " (hidden)" : ""); x.className = (!st.all && st.sel === p.id) ? "on" : ""; x.onclick = function () { st.sel = p.id; st.all = false; draw(); }; lay.appendChild(x); });
+    group().forEach(function (gk) { var sub = gk === st.prop ? null : gk, bb = work[st.biz][st.ph][gk], shown = bb.pieces.filter(function (q) { return !q.hide; }).length;
+      bb.pieces.forEach(function (p) { var x = document.createElement("button"), nm = L[p.id].label;
+        if (sub) nm = p.hide ? "Smokestack: " + nm : (shown === 1 ? "Smokestack emblem" : "Smokestack emblem: " + nm);
+        x.textContent = nm + (p.hide ? " (hidden)" : ""); x.setAttribute("data-layer", gk + "/" + p.id); x.className = (!st.all && st.sel === p.id && (st.sub || null) === sub) ? "on" : ""; x.onclick = function () { st.sub = sub; st.sel = p.id; st.all = false; draw(); }; lay.appendChild(x); }); });
     document.querySelector('[data-act="all"]').className = st.all ? "on" : "";
     var p = piece(); document.querySelector('[data-act="hide"]').textContent = p && p.hide ? "Bring back" : "Hide";
     document.querySelector('[data-act="alt"]').style.display = p && L[p.id].alt ? "" : "none";
@@ -156,7 +164,7 @@ button:disabled{opacity:.4}
     var mk = function (c, label) { var x = document.createElement("button"); x.className = "sw" + (label ? " asis" : "") + ((b.face || "") === c ? " on" : ""); if (c) x.style.background = c; x.textContent = label || ""; x.setAttribute("aria-label", label || ("Sign colour " + c)); x.onclick = function () { mark(); b.face = c; draw(); }; co.appendChild(x); };
     D.meta[st.biz].colors.forEach(function (c) { mk(c); }); mk("", "As the beach draws it");
     /* the border (R-887): none or a style, thinner or thicker, in that business's own colours */
-    var canB = !!D.boards[st.ph][st.prop].face && st.prop !== "ship" && st.prop !== "cart";   /* the ship keeps its own paint and its funnel has no flat face; the cart's lid hides the top of a border, and the cart has its own inner rule */ $("bordertools").style.display = canB ? "" : "none";
+    var canB = !!D.boards[st.ph][K()].face && K() !== "ship" && K() !== "cart" && K() !== "funnel";   /* the ship keeps its own paint and its funnel has no flat face; the cart's lid hides the top of a border, and the cart has its own inner rule */ $("bordertools").style.display = canB ? "" : "none";
     if (canB) { var bs = $("bstyle"), bc = $("bcolors"), cur = b.border && b.border.s ? b.border : null, chips = D.meta[st.biz].borders || []; bs.innerHTML = ""; bc.innerHTML = "";
       [[0, "None"], [1, "One line"], [2, "Thick and thin"], [3, "Band and line"]].forEach(function (o) { var x = document.createElement("button"); x.textContent = o[1]; x.setAttribute("data-bs", o[0]); x.className = (cur ? cur.s : 0) === o[0] ? "on" : "";
         x.onclick = function () { mark(); b.border = o[0] ? { s: o[0], w: cur ? cur.w : 1, c: cur ? cur.c : chips[0] } : null; draw(); }; bs.appendChild(x); });
@@ -174,7 +182,7 @@ button:disabled{opacity:.4}
 
   /* ---- fingers ---- */
   var gs = null;
-  var toBoard = function (cx, cy) { var par = root.querySelector('[data-spboard="' + st.prop + '"]'), pt = root.createSVGPoint(); pt.x = cx; pt.y = cy; return pt.matrixTransform(par.getScreenCTM().inverse()); };
+  var toBoard = function (cx, cy) { var par = root.querySelector('[data-spboard="' + K() + '"]'), pt = root.createSVGPoint(); pt.x = cx; pt.y = cy; return pt.matrixTransform(par.getScreenCTM().inverse()); };
   function snap(p, L, f) { var g = {}, T = 0.022, hw = p.w / 2, hh = p.w * f[2] / L[p.id].ar * (p.sy || 1) / f[3] / 2, flat = Math.abs(p.rot || 0) < 0.6 && Math.abs(p.lean || 0) < 0.6;
     if (Math.abs(p.x - 0.5) < T) { p.x = 0.5; g.x = 0.5; } else if (flat && Math.abs(p.x - hw) < T) { p.x = r4(hw); g.x = 0; } else if (flat && Math.abs(p.x + hw - 1) < T) { p.x = r4(1 - hw); g.x = 1; }
     if (Math.abs(p.y - 0.5) < T) { p.y = 0.5; g.y = 0.5; } else if (flat && Math.abs(p.y - hh) < T) { p.y = r4(hh); g.y = 0; } else if (flat && Math.abs(p.y + hh - 1) < T) { p.y = r4(1 - hh); g.y = 1; }
@@ -188,12 +196,14 @@ button:disabled{opacity:.4}
       tg.addEventListener("touchend", function (ev) { if (!tg.isConnected) end(ev); }); tg.addEventListener("touchcancel", function (ev) { if (!tg.isConnected) end(ev); }); }
     if (!st.prop) { gs = { tap: true, x: t[0].clientX, y: t[0].clientY, target: e.target }; return; }
     var hd = e.target.closest && e.target.closest(".hd");
-    if (hd && piece() && t.length === 1) {   /* a second finger that lands on a gold dot is still a pinch */ var g = root.querySelector('[data-spboard="' + st.prop + '"] .hk_sp[data-piece="' + st.sel + '"]'); mark(); gs = { mode: hd.id === "hW" ? "w" : "h", inv: g.getScreenCTM().inverse(), p0: clone(piece()) }; return; }
-    if (t.length === 1) { var hit = e.target.closest && e.target.closest(".hk_sp"); if (hit && !hit.closest('[data-spboard="' + st.prop + '"]')) hit = null;   /* a piece on some other sign never takes the tap */
+    if (hd && piece() && t.length === 1) {   /* a second finger that lands on a gold dot is still a pinch */ var g = root.querySelector('[data-spboard="' + K() + '"] .hk_sp[data-piece="' + st.sel + '"]'); mark(); gs = { mode: hd.id === "hW" ? "w" : "h", inv: g.getScreenCTM().inverse(), p0: clone(piece()) }; return; }
+    if (t.length === 1) { var grp = group(), keyOf = function (el) { var bd = el && el.closest("[data-spboard]"); return bd ? bd.getAttribute("data-spboard") : null; };
+      var hit = e.target.closest && e.target.closest(".hk_sp"); if (hit && grp.indexOf(keyOf(hit)) < 0) hit = null;   /* a piece on some other sign never takes the tap */
       /* something in the scene drawn over the sign (a light, a rope) can lie over a piece: the finger still means the piece under it */
-      if (!hit) { var cand = root.querySelectorAll('[data-spboard="' + st.prop + '"] .hk_sp'); var inside = function (el) { var cr = el.getBoundingClientRect(); return t[0].clientX >= cr.left && t[0].clientX <= cr.right && t[0].clientY >= cr.top && t[0].clientY <= cr.bottom; };
-        for (var ci = cand.length - 1; ci >= 0; ci--) { if (cand[ci].getAttribute("pointer-events") === "none" || !inside(cand[ci])) continue; if (!hit) hit = cand[ci]; if (cand[ci].getAttribute("data-piece") === st.sel) { hit = cand[ci]; break; } } }   /* the piece he already holds wins where two overlap */
-      if (hit && !st.all) { st.sel = hit.getAttribute("data-piece"); }
+      if (!hit) { var inside = function (el) { var cr = el.getBoundingClientRect(); return t[0].clientX >= cr.left && t[0].clientX <= cr.right && t[0].clientY >= cr.top && t[0].clientY <= cr.bottom; };
+        grp.slice().reverse().forEach(function (gk) { if (hit && !(gk === K())) return; var cand = root.querySelectorAll('[data-spboard="' + gk + '"] .hk_sp');
+          for (var ci = cand.length - 1; ci >= 0; ci--) { if (cand[ci].getAttribute("pointer-events") === "none" || !inside(cand[ci])) continue; if (!hit) hit = cand[ci]; if (gk === K() && cand[ci].getAttribute("data-piece") === st.sel) { hit = cand[ci]; break; } } }); }   /* the piece he already holds wins where two overlap */
+      if (hit && !st.all) { st.sub = keyOf(hit) === st.prop ? null : keyOf(hit); st.sel = hit.getAttribute("data-piece"); }
       var ps = targets(); if (!ps.length) { draw(); return; } mark(); var b0 = toBoard(t[0].clientX, t[0].clientY);
       gs = { mode: "move", b0: b0, start: ps.map(function (p) { return { p: p, x: p.x, y: p.y }; }), moved: false }; draw(); return; }
     if (t.length >= 2) { var ps2 = targets(); if (!ps2.length) return; if (!gs || gs.mode !== "move" || !gs.moved) { if (gs && gs.mode === "move") undo.pop(); mark(); }
@@ -220,7 +230,10 @@ button:disabled{opacity:.4}
       if (!key) { /* a tap near a sign counts: the nearest sign within a thumb's width */
         var best = null, bd = 60; Object.keys(D.boards[st.ph]).forEach(function (k) { if (k.charAt(0) === "_") return; var el = root.querySelector('[data-spboard="' + k + '"]'); if (!el) return; var r = el.getBoundingClientRect(), d = Math.hypot((r.left + r.right) / 2 - was.x, (r.top + r.bottom) / 2 - was.y); if (d < bd) { bd = d; best = k; } }); key = best; }
       /* the sign opens with nothing picked, so no gold dots sit over the words: they come once he taps a piece (Main, 12/22) */
-      if (key && D.boards[st.ph][key]) { st.prop = key; st.sel = null; st.all = false; view(); draw(); } return; }
+      if (key && D.boards[st.ph][key]) { st.sub = null; st.sel = null; st.all = false;
+        if (key === "ship" && D.boards[st.ph].funnel) { var fr = root.querySelector('[data-spface="funnel"]'); fr = fr && fr.getBoundingClientRect(); if (fr && was.x >= fr.left - 6 && was.x <= fr.right + 6 && was.y >= fr.top - 6 && was.y <= fr.bottom + 6) key = "funnel"; }
+        if (key === "funnel") { key = "ship"; st.sub = "funnel"; var fe = work[st.biz][st.ph].funnel.pieces.filter(function (q) { return !q.hide; })[0]; st.sel = fe ? fe.id : null; }   /* a tap on the smokestack opens the ship with its emblem already picked */
+        st.prop = key; view(); draw(); } return; }
     guides(null); if (was.mode === "move" && !was.moved) undo.pop(); $("undo").disabled = !undo.length; draw();
   }
   var sw = $("stagewrap");
@@ -229,7 +242,9 @@ button:disabled{opacity:.4}
 
   /* ---- buttons ---- */
   var ACT = {
-    centre: function (p) { p.x = 0.5; p.y = 0.5; }, fit: function (p, L, f) { Object.assign(p, hkSign.fitOne(p, L[p.id], f)); },
+    centre: function (p) { p.x = 0.5; p.y = 0.5; }, fit: function (p, L, f) { /* Fit fills the clear part of the sign (safe.json: the sign's real shape, clear of a lid, deck line or rim), not 85% of its box */
+      var sb = (D.safe[st.ph][K()] || {}).box || [0, 0, 1, 1], Fs = [f[0] + sb[0] * f[2], f[1] + sb[1] * f[3], sb[2] * f[2], sb[3] * f[3]], q = hkSign.fitOne(p, L[p.id], Fs, 0.96);
+      p.w = r4(q.w * Fs[2] / f[2]); p.x = r4((Fs[0] + Fs[2] / 2 - f[0]) / f[2]); p.y = r4((Fs[1] + Fs[3] / 2 - f[1]) / f[3]); },
     bigger: function (p) { p.w = r4(p.w * 1.06); }, smaller: function (p) { p.w = r4(p.w / 1.06); },
     wider: function (p) { p.w = r4(p.w * 1.06); p.sy = r4((p.sy || 1) / 1.06); }, narrower: function (p) { p.w = r4(p.w / 1.06); p.sy = r4((p.sy || 1) * 1.06); },
     taller: function (p) { p.sy = r4((p.sy || 1) * 1.06); }, shorter: function (p) { p.sy = r4((p.sy || 1) / 1.06); },
@@ -240,17 +255,17 @@ button:disabled{opacity:.4}
     left: function (p) { p.x = r4(p.x - 0.005); }, right: function (p) { p.x = r4(p.x + 0.005); }, up: function (p) { p.y = r4(p.y - 0.005); }, down: function (p) { p.y = r4(p.y + 0.005); } };
   document.addEventListener("click", function (e) {
     var bt = e.target.closest("button"); if (!bt) return; var a = bt.getAttribute("data-act"), ph = bt.getAttribute("data-ph"), bz = bt.getAttribute("data-biz");
-    if (bz) { st.biz = bz; st.prop = null; st.sel = null; undo = []; $("undo").disabled = true; mount(); return; }
-    if (ph) { st.ph = ph; if (st.prop && !D.boards[ph][st.prop]) st.prop = null; mount(); return; }
-    if (bt.id === "back") { st.prop = null; st.sel = null; redrawOthers(); view(); draw(); return; }
+    if (bz) { st.biz = bz; st.prop = null; st.sub = null; st.sel = null; undo = []; $("undo").disabled = true; mount(); return; }
+    if (ph) { st.ph = ph; st.sub = null; st.sel = null; if (st.prop && !D.boards[ph][st.prop]) st.prop = null; mount(); return; }
+    if (bt.id === "back") { st.prop = null; st.sub = null; st.sel = null; redrawOthers(); view(); draw(); return; }
     if (!a) return;
     if (a === "save") return save();
     if (a === "undo") { var u = undo.pop(); if (u) { u = JSON.parse(u); work[st.biz] = u.w; st.sel = u.sel; } $("undo").disabled = !undo.length; redrawOthers(); draw(); return; }   /* every sign is drawn again: one Undo can take a border back off all of them */
     if (!st.prop) return; var b = board(), L = lib(), f = F();
     if (a === "all") { st.all = !st.all; draw(); return; }
-    if (a === "resetsign") { mark(); work[st.biz][st.ph][st.prop] = clone(D.defaults[st.biz][st.ph][st.prop]); var f1 = board().pieces.filter(function (p) { return !p.hide; })[0]; st.sel = f1 ? f1.id : null; draw(); return; }
+    if (a === "resetsign") { mark(); group().forEach(function (gk) { work[st.biz][st.ph][gk] = clone(D.defaults[st.biz][st.ph][gk]); }); st.sub = null; st.sel = null; draw(); return; }
     if (a === "bthin" || a === "bthick") { if (!b.border || !b.border.s) { say("Pick a border style first."); return; } mark(); b.border.w = Math.round(Math.max(0.4, Math.min(2.2, b.border.w * (a === "bthick" ? 1.15 : 1 / 1.15))) * 10) / 10; draw(); return; }
-    if (a === "ball") { mark(); var n = 0; ["day", "night"].forEach(function (ph2) { Object.keys(work[st.biz][ph2]).forEach(function (k) { if (!D.boards[ph2][k].face || k === "ship" || k === "cart") return; work[st.biz][ph2][k].border = b.border ? clone(b.border) : null; n++; }); });
+    if (a === "ball") { mark(); var n = 0; ["day", "night"].forEach(function (ph2) { Object.keys(work[st.biz][ph2]).forEach(function (k) { if (!D.boards[ph2][k].face || k === "ship" || k === "cart" || k === "funnel") return; work[st.biz][ph2][k].border = b.border ? clone(b.border) : null; n++; }); });
       redrawOthers(); draw(); $("saved").textContent = (b.border && b.border.s ? "This border is now on " : "The border is now off ") + n + " " + D.names[st.biz] + " signs, day and night. Undo takes it back."; return; }
     var p = piece();
     if (a === "hide") { if (!p) return; mark(); p.hide = !p.hide; draw(); return; }
@@ -300,6 +315,13 @@ button:disabled{opacity:.4}
     try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) { var kept = k.work[s][ph][b];
       /* work kept on this phone from before borders existed has no border written: his placements stay as he left them, and the sign takes the border it now starts with */
       if (!("border" in kept) && work[s][ph][b].border) kept.border = clone(work[s][ph][b].border); work[s][ph][b] = kept; } }); }); }); } catch (e) {}
+    /* Work kept from the page before R-889. A sign he never touched (still at the OLD starting fit) takes the new starting fit;
+       a sign he did touch stays exactly as he left it. A smokestack emblem he had moved is carried into the smokestack's new box. */
+    if (!localStorage.getItem(LS + "_fits3")) { var num = function (o) { return JSON.stringify([o.face || "", o.pieces.map(function (q) { return [q.id, q.x, q.y, q.w, q.sy == null ? 1 : q.sy, q.rot || 0, q.lean || 0, q.bend || 0, !!q.hide, q.alt]; })]); };
+      Object.keys(work).forEach(function (sl) { ["day", "night"].forEach(function (ph) { Object.keys(work[sl][ph]).forEach(function (kk) { var o = D.defaultsV2[sl] && D.defaultsV2[sl][ph] && D.defaultsV2[sl][ph][kk], tw = hkSign.twinOf(ph, kk);
+        if (ph === "night" && tw) return;                                       /* a night half follows its day half just below */
+        if (o && num(work[sl][ph][kk]) === num(o)) work[sl][ph][kk] = clone(D.defaults[sl][ph][kk]); else if (kk === "funnel" && JSON.stringify(work[sl][ph][kk]) !== JSON.stringify(D.defaults[sl][ph][kk])) hkSign.funnelToV3(work[sl][ph][kk]); }); }); });
+      try { localStorage.setItem(LS + "_fits3", "1"); } catch (e) {} }
     /* work kept from before day and night shared a layout: the day half sets the pair (his newest cart was the day one) */
     Object.keys(work).forEach(function (sl) { ["sign", "cart", "beachday"].forEach(function (k) { hkSign.syncTwin(work[sl], D.boards, "day", k); }); });
     var row = $("bizrow"); Object.keys(D.names).forEach(function (s) { var b = document.createElement("button"); b.textContent = D.names[s]; b.setAttribute("data-biz", s); row.appendChild(b); });

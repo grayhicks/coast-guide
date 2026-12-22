@@ -79,7 +79,7 @@
     drawBorder(root, key, face, par, F, sold ? place.border : null, opt);
     if (!sold) return par;
     place.pieces.forEach(function (p, i) {
-      var piece = lib[p.id]; if (!piece || (p.hide && !opt.edit)) return;
+      var piece = lib[p.id]; if (!piece || (p.hide && !(opt.edit && opt.sel === p.id))) return;   /* a hidden piece is drawn only once he picks it in the list: its ghost used to lie over the words (12/22) */
       var w = p.w * F[2], h = w / piece.ar * (p.sy || 1), cx = F[0] + p.x * F[2], cy = F[1] + p.y * F[3];
       var g = el("g", { "class": "hk_sp" + (opt.sel === p.id ? " hk_spsel" : ""), "data-piece": p.id, "data-i": i,
         transform: "translate(" + r4(cx) + " " + r4(cy) + ") rotate(" + (p.rot || 0) + ") skewX(" + (p.lean || 0) + ")" });
@@ -136,12 +136,12 @@
     var w = Math.min(RW, (RH - G) / sum), total = w * sum + G, y = F[1] + region[1] * F[3] + (RH - total) / 2, cx = region[0] + region[2] / 2;
     return ids.map(function (id, i) { var h = w * hs[i], o = { id: id, x: r4(cx), y: r4((y + h / 2 - F[1]) / F[3]), w: r4(w / F[2]), sy: 1, rot: 0, lean: 0, bend: 0 }; y += h + gap * F[3]; return o; }); }
   /* Fit: the piece as large as the face holds at 85%, centred, keeping its tilt and stretch */
-  function fitOne(p, piece, F) { var q = Object.assign({}, p, { x: 0.5, y: 0.5 }), c = corners(q, piece, F), xs = c.map(function (v) { return v[0]; }), ys = c.map(function (v) { return v[1]; });
-    var s = Math.min(0.85 * F[2] / (Math.max.apply(null, xs) - Math.min.apply(null, xs)), 0.85 * F[3] / (Math.max.apply(null, ys) - Math.min.apply(null, ys))); q.w = r4(p.w * s); return q; }
+  function fitOne(p, piece, F, share) { share = share || 0.85; var q = Object.assign({}, p, { x: 0.5, y: 0.5 }), c = corners(q, piece, F), xs = c.map(function (v) { return v[0]; }), ys = c.map(function (v) { return v[1]; });
+    var s = Math.min(share * F[2] / (Math.max.apply(null, xs) - Math.min.apply(null, xs)), share * F[3] / (Math.max.apply(null, ys) - Math.min.apply(null, ys))); q.w = r4(p.w * s); return q; }
 
   /* ---- THE PACKED SAVE (12/22, Main: a business with every board touched made a 13,071-character link; the limit is 7,600).
      One line of text that a link carries as it is: only letters, digits and - _ . ! ~ * ' ( ), none of which a link has to
-     escape. Shape:   v2  then, per business  *<code>  then, per board  !<d|n><board letter>(<face hex or 0>)[~<border>]  then, per piece in
+     escape. Shape:   v3  then, per business  *<code>  then, per board  !<d|n><board letter>(<face hex or 0>)[~<border>]  then, per piece in
      drawing order  '<piece number>.<x>.<y>.<w>[.<sy>[.<rot>[.<lean>[.<bend>[.<flags>]]]]]   (x, y, w in ten-thousandths, sy in
      thousandths, rot and bend in tenths; trailing values still at 1, 0, 0, 0, 0 are left off; flags 1 hidden, 2 other version,
      4 own version)  or  '<piece number>_  for a piece still exactly where it started. A board in a save replaces that board whole. */
@@ -159,10 +159,16 @@
       while (v.length > 3 && v[v.length - 1] === d[v.length - 1]) v.pop(); s += "'" + n + "." + v.join("."); });
     return s; }
   /* boards: [[slug, ph, key], ...] -> the packed line */
-  function pack(boards, work, defaults, pieces) { var out = "v2", last = null;
+  /* VERSIONS. A save marks an untouched piece as "still where it started", so it can only be read against the starting fits
+     it was made on. v2: the fits in defaults_v2.json (every save up to 12/22 22:49). v3: defaults.json after R-889 refitted
+     four businesses and the smokestack. A new set of starting fits means a new version number here and a kept copy of the old file. */
+  var FUN_V2 = [149.3, 99.2, 12.4, 8], FUN_V3 = [148.5, 98, 14.1, 9.6];   /* the smokestack emblem was placed in a small round box; now in the whole smokestack */
+  function funnelToV3(b) { b.pieces.forEach(function (p) { p.x = r4((FUN_V2[0] + p.x * FUN_V2[2] - FUN_V3[0]) / FUN_V3[2]); p.y = r4((FUN_V2[1] + p.y * FUN_V2[3] - FUN_V3[1]) / FUN_V3[3]); p.w = r4(p.w * FUN_V2[2] / FUN_V3[2]); }); return b; }
+  function pack(boards, work, defaults, pieces) { var out = "v3", last = null;
     boards.forEach(function (q) { if (q[0] !== last) { out += "*" + BIZ[q[0]]; last = q[0]; } out += packBoard(q[0], q[1], q[2], work[q[0]][q[1]][q[2]], defaults[q[0]] && defaults[q[0]][q[1]] && defaults[q[0]][q[1]][q[2]], pieces); }); return out; }
   /* the packed line -> { slug: { day|night: { board: { face, pieces } } } }, the same shape the first saves had */
-  function unpack(text, defaults, pieces) { text = String(text).trim(); if (text.slice(0, 2) !== "v2") throw new Error("not a packed sign save"); var BZ = inv(BIZ), BD = inv(BRD), out = {};
+  function unpack(text, defaults, pieces, defaultsV2) { text = String(text).trim(); var ver = text.slice(0, 2); if (ver !== "v2" && ver !== "v3") throw new Error("not a packed sign save");
+    if (ver === "v2") { if (!defaultsV2) throw new Error("a v2 save needs the v2 starting fits (defaults_v2.json)"); defaults = defaultsV2; } var BZ = inv(BIZ), BD = inv(BRD), out = {};
     text.slice(2).split("*").filter(Boolean).forEach(function (bz) { var parts = bz.split("!"), slug = BZ[parts[0]]; if (!slug) throw new Error("unknown business " + parts[0]); var ids = pieces[slug].map(function (e) { return e.id; });
       parts.slice(1).forEach(function (bs) { var ph = bs.charAt(0) === "n" ? "night" : "day", key = BD[bs.charAt(1)], m = bs.match(/^..\(([0-9a-fA-F]+)\)(?:~([0-9a-fA-F.]+))?(.*)$/); if (!key || !m) throw new Error("bad board " + bs.slice(0, 12));
         var dB = defaults[slug] && defaults[slug][ph] && defaults[slug][ph][key] || {}, def = {}; (dB.pieces || []).forEach(function (p) { def[p.id] = p; });
@@ -174,8 +180,9 @@
         m[3].split("'").filter(Boolean).forEach(function (ps) { if (ps.slice(-1) === "_") { var id0 = ids[parseInt(ps.slice(0, -1), 36)]; b.pieces.push(JSON.parse(JSON.stringify(def[id0]))); return; }
           var v = ps.split("."), id = ids[parseInt(v[0], 36)], n = v.slice(1).map(Number), f = n[7] || 0, p = { id: id, x: n[0] / 1e4, y: n[1] / 1e4, w: n[2] / 1e4, sy: n[3] == null ? 1 : n[3] / 1e4, rot: (n[4] || 0) / 10, lean: n[5] || 0, bend: (n[6] || 0) / 10 };
           if (f & 1) p.hide = true; if (f & 2) p.alt = true; if (f & 4) p.alt = false; b.pieces.push(p); });
+        if (ver === "v2" && key === "funnel") funnelToV3(b);
         ((out[slug] = out[slug] || {})[ph] = out[slug][ph] || {})[key] = b; }); });
     return out; }
 
-  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, inset: inset, twinOf: twinOf, layoutTo: layoutTo, syncTwin: syncTwin, lum: lum, pack: pack, unpack: unpack };
+  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, inset: inset, twinOf: twinOf, layoutTo: layoutTo, syncTwin: syncTwin, funnelToV3: funnelToV3, lum: lum, pack: pack, unpack: unpack };
 })(typeof window !== "undefined" ? window : globalThis);
