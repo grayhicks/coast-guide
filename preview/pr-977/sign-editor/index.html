@@ -29,6 +29,7 @@ button:disabled{opacity:.4}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:6px 8px}
 .grid button{white-space:normal;padding:4px 4px;font-size:13.5px}
 .lab{padding:8px 10px 0;font-size:12.5px;letter-spacing:.3px;color:#9FB2C5;font-weight:800}
+.note{font-size:14px;line-height:1.35;color:#b9c7dc;margin:10px 0 2px}
 .sw{width:44px;min-width:44px;padding:0;border:2px solid #0008}.sw.on{outline:3px solid var(--gold);outline-offset:1px}
 .sw.asis{width:auto;padding:6px 10px}
 #bar{position:sticky;bottom:0;display:flex;gap:6px;padding:8px;background:#0E1C2B;border-top:1px solid var(--line);margin-top:auto;z-index:6}
@@ -63,7 +64,13 @@ button:disabled{opacity:.4}
   <div class="grid"><button data-act="left">Left</button><button data-act="right">Right</button><button data-act="up">Up</button><button data-act="down">Down</button></div>
   <div class="lab">SIGN COLOUR</div>
   <div class="row" id="colors"></div>
-  <div class="row"><button data-act="tonight" id="tonight">Use on night too</button></div>
+  <div id="twinnote" class="note"></div>
+  <div id="bordertools">
+  <div class="lab">BORDER</div>
+  <div class="row" id="bstyle"></div>
+  <div class="row" id="bcolors"></div>
+  <div class="row"><button data-act="bthin">Thinner</button><button data-act="bthick">Thicker</button><button data-act="ball" id="ball">Use on all this business's signs</button></div>
+  </div>
 </div>
 <div id="saved"></div>
 </div>
@@ -123,6 +130,7 @@ button:disabled{opacity:.4}
   function draw(g) {
     if (!root) return; var L = lib();
     if (st.prop) { hkDrawBoard(root, st.prop, F(), board(), L, { phase: st.ph, edit: true, sel: st.all ? null : st.sel }); }
+    if (st.prop) hkSign.syncTwin(work[st.biz], D.boards, st.ph, st.prop);   /* its other half (day or night) takes the same layout, every time (R-888) */
     guides(g); handles(); ui(); keep();
   }
   function redrawOthers() { hkPlace(root, D.boards[st.ph], work[st.biz][st.ph], lib(), { phase: st.ph }); }
@@ -147,7 +155,16 @@ button:disabled{opacity:.4}
     var co = $("colors"); co.innerHTML = "";
     var mk = function (c, label) { var x = document.createElement("button"); x.className = "sw" + (label ? " asis" : "") + ((b.face || "") === c ? " on" : ""); if (c) x.style.background = c; x.textContent = label || ""; x.setAttribute("aria-label", label || ("Sign colour " + c)); x.onclick = function () { mark(); b.face = c; draw(); }; co.appendChild(x); };
     D.meta[st.biz].colors.forEach(function (c) { mk(c); }); mk("", "As the beach draws it");
-    var night = { sign: "sign", cart: "cart", beachday: "beachnight" }[st.prop]; $("tonight").style.display = st.ph === "day" && night && D.boards.night[night] ? "" : "none";
+    /* the border (R-887): none or a style, thinner or thicker, in that business's own colours */
+    var canB = !!D.boards[st.ph][st.prop].face && st.prop !== "ship" && st.prop !== "cart";   /* the ship keeps its own paint and its funnel has no flat face; the cart's lid hides the top of a border, and the cart has its own inner rule */ $("bordertools").style.display = canB ? "" : "none";
+    if (canB) { var bs = $("bstyle"), bc = $("bcolors"), cur = b.border && b.border.s ? b.border : null, chips = D.meta[st.biz].borders || []; bs.innerHTML = ""; bc.innerHTML = "";
+      [[0, "None"], [1, "One line"], [2, "Thick and thin"], [3, "Band and line"]].forEach(function (o) { var x = document.createElement("button"); x.textContent = o[1]; x.setAttribute("data-bs", o[0]); x.className = (cur ? cur.s : 0) === o[0] ? "on" : "";
+        x.onclick = function () { mark(); b.border = o[0] ? { s: o[0], w: cur ? cur.w : 1, c: cur ? cur.c : chips[0] } : null; draw(); }; bs.appendChild(x); });
+      chips.forEach(function (c) { var x = document.createElement("button"); x.className = "sw" + (cur && cur.c === c ? " on" : ""); x.style.background = c; x.setAttribute("data-bc", c); x.setAttribute("aria-label", "Border colour " + c);
+        x.onclick = function () { mark(); b.border = { s: cur ? cur.s : 1, w: cur ? cur.w : 1, c: c }; draw(); }; bc.appendChild(x); });
+      $("ball").textContent = "Use on all " + D.names[st.biz] + " signs"; }
+    var tw = hkSign.twinOf(st.ph, st.prop); $("twinnote").style.display = tw ? "" : "none";
+    if (tw) $("twinnote").textContent = "Day and night share one layout: what you move here moves on the " + tw[0] + " " + NAMES[tw[1]].toLowerCase() + " too. Colours and borders stay separate.";
     var out = b.pieces.some(function (q) { return !q.hide && hkSign.outside(q, L[q.id], F()); });
     if (out) say("Red box: that piece runs past the edge of the sign.", true);
     else if (st.all) say("Moving every piece together. One finger moves, two fingers size and turn.");
@@ -228,11 +245,13 @@ button:disabled{opacity:.4}
     if (bt.id === "back") { st.prop = null; st.sel = null; redrawOthers(); view(); draw(); return; }
     if (!a) return;
     if (a === "save") return save();
-    if (a === "undo") { var u = undo.pop(); if (u) { u = JSON.parse(u); work[st.biz] = u.w; st.sel = u.sel; } $("undo").disabled = !undo.length; if (st.prop) draw(); else { redrawOthers(); draw(); } return; }
+    if (a === "undo") { var u = undo.pop(); if (u) { u = JSON.parse(u); work[st.biz] = u.w; st.sel = u.sel; } $("undo").disabled = !undo.length; redrawOthers(); draw(); return; }   /* every sign is drawn again: one Undo can take a border back off all of them */
     if (!st.prop) return; var b = board(), L = lib(), f = F();
     if (a === "all") { st.all = !st.all; draw(); return; }
     if (a === "resetsign") { mark(); work[st.biz][st.ph][st.prop] = clone(D.defaults[st.biz][st.ph][st.prop]); var f1 = board().pieces.filter(function (p) { return !p.hide; })[0]; st.sel = f1 ? f1.id : null; draw(); return; }
-    if (a === "tonight") { var map = { sign: "sign", cart: "cart", beachday: "beachnight" }, to = map[st.prop]; if (!to) return; mark(); work[st.biz].night[to] = clone(work[st.biz].day[st.prop]); keep(); $("saved").textContent = "Copied to the night " + NAMES[to].toLowerCase() + "."; return; }
+    if (a === "bthin" || a === "bthick") { if (!b.border || !b.border.s) { say("Pick a border style first."); return; } mark(); b.border.w = Math.round(Math.max(0.4, Math.min(2.2, b.border.w * (a === "bthick" ? 1.15 : 1 / 1.15))) * 10) / 10; draw(); return; }
+    if (a === "ball") { mark(); var n = 0; ["day", "night"].forEach(function (ph2) { Object.keys(work[st.biz][ph2]).forEach(function (k) { if (!D.boards[ph2][k].face || k === "ship" || k === "cart") return; work[st.biz][ph2][k].border = b.border ? clone(b.border) : null; n++; }); });
+      redrawOthers(); draw(); $("saved").textContent = (b.border && b.border.s ? "This border is now on " : "The border is now off ") + n + " " + D.names[st.biz] + " signs, day and night. Undo takes it back."; return; }
     var p = piece();
     if (a === "hide") { if (!p) return; mark(); p.hide = !p.hide; draw(); return; }
     if (a === "front") { if (!p) return; mark(); b.pieces.splice(b.pieces.indexOf(p), 1); b.pieces.push(p); draw(); return; }
@@ -254,31 +273,35 @@ button:disabled{opacity:.4}
      packed text and a file name and returns true when it has taken it. The default opens GitHub's new-file page on the pull
      request's own branch (never main, so a save cannot start a live deploy), filled in, the way Edit layout does (J68). */
   window.hkSignSave = window.hkSignSave || function (text, name) { var url = urlFor(text, name); (window.__hkSignSaves = window.__hkSignSaves || []).push({ url: url, text: text, name: name }); try { window.open(url, "_blank", "noopener"); } catch (e) {} return true; };
-  /* what one tap of Save sends: everything, if it fits one link; else the next business not yet sent; else, for a business too
-     big for a link, its next few boards. The page cannot see GitHub, so it never says "saved": it says what it opened, what
-     to tap there, and what is still to send. Nothing is cleared from the phone, so Save always works again. */
+  /* What one tap of Save sends: EVERY sign he has changed, every time, whenever that fits one link (the most it can ever be is
+     under the limit, so in practice always). The page cannot see GitHub, so an opened page is never taken as saved: on 12/22
+     three of his saves were opened and not committed, and the old page, which sent each sign once, then left those signs out
+     of every later save. Only when everything cannot fit one link does Save go in parts, in a fixed order, one part per tap,
+     round and round; each part still holds every changed sign of its share. Nothing is cleared from the phone. */
   function save() {
     var all = changedBoards(); if (!all.length) { $("saved").textContent = "Nothing has been moved yet, so there is nothing to save."; return; }
-    var sig = function (q) { return q.join("/") + "=" + JSON.stringify(work[q[0]][q[1]][q[2]]); };
-    var sent = {}; try { sent = JSON.parse(localStorage.getItem(SENT) || "{}"); } catch (e) {}
-    var todo = all.filter(function (q) { return sent[q.join("/")] !== sig(q); });
-    var again = !todo.length; if (again) { todo = all; sent = {}; }
     var fits = function (qs) { return urlFor(hkSign.pack(qs, work, D.defaults, D.pieces), "0000-00-00T00-00-00-000Z-00.sp").length <= LIMIT; };
-    var batch = todo;
-    if (!fits(batch)) { var first = todo[0][0]; batch = todo.filter(function (q) { return q[0] === first; });      /* one business */
-      if (!fits(batch)) { var some = []; for (var i = 0; i < batch.length; i++) { if (!fits(some.concat([batch[i]]))) break; some.push(batch[i]); } batch = some.length ? some : [batch[0]]; } }   /* a few of its boards */
-    var stamp = new Date().toISOString().replace(/[:.]/g, "-"), n = (+localStorage.getItem(SENT + "_n") || 0) + 1; try { localStorage.setItem(SENT + "_n", n); } catch (e) {}
+    var parts = [all];
+    if (!fits(all)) { parts = []; var byBiz = {}; all.forEach(function (q) { (byBiz[q[0]] = byBiz[q[0]] || []).push(q); });
+      Object.keys(byBiz).forEach(function (bz) { var qs = byBiz[bz]; if (fits(qs)) { parts.push(qs); return; }     /* one business, or a few of its signs at a time */
+        var some = []; qs.forEach(function (q) { if (some.length && !fits(some.concat([q]))) { parts.push(some); some = []; } some.push(q); }); if (some.length) parts.push(some); }); }
+    var step = 0; if (parts.length > 1) { step = (+localStorage.getItem(SENT + "_step") || 0) % parts.length; try { localStorage.setItem(SENT + "_step", step + 1); } catch (e) {} } else { try { localStorage.removeItem(SENT + "_step"); } catch (e) {} }
+    var batch = parts[step], stamp = new Date().toISOString().replace(/[:.]/g, "-"), n = (+localStorage.getItem(SENT + "_n") || 0) + 1; try { localStorage.setItem(SENT + "_n", n); } catch (e) {}
     window.hkSignSave(hkSign.pack(batch, work, D.defaults, D.pieces), stamp + "-" + String(n).padStart(2, "0") + ".sp");
-    batch.forEach(function (q) { sent[q.join("/")] = sig(q); }); try { localStorage.setItem(SENT, JSON.stringify(sent)); } catch (e) {}
-    var left = todo.filter(function (q) { return batch.indexOf(q) < 0; }), names = function (qs) { var o = []; qs.forEach(function (q) { if (o.indexOf(D.names[q[0]]) < 0) o.push(D.names[q[0]]); }); return o.join(", "); };
-    $("saved").textContent = "Opened a page for " + names(batch) + " (" + batch.length + (batch.length === 1 ? " sign" : " signs") + "). Tap the green \u201cCommit changes\u201d button on the page that opened."
-      + (left.length ? " Still to send: " + names(left) + " (" + left.length + (left.length === 1 ? " sign" : " signs") + "). Come back here and tap Save again for the next." : " That is all of it. Your work stays on this phone, and Save will send it all again any time.");
+    var names = function (qs) { var o = []; qs.forEach(function (q) { if (o.indexOf(D.names[q[0]]) < 0) o.push(D.names[q[0]]); }); return o.join(", "); }, cnt = function (m) { return m + (m === 1 ? " sign" : " signs"); };
+    var left = []; parts.slice(step + 1).forEach(function (qs) { left = left.concat(qs); });
+    $("saved").textContent = "Opened a page for " + names(batch) + " (" + cnt(batch.length) + (parts.length > 1 ? ", part " + (step + 1) + " of " + parts.length : ", every sign you have changed") + "). Tap the green \u201cCommit changes\u201d button on the page that opened."
+      + (left.length ? " Still to send: " + names(left) + " (" + cnt(left.length) + "). Come back here and tap Save again for the next part." : " That is all of it. Your work stays on this phone, and Save will send it all again any time.");
   }
 
   /* ---- start ---- */
   fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {
     D = d; work = clone(D.defaults);
-    try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) work[s][ph][b] = k.work[s][ph][b]; }); }); }); } catch (e) {}
+    try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) { var kept = k.work[s][ph][b];
+      /* work kept on this phone from before borders existed has no border written: his placements stay as he left them, and the sign takes the border it now starts with */
+      if (!("border" in kept) && work[s][ph][b].border) kept.border = clone(work[s][ph][b].border); work[s][ph][b] = kept; } }); }); }); } catch (e) {}
+    /* work kept from before day and night shared a layout: the day half sets the pair (his newest cart was the day one) */
+    Object.keys(work).forEach(function (sl) { ["sign", "cart", "beachday"].forEach(function (k) { hkSign.syncTwin(work[sl], D.boards, "day", k); }); });
     var row = $("bizrow"); Object.keys(D.names).forEach(function (s) { var b = document.createElement("button"); b.textContent = D.names[s]; b.setAttribute("data-biz", s); row.appendChild(b); });
     st.biz = (location.hash.match(/biz=([a-z-]+)/) || [])[1] || Object.keys(D.names)[0]; if (!D.names[st.biz]) st.biz = Object.keys(D.names)[0];
     window.__hkSign = { st: st, work: function () { return work; }, changed: changedBoards };
