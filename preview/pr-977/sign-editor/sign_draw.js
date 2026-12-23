@@ -9,7 +9,7 @@
      { face: "#hex" | "",                       the sign's own colour ("" = as the scene draws it)
        border: { s, w, c } | null,              a border just inside the sign's own edge (R-887): s 1 one bold line, 2 a thick and a
                                                 thin line, 3 a band at the edge with a line inside it; w its thickness
-                                                (1 = as designed); c one of that business's own colours. null or missing = bare.
+                                                (1 = as designed); c one of that business's own colours; c2, if set, the inner line's colour. null or missing = bare.
        pieces: [ { id, x, y, w, sy, rot, lean, bend, hide, alt } ] }      drawn in this order, last on top
    x, y   the piece's centre, as a fraction of the sign's face (0.5, 0.5 is the middle)
    w      its width as a fraction of the face's width; its height follows its own shape, times sy (1 = not stretched)
@@ -50,18 +50,27 @@
   var RINGS = { 1: [[0.55, 1.6]], 2: [[0.5, 1.5], [2.0, 2.3]], 3: [[0, 1.35], [1.9, 2.2]] };
   var bunit = function (b, F) { return 0.034 * Math.min(F[2], F[3]) * (b.w || 1); };
   function inset(b, F) { if (!b || !RINGS[b.s]) return 0; var r = RINGS[b.s]; return r[r.length - 1][1] * bunit(b, F); }
+  /* The day cart's sign face runs up under its lid and down behind its base, so a border drawn on the face lost its top (seen
+     12/22). There the border is drawn round the part of the face that shows: this share of the face box. Gray, 12/22: "Still
+     need the cooler wagon thing borders." */
+  var FRAME = { day: { cart: [0.012, 0.115, 0.976, 0.815] } };
   function drawBorder(root, key, face, par, F, b, opt) {
     Array.prototype.forEach.call(root.querySelectorAll('.hk_bd[data-bd="' + key + '"]'), function (e) { e.remove(); });
     if (!face || !b || !RINGS[b.s] || !b.c) return;
-    var mp = par.getCTM(), mf = face.getCTM(); if (!mp || !mf) return;
+    var fr = (FRAME[opt.phase || "day"] || {})[key], host = face.parentNode, after = face.nextSibling;
+    if (fr) { face = el("rect", { x: r4(F[0] + fr[0] * F[2]), y: r4(F[1] + fr[1] * F[3]), width: r4(fr[2] * F[2]), height: r4(fr[3] * F[3]), rx: r4(0.02 * F[2]) }); host.insertBefore(face, after); }   /* the day cart's face shares its sign's units; the border goes right above the face, under the cart's own rule and the logo */
+    var mp = par.getCTM(), mf = face.getCTM(); if (fr) face.remove(); if (!mp || !mf) return;
     var u = bunit(b, F) * Math.sqrt(Math.abs((mp.a * mp.d - mp.b * mp.c) / ((mf.a * mf.d - mf.b * mf.c) || 1)));   /* a border unit in the face's own units */
-    var col = opt.phase === "night" ? mix(b.c, NIGHT, 0.42) : b.c, id = "hk_bdm_" + key + "_" + (opt.phase || "d");
+    /* at night a dark border colour dims with the sign; a bright one (a light teal, a cream) is a lit line and keeps most of its light */
+    var nightOf = function (c) { return opt.phase === "night" ? mix(c, NIGHT, lum(c) > 0.6 ? 0.12 : 0.42) : c; }, id = "hk_bdm_" + key + "_" + (opt.phase || "d");
     var copy = function (fill, stroke, sw) { var c = face.cloneNode(false); c.removeAttribute("data-spface"); c.removeAttribute("id"); c.removeAttribute("stroke"); c.removeAttribute("stroke-width");
       c.style.fill = fill; c.style.stroke = stroke; c.style.strokeWidth = sw; c.style.strokeLinejoin = "miter"; c.style.strokeDasharray = "none"; c.style.opacity = 1; c.style.filter = "none"; return c; };
-    var g = el("g", { "class": "hk_bd", "data-bd": key, "pointer-events": "none", "aria-hidden": "true" }), m = el("mask", { id: id, maskUnits: "userSpaceOnUse", x: -2000, y: -2000, width: 4000, height: 4000 });
-    RINGS[b.s].slice().reverse().forEach(function (r) { m.appendChild(copy("none", "#fff", 2 * r[1] * u)); if (r[0] > 0) m.appendChild(copy("none", "#000", 2 * r[0] * u)); });
-    var inner = el("g", { mask: "url(#" + id + ")" }); inner.appendChild(copy(col, "none", 0));
-    g.appendChild(m); g.appendChild(inner); face.parentNode.insertBefore(g, face.nextSibling);
+    /* one mask per ring, so the inner line can take a second colour (c2: Frisky's night signs, bright teal with a lighter teal line) */
+    var g = el("g", { "class": "hk_bd", "data-bd": key, "pointer-events": "none", "aria-hidden": "true" });
+    RINGS[b.s].forEach(function (r, i) { var m = el("mask", { id: id + "_" + i, maskUnits: "userSpaceOnUse", x: -2000, y: -2000, width: 4000, height: 4000 });
+      m.appendChild(copy("none", "#fff", 2 * r[1] * u)); if (r[0] > 0) m.appendChild(copy("none", "#000", 2 * r[0] * u));
+      var inner = el("g", { mask: "url(#" + id + "_" + i + ")" }); inner.appendChild(copy(nightOf(i > 0 && b.c2 ? b.c2 : b.c), "none", 0)); g.appendChild(m); g.appendChild(inner); });
+    host.insertBefore(g, after);
   }
 
   /* draw one board. root: the scene's svg; key: the board; F: its face box [x, y, w, h] in its own units;
@@ -84,7 +93,7 @@
       var g = el("g", { "class": "hk_sp" + (opt.sel === p.id ? " hk_spsel" : ""), "data-piece": p.id, "data-i": i,
         transform: "translate(" + r4(cx) + " " + r4(cy) + ") rotate(" + (p.rot || 0) + ") skewX(" + (p.lean || 0) + ")" });
       if (p.hide) { g.setAttribute("opacity", "0.22"); if (opt.sel !== p.id) g.setAttribute("pointer-events", "none"); }   /* a hidden piece's ghost never takes the finger from the piece he can see; he picks it from the list */
-      var href = versionFor(piece, p, faceLum), dim = opt.phase === "night" ? "filter:brightness(.82) saturate(.92)" : "";
+      var href = versionFor(piece, p, faceLum), dim = opt.phase !== "night" ? "" : (faceLum != null && faceLum < 0.5 ? "filter:brightness(.97)" : "filter:brightness(.82) saturate(.92)");   /* at night a pale sign and its logo dim together; light lettering on a DARK sign is what the lamps light, so it stays bright (Gray, 12/22: Frisky's night signs looked grey) */
       if (!p.bend) g.appendChild(el("image", { href: href, x: r4(-w / 2), y: r4(-h / 2), width: r4(w), height: r4(h), preserveAspectRatio: "none", style: dim }));
       else { /* an arc: the piece in upright strips, each riding a curve, so lettering follows the canopy or the banner's wave */
         var N = 18, sw = w / N, amp = p.bend * h * 0.5;
@@ -153,7 +162,7 @@
     var s = "!" + ph.charAt(0) + BRD[key] + "(" + (b.face ? String(b.face).replace("#", "") : "0") + ")";
     /* the border, only when it is not the one the sign started with:  ~0  none, or  ~<style>.<thickness in tenths>.<colour hex> */
     var bd = b.border && b.border.s ? b.border : null, db = def && def.border && def.border.s ? def.border : null;
-    if (JSON.stringify(bd && [bd.s, Math.round((bd.w || 1) * 10), bd.c]) !== JSON.stringify(db && [db.s, Math.round((db.w || 1) * 10), db.c])) s += bd ? "~" + bd.s + "." + Math.round((bd.w || 1) * 10) + "." + String(bd.c).replace("#", "") : "~0";
+    if (JSON.stringify(bd && [bd.s, Math.round((bd.w || 1) * 10), bd.c, bd.c2 || ""]) !== JSON.stringify(db && [db.s, Math.round((db.w || 1) * 10), db.c, db.c2 || ""])) s += bd ? "~" + bd.s + "." + Math.round((bd.w || 1) * 10) + "." + String(bd.c).replace("#", "") + (bd.c2 ? "." + String(bd.c2).replace("#", "") : "") : "~0";
     b.pieces.forEach(function (p) { var n = ids.indexOf(p.id).toString(36); if (dp[p.id] === JSON.stringify(p)) { s += "'" + n + "_"; return; }
       var f = (p.hide ? 1 : 0) + (p.alt === true ? 2 : 0) + (p.alt === false ? 4 : 0), v = [Math.round(p.x * 1e4), Math.round(p.y * 1e4), Math.round(p.w * 1e4), Math.round((p.sy == null ? 1 : p.sy) * 1e4), Math.round((p.rot || 0) * 10), Math.round(p.lean || 0), Math.round((p.bend || 0) * 10), f], d = [null, null, null, 10000, 0, 0, 0, 0];
       while (v.length > 3 && v[v.length - 1] === d[v.length - 1]) v.pop(); s += "'" + n + "." + v.join("."); });
@@ -176,7 +185,7 @@
         /* no border written = the border the sign started with (so every save from before borders still reads) */
         if (m[2] == null) { if (dB.border) b.border = JSON.parse(JSON.stringify(dB.border)); }
         else if (m[2] === "0") b.border = null;
-        else { var bv = m[2].split("."); b.border = { s: +bv[0], w: (+bv[1] || 10) / 10, c: "#" + bv[2] }; }
+        else { var bv = m[2].split("."); b.border = { s: +bv[0], w: (+bv[1] || 10) / 10, c: "#" + bv[2] }; if (bv[3]) b.border.c2 = "#" + bv[3]; }
         m[3].split("'").filter(Boolean).forEach(function (ps) { if (ps.slice(-1) === "_") { var id0 = ids[parseInt(ps.slice(0, -1), 36)]; b.pieces.push(JSON.parse(JSON.stringify(def[id0]))); return; }
           var v = ps.split("."), id = ids[parseInt(v[0], 36)], n = v.slice(1).map(Number), f = n[7] || 0, p = { id: id, x: n[0] / 1e4, y: n[1] / 1e4, w: n[2] / 1e4, sy: n[3] == null ? 1 : n[3] / 1e4, rot: (n[4] || 0) / 10, lean: n[5] || 0, bend: (n[6] || 0) / 10 };
           if (f & 1) p.hide = true; if (f & 2) p.alt = true; if (f & 4) p.alt = false; b.pieces.push(p); });

@@ -89,7 +89,7 @@ button:disabled{opacity:.4}
   var SUBS = { ship: ["funnel"] }, K = function () { return st.sub || st.prop; }, group = function () { return st.prop ? [st.prop].concat((SUBS[st.prop] || []).filter(function (k) { return D.boards[st.ph][k]; })) : []; };
   var Fof = function (k) { var b = D.boards[st.ph][k]; return b.face || b.box; };
   var $ = function (id) { return document.getElementById(id); }, stage = $("stage"), hint = $("hint");
-  var NAMES = { plane: "Banner plane", parasail: "Parasail", sign: "Pier sign", cart: "Cooler cart", beachday: "Lifeguard stand", beachnight: "Beach sign", ship: "Night ship", funnel: "Ship's funnel" };
+  var NAMES = { plane: "Banner plane", parasail: "Parasail", sign: "Pier sign", cart: "Beach cart", beachday: "Lifeguard stand", beachnight: "Beach sign", ship: "Night ship", funnel: "Ship's funnel" };
   var clone = function (o) { return JSON.parse(JSON.stringify(o)); }, r4 = function (v) { return Math.round(v * 10000) / 10000; };
   var say = function (t, bad) { hint.textContent = t; hint.className = bad ? "bad" : ""; };
   var lib = function () { var o = {}; D.pieces[st.biz].forEach(function (e) { o[e.id] = { ar: e.ar, tone: e.tone, alt: !!e.alt, href: "pieces/" + e.file, altHref: e.alt ? "pieces/" + e.alt : "", label: e.label }; }); return o; };
@@ -164,7 +164,7 @@ button:disabled{opacity:.4}
     var mk = function (c, label) { var x = document.createElement("button"); x.className = "sw" + (label ? " asis" : "") + ((b.face || "") === c ? " on" : ""); if (c) x.style.background = c; x.textContent = label || ""; x.setAttribute("aria-label", label || ("Sign colour " + c)); x.onclick = function () { mark(); b.face = c; draw(); }; co.appendChild(x); };
     D.meta[st.biz].colors.forEach(function (c) { mk(c); }); mk("", "As the beach draws it");
     /* the border (R-887): none or a style, thinner or thicker, in that business's own colours */
-    var canB = !!D.boards[st.ph][K()].face && K() !== "ship" && K() !== "cart" && K() !== "funnel";   /* the ship keeps its own paint and its funnel has no flat face; the cart's lid hides the top of a border, and the cart has its own inner rule */ $("bordertools").style.display = canB ? "" : "none";
+    var canB = !!D.boards[st.ph][K()].face && K() !== "ship" && K() !== "funnel";   /* the ship keeps its own paint; the cart's border is drawn round the part of its face that shows */   /* the ship keeps its own paint and its funnel has no flat face; the cart's lid hides the top of a border, and the cart has its own inner rule */ $("bordertools").style.display = canB ? "" : "none";
     if (canB) { var bs = $("bstyle"), bc = $("bcolors"), cur = b.border && b.border.s ? b.border : null, chips = D.meta[st.biz].borders || []; bs.innerHTML = ""; bc.innerHTML = "";
       [[0, "None"], [1, "One line"], [2, "Thick and thin"], [3, "Band and line"]].forEach(function (o) { var x = document.createElement("button"); x.textContent = o[1]; x.setAttribute("data-bs", o[0]); x.className = (cur ? cur.s : 0) === o[0] ? "on" : "";
         x.onclick = function () { mark(); b.border = o[0] ? { s: o[0], w: cur ? cur.w : 1, c: cur ? cur.c : chips[0] } : null; draw(); }; bs.appendChild(x); });
@@ -265,7 +265,7 @@ button:disabled{opacity:.4}
     if (a === "all") { st.all = !st.all; draw(); return; }
     if (a === "resetsign") { mark(); group().forEach(function (gk) { work[st.biz][st.ph][gk] = clone(D.defaults[st.biz][st.ph][gk]); }); st.sub = null; st.sel = null; draw(); return; }
     if (a === "bthin" || a === "bthick") { if (!b.border || !b.border.s) { say("Pick a border style first."); return; } mark(); b.border.w = Math.round(Math.max(0.4, Math.min(2.2, b.border.w * (a === "bthick" ? 1.15 : 1 / 1.15))) * 10) / 10; draw(); return; }
-    if (a === "ball") { mark(); var n = 0; ["day", "night"].forEach(function (ph2) { Object.keys(work[st.biz][ph2]).forEach(function (k) { if (!D.boards[ph2][k].face || k === "ship" || k === "cart" || k === "funnel") return; work[st.biz][ph2][k].border = b.border ? clone(b.border) : null; n++; }); });
+    if (a === "ball") { mark(); var n = 0; ["day", "night"].forEach(function (ph2) { Object.keys(work[st.biz][ph2]).forEach(function (k) { if (!D.boards[ph2][k].face || k === "ship" || k === "funnel") return; work[st.biz][ph2][k].border = b.border ? clone(b.border) : null; n++; }); });
       redrawOthers(); draw(); $("saved").textContent = (b.border && b.border.s ? "This border is now on " : "The border is now off ") + n + " " + D.names[st.biz] + " signs, day and night. Undo takes it back."; return; }
     var p = piece();
     if (a === "hide") { if (!p) return; mark(); p.hide = !p.hide; draw(); return; }
