@@ -13,6 +13,17 @@
     "lifestyle",
     "entertainment"
   ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.coastaleventures.guide",
+      "url": "https://play.google.com/store/apps/details?id=com.coastaleventures.guide"
+    },
+    {
+      "platform": "webapp",
+      "url": "https://coastaleventures.com/app/app.webmanifest"
+    }
+  ],
   "share_target": {
     "action": "./index.html",
     "method": "GET",
@@ -39,25 +50,25 @@
   ],
   "icons": [
     {
-      "src": "./icon-192.png?v=fa8ac777c20abe13",
+      "src": "./icon-192.png?v=3bf904592652d8a1",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png?v=fa8ac777c20abe13",
+      "src": "./icon-512.png?v=3bf904592652d8a1",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-maskable.png?v=fa8ac777c20abe13",
+      "src": "./icon-maskable.png?v=3bf904592652d8a1",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "./icon-mono.png?v=fa8ac777c20abe13",
+      "src": "./icon-mono.png?v=3bf904592652d8a1",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "monochrome"

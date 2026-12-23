@@ -378,7 +378,7 @@ html[data-theme="dark"] .tt-moon{display:none}
   
   .site-head .theme-toggle,.site-head .nav-btn{position:relative}
   .site-head .theme-toggle::after,.site-head .nav-btn::after{
-    content:"";position:absolute;inset:-2px;border-radius:var(--r-pill)}
+    content:"";position:absolute;inset:-3px;border-radius:var(--r-pill)}
   .site-head .head-cta.btn{display:none}
   .nav-submit{display:inline-flex}
   
@@ -3321,7 +3321,14 @@ html.xmas[data-theme="dark"] .sec-head::after,html.xmas[data-theme="dark"] .stri
   .site-head .head-help span{transform:translateY(-.5px)}
   .site-head .head-help:hover{color:var(--ink);border-color:var(--gold)}
   .site-head .head-help:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-  .site-head .head-help::after{content:"";position:absolute;inset:-2px}
+  .site-head .head-help::after{content:"";position:absolute;inset:-3px}
+  
+  .site-head .head-app{position:relative}
+  .site-head .head-app::before{content:"";position:absolute;inset:-5px;border-radius:999px}
+}
+
+@media (min-width:380px) and (max-width:820px){
+  .site-head .head-app::before{left:0;right:0}
 }
 @media (min-width:420px) and (max-width:459px){
   .head-app svg{display:none}
