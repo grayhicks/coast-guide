@@ -150,7 +150,7 @@
 
   /* ---- THE PACKED SAVE (12/22, Main: a business with every board touched made a 13,071-character link; the limit is 7,600).
      One line of text that a link carries as it is: only letters, digits and - _ . ! ~ * ' ( ), none of which a link has to
-     escape. Shape:   v4  then, per business  *<code>  then, per board  !<d|n><board letter>(<face hex or 0>)[~<border>]  then, per piece in
+     escape. Shape:   v5  then, per business  *<code>  then, per board  !<d|n><board letter>(<face hex or 0>)[~<border>]  then, per piece in
      drawing order  '<piece number>.<x>.<y>.<w>[.<sy>[.<rot>[.<lean>[.<bend>[.<flags>]]]]]   (x, y, w in ten-thousandths, sy in
      thousandths, rot and bend in tenths; trailing values still at 1, 0, 0, 0, 0 are left off; flags 1 hidden, 2 other version,
      4 own version)  or  '<piece number>_  for a piece still exactly where it started. A board in a save replaces that board whole. */
@@ -172,15 +172,15 @@
      it was made on. v2: defaults_v2.json (every save up to 12/22 22:49). v3: defaults_v3.json (R-889: four businesses and the
      smokestack refitted). v4: defaults.json (12/23: canopies and hulls fitted inside the shapes as drawn). A new set of starting fits means a new version number here and a kept copy of the old file. */
   var FUN_V2 = [149.3, 99.2, 12.4, 8], FUN_V3 = [148.5, 98, 14.1, 9.6];   /* the smokestack emblem was placed in a small round box; now in the whole smokestack */
+  var VERSION = "v5";   /* v5, 12/23: word pieces cut from one logo kept at the logo's proportions (Seville's stacked signs, Perfect Plain, Bongo's banner) */
   function funnelToV3(b) { b.pieces.forEach(function (p) { p.x = r4((FUN_V2[0] + p.x * FUN_V2[2] - FUN_V3[0]) / FUN_V3[2]); p.y = r4((FUN_V2[1] + p.y * FUN_V2[3] - FUN_V3[1]) / FUN_V3[3]); p.w = r4(p.w * FUN_V2[2] / FUN_V3[2]); }); return b; }
-  function pack(boards, work, defaults, pieces) { var out = "v4", last = null;
+  function pack(boards, work, defaults, pieces) { var out = VERSION, last = null;
     boards.forEach(function (q) { if (q[0] !== last) { out += "*" + BIZ[q[0]]; last = q[0]; } out += packBoard(q[0], q[1], q[2], work[q[0]][q[1]][q[2]], defaults[q[0]] && defaults[q[0]][q[1]] && defaults[q[0]][q[1]][q[2]], pieces); }); return out; }
   /* the packed line -> { slug: { day|night: { board: { face, pieces } } } }, the same shape the first saves had */
-  function unpack(text, defaults, pieces, olds) { text = String(text).trim(); var ver = text.slice(0, 2); if (ver !== "v2" && ver !== "v3" && ver !== "v4") throw new Error("not a packed sign save");
-    /* olds: { v2: defaults_v2.json, v3: defaults_v3.json } (or the v2 fits alone, as first written). v4 is defaults.json: on 12/23 four
-       canopies and four hulls were refitted inside the shapes as drawn, so a v3 save reads against the fits it was made on. */
-    if (olds && !olds.v2 && !olds.v3) olds = { v2: olds };
-    if (ver !== "v4") { if (!olds || !olds[ver]) throw new Error("a " + ver + " save needs the " + ver + " starting fits (defaults_" + ver + ".json)"); defaults = olds[ver]; } var BZ = inv(BIZ), BD = inv(BRD), out = {};
+  function unpack(text, defaults, pieces, olds) { text = String(text).trim(); var ver = text.slice(0, 2); if (!/^v[2-9]$/.test(ver)) throw new Error("not a packed sign save");
+    /* olds: { v2: defaults_v2.json, v3: defaults_v3.json, v4: ... }, the starting fits each older version was made on (or the v2 fits alone, as first written) */
+    if (olds && !olds.v2 && !olds.v3 && !olds.v4) olds = { v2: olds };
+    if (ver !== VERSION) { if (!olds || !olds[ver]) throw new Error("a " + ver + " save needs the " + ver + " starting fits (defaults_" + ver + ".json)"); defaults = olds[ver]; } var BZ = inv(BIZ), BD = inv(BRD), out = {};
     text.slice(2).split("*").filter(Boolean).forEach(function (bz) { var parts = bz.split("!"), slug = BZ[parts[0]]; if (!slug) throw new Error("unknown business " + parts[0]); var ids = pieces[slug].map(function (e) { return e.id; });
       parts.slice(1).forEach(function (bs) { var ph = bs.charAt(0) === "n" ? "night" : "day", key = BD[bs.charAt(1)], m = bs.match(/^..\(([0-9a-fA-F]+)\)(?:~([0-9a-fA-F.]+))?(.*)$/); if (!key || !m) throw new Error("bad board " + bs.slice(0, 12));
         var dB = defaults[slug] && defaults[slug][ph] && defaults[slug][ph][key] || {}, def = {}; (dB.pieces || []).forEach(function (p) { def[p.id] = p; });
@@ -196,5 +196,5 @@
         ((out[slug] = out[slug] || {})[ph] = out[slug][ph] || {})[key] = b; }); });
     return out; }
 
-  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, inset: inset, twinOf: twinOf, layoutTo: layoutTo, syncTwin: syncTwin, funnelToV3: funnelToV3, lum: lum, pack: pack, unpack: unpack };
+  G.hkPlace = hkPlace; G.hkDrawBoard = drawBoard; G.hkSign = { fitRow: fitRow, fitStack: fitStack, fitOne: fitOne, corners: corners, outside: outside, inset: inset, twinOf: twinOf, layoutTo: layoutTo, syncTwin: syncTwin, funnelToV3: funnelToV3, lum: lum, pack: pack, unpack: unpack, VERSION: VERSION };
 })(typeof window !== "undefined" ? window : globalThis);

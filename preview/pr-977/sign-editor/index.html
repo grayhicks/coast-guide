@@ -310,7 +310,9 @@ button:disabled{opacity:.4}
   }
 
   /* ---- start ---- */
-  fetch("data.json").then(function (r) { return r.json(); }).then(function (d) {
+  /* Both beaches are fetched before the page takes a finger. A tap made while the night scene was still arriving used to be lost
+     (seen on the live preview, 12/23): now Day and Night switch at once, with nothing to wait for. */
+  Promise.all([fetch("data.json").then(function (r) { return r.json(); }), fetch("scene_day.svg").then(function (r) { return r.text(); }), fetch("scene_night.svg").then(function (r) { return r.text(); })]).then(function (got) { var d = got[0]; scenes.day = got[1]; scenes.night = got[2];
     D = d; work = clone(D.defaults);
     try { var k = JSON.parse(localStorage.getItem(LS) || "null"); if (k && k.v === 1 && k.work) Object.keys(work).forEach(function (s) { ["day", "night"].forEach(function (ph) { Object.keys(work[s][ph]).forEach(function (b) { if (k.work[s] && k.work[s][ph] && k.work[s][ph][b]) { var kept = k.work[s][ph][b];
       /* work kept on this phone from before borders existed has no border written: his placements stay as he left them, and the sign takes the border it now starts with */
@@ -318,12 +320,12 @@ button:disabled{opacity:.4}
     /* Work kept from the page before R-889. A sign he never touched (still at the OLD starting fit) takes the new starting fit;
        a sign he did touch stays exactly as he left it. A smokestack emblem he had moved is carried into the smokestack's new box. */
     /* 12/23: the same again for the canopies and hulls refitted inside their drawn shapes: a sign still at ANY earlier starting fit takes today's. */
-    if (!localStorage.getItem(LS + "_fits4")) { var num = function (o) { return JSON.stringify([o.face || "", o.pieces.map(function (q) { return [q.id, q.x, q.y, q.w, q.sy == null ? 1 : q.sy, q.rot || 0, q.lean || 0, q.bend || 0, !!q.hide, q.alt]; })]); };
+    if (localStorage.getItem(LS + "_fits") !== hkSign.VERSION) { var num = function (o) { return JSON.stringify([o.face || "", o.pieces.map(function (q) { return [q.id, q.x, q.y, q.w, q.sy == null ? 1 : q.sy, q.rot || 0, q.lean || 0, q.bend || 0, !!q.hide, q.alt]; })]); };
       var hadV3 = !!localStorage.getItem(LS + "_fits3");                       /* this phone already took the smokestack's new box */
       Object.keys(work).forEach(function (sl) { ["day", "night"].forEach(function (ph) { Object.keys(work[sl][ph]).forEach(function (kk) { var tw = hkSign.twinOf(ph, kk); if (ph === "night" && tw) return;   /* a night half follows its day half just below */
-        var was = [D.defaultsV2, D.defaultsV3].some(function (o) { o = o[sl] && o[sl][ph] && o[sl][ph][kk]; return o && num(work[sl][ph][kk]) === num(o); });
+        var was = Object.keys(D.olds).some(function (ov) { var o = D.olds[ov]; o = o[sl] && o[sl][ph] && o[sl][ph][kk]; return o && num(work[sl][ph][kk]) === num(o); });
         if (was) work[sl][ph][kk] = clone(D.defaults[sl][ph][kk]); else if (kk === "funnel" && !hadV3 && JSON.stringify(work[sl][ph][kk]) !== JSON.stringify(D.defaults[sl][ph][kk])) hkSign.funnelToV3(work[sl][ph][kk]); }); }); });
-      try { localStorage.setItem(LS + "_fits4", "1"); localStorage.setItem(LS + "_fits3", "1"); } catch (e) {} }
+      try { localStorage.setItem(LS + "_fits", hkSign.VERSION); localStorage.setItem(LS + "_fits3", "1"); } catch (e) {} }
     /* work kept from before day and night shared a layout: the day half sets the pair (his newest cart was the day one) */
     Object.keys(work).forEach(function (sl) { ["sign", "cart", "beachday"].forEach(function (k) { hkSign.syncTwin(work[sl], D.boards, "day", k); }); });
     var row = $("bizrow"); Object.keys(D.names).forEach(function (s) { var b = document.createElement("button"); b.textContent = D.names[s]; b.setAttribute("data-biz", s); row.appendChild(b); });
