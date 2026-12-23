@@ -3668,7 +3668,7 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .hk_dealsbar .promo_discovery .promo_search { width: 100%; min-width: 0px; outline: 0px; text-align: center; height: auto !important; margin: 0px !important; padding: 0px !important; border: 0px !important; background: none !important; box-shadow: none !important; color: var(--c3-ink) !important; font: 700 16px / 1 Nunito, system-ui, sans-serif !important; }
 .hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .hk_dealsbar .promo_discovery .promo_search:not(:placeholder-shown) { text-align: left; }
 .hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .hk_dealsbar .promo_discovery .promo_search::placeholder { opacity: 0.62; color: var(--c3-ink) !important; font: 700 12.5px / 1 Nunito, system-ui, sans-serif !important; }
-@media (max-width: 359px){.hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .hk_dealsbar .promo_discovery > :is(.promo_filterbtn, .promo_calbtn) { flex-basis: 80px !important; width: 80px !important; padding: 0px 6px !important; }}
+@media (max-width: 359px){.hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .hk_dealsbar .promo_discovery > :is(.promo_filterbtn:not(.promo_calbtn), .promo_calbtn.promo_calbtn) { flex-basis: 80px !important; width: 80px !important; padding: 0px 6px !important; }}
 .hk.hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar:not(.hk_c3) > .sbox > svg.hk_ink { translate: var(--dx, 0px) var(--dy, 0px); }
 .hk.hk .hk_calqb.on { color: rgb(249, 196, 99); }
 .hk.hk.hk_day .hk_calqb.on { color: rgb(176, 104, 15); }
@@ -3708,6 +3708,7 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 @media (max-width: 359px){.hk .hero [id$="_ad-beach-night"] { transform-box: view-box; transform-origin: 158px 246px; transform: translate(8.5px, 0px) scale(0.87); }}
 .hk .hero.ph-night [id$="_move-sloop"] { translate: 152px 4px; }
 .hk .hero :is([id$="_ad-pier-sign"], [id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform-box: view-box; transform-origin: 0px 0px; transform: translate(384.7px, 139px) scale(1.3225) translate(-384.7px, -139px); }
+.hero.hero .hk_nh :is([id="nhd_ad-pier-sign"], [id="nhk_ad-pier-sign"]) { --c7: #071A30; }
 @media (max-width: 389px){.hk .hero :is([id$="_ad-pier-sign"], [id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform: translate(0px, 2.5px) translate(384.7px, 111.6px) scale(1.3225) translate(-384.7px, -111.6px); }}
 @media (max-width: 389px){.hk .hero :is([id$="_ad-labels"] > text[x="347.6"][y="108.8"]) { transform: translate(0px, 2.5px); translate: calc(-195px + 50vw) calc(-53.04px + 13.6vw); }}
 .hk_xmg, .hk_xms { display: none; }
