@@ -319,6 +319,11 @@ button:disabled{opacity:.4}
       if (!("border" in kept) && work[s][ph][b].border) kept.border = clone(work[s][ph][b].border); work[s][ph][b] = kept; } }); }); }); } catch (e) {}
     /* Work kept from the page before R-889. A sign he never touched (still at the OLD starting fit) takes the new starting fit;
        a sign he did touch stays exactly as he left it. A smokestack emblem he had moved is carried into the smokestack's new box. */
+    /* Gray, 12/23, on his Frisky signs' two words: "Make them similar to theirs but not perfect" (make_nudge.js). A sign this phone still
+       holds exactly as he saved it takes the small change once; a sign he has changed since is left alone. */
+    if (!localStorage.getItem(LS + "_nudge1")) { var nn = function (o) { return JSON.stringify(o.pieces.map(function (q) { return [q.id, q.x, q.y, q.w, q.sy == null ? 1 : q.sy, q.rot || 0, q.lean || 0, q.bend || 0, !!q.hide]; })); };
+      (D.nudges || []).forEach(function (n) { var w = work[n.slug] && work[n.slug][n.ph] && work[n.slug][n.ph][n.key]; if (w && nn(w) === nn(n.from)) w.pieces = clone(n.to.pieces).map(function (q, i) { var o = w.pieces[i]; if (o && o.id === q.id && (o.alt === true || o.alt === false)) q.alt = o.alt; return q; }); });
+      try { localStorage.setItem(LS + "_nudge1", "1"); } catch (e) {} }
     /* 12/23: the same again for the canopies and hulls refitted inside their drawn shapes: a sign still at ANY earlier starting fit takes today's. */
     if (localStorage.getItem(LS + "_fits") !== hkSign.VERSION) { var num = function (o) { return JSON.stringify([o.face || "", o.pieces.map(function (q) { return [q.id, q.x, q.y, q.w, q.sy == null ? 1 : q.sy, q.rot || 0, q.lean || 0, q.bend || 0, !!q.hide, q.alt]; })]); };
       var hadV3 = !!localStorage.getItem(LS + "_fits3");                       /* this phone already took the smokestack's new box */
