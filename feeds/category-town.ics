@@ -25,26 +25,28 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-24@coastaleventures.com
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=America/Chicago:20261224T080000
-DTEND;TZID=America/Chicago:20261224T220000
-SUMMARY:Cocoa Crawl in Downtown Mobile
-LOCATION:Downtown Mobile\, 261 Dauphin Street\, Mobile\, AL 36602
-DESCRIPTION:Tuesday 12/1 to Thursday 12/31 · 8:00 AM to 10:00 PM\n\nThe Do
- wntown Mobile Alliance's fourth Cocoa Crawl runs all of December. Follow t
- he holiday sidewalk stickers to downtown businesses serving cocoa treats\,
-  coffee and hot chocolate\, and shop along the way. Walking the trail is f
- ree\; each stop sells its own treats.\n\nPrice: Free\n\nDetails: https://c
- oastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-1201.html
-URL:https://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-1201
- .html
+UID:ev_lights_of_dauphin_island_scavenger_hunt_1224-2026-12-25@coastalevent
+ ures.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270101
+SUMMARY:Lights of Dauphin Island tree walk and scavenger hunt
+LOCATION:Water Tower Plaza\, 914 Alabama Ave\, Dauphin Island\, AL 36528
+DESCRIPTION:Lit through the holiday season · no nightly hours posted\n\nWa
+ lk 17 decorated trees at Water Tower Plaza\, including a glowing sea turtl
+ e tree and a Christmas Vacation tribute. The Dauphin Island Chamber of Com
+ merce offers a printable 15 clue scavenger hunt for kids and adults\, with
+  an answer key. The Chamber says the display stays lit throughout the holi
+ day season.\n\nPrice: No published price\n\nDetails: https://coastaleventu
+ res.com/events/ev-lights-of-dauphin-island-scavenger-hunt-1224.html
+URL:https://coastaleventures.com/events/ev-lights-of-dauphin-island-scaveng
+ er-hunt-1224.html
 CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_overflow_grab_and_go_christmas_1225-2026-12-25@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261225T080000
 DTEND;TZID=America/Chicago:20261225T100000
 SUMMARY:Christmas Day food at Overflow Grab and Go
@@ -61,8 +63,26 @@ CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-25@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20261225T080000
+DTEND;TZID=America/Chicago:20261225T220000
+SUMMARY:Cocoa Crawl in Downtown Mobile
+LOCATION:Downtown Mobile\, 261 Dauphin Street\, Mobile\, AL 36602
+DESCRIPTION:Tuesday 12/1 to Thursday 12/31 · 8:00 AM to 10:00 PM\n\nThe Do
+ wntown Mobile Alliance's fourth Cocoa Crawl runs all of December. Follow t
+ he holiday sidewalk stickers to downtown businesses serving cocoa treats\,
+  coffee and hot chocolate\, and shop along the way. Walking the trail is f
+ ree\; each stop sells its own treats.\n\nPrice: Free\n\nDetails: https://c
+ oastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-1201.html
+URL:https://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-1201
+ .html
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2026-12-25@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261225T170000
 DTEND;TZID=America/Chicago:20261225T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -79,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2026-12-26@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261226T080000
 DTEND;TZID=America/Chicago:20261226T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -99,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2026-12-26@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261226T090000
 DTEND;TZID=America/Chicago:20261226T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -119,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2026-12-26@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261226T090000
 DTEND;TZID=America/Chicago:20261226T130000
 SUMMARY:Seaside Farmers Market
@@ -138,7 +158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_hillcrest_openplay-2026-12-28@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261228T090000
 DTEND;TZID=America/Chicago:20261228T110000
 SUMMARY:Preschool Playground Open Play: Hillcrest
@@ -156,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_moonpie_over_mobile_1231-2026-12-31@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261231T110000
 DTEND;TZID=America/Chicago:20261231T130000
 SUMMARY:MoonPie Over Mobile New Year's Eve
@@ -178,7 +198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_crestview_midnight_on_main_nye_1231-2026-12-31@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T200000
 SUMMARY:Great Gatsby Midnight on Main in Crestview
@@ -197,9 +217,28 @@ CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_windjammers_sunset_toast_1231-2026-12-31@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20261231T180000
+SUMMARY:New Year's Eve sunset toast at Windjammers on the Pier
+LOCATION:Windjammers on the Pier\, 8579 Gulf Blvd\, Navarre Beach\, FL 3256
+ 6
+DESCRIPTION:Thursday 12/31 · 5:00 PM to 6:00 PM\n\nWindjammers raises a gl
+ ass to the last sunset of the year at 5 PM. All ages are welcome\, and gue
+ sts of legal drinking age get a round of champagne for the toast from the 
+ house. It is an early way to ring in 2027 before the county fireworks at m
+ idnight.\n\nPrice: No published price\n\nDetails: https://coastaleventures
+ .com/events/ev-windjammers-sunset-toast-1231.html
+URL:https://coastaleventures.com/events/ev-windjammers-sunset-toast-1231.ht
+ ml
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_fairhope_new_years_eve_celebration_1231-2026-12-31@coastaleventures.
  com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20261231T203000
 DTEND;TZID=America/Chicago:20261231T213000
 SUMMARY:New Year's Eve Celebration in Downtown Fairhope
@@ -219,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-01-01@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270101T170000
 DTEND;TZID=America/Chicago:20270101T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -236,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-01-02@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -256,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-01-02@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T130000
 SUMMARY:Seaside Farmers Market
@@ -274,8 +313,44 @@ CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_windjammers_hippy_jim_0103-2027-01-03@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20270103T120000
+DTEND;TZID=America/Chicago:20270103T160000
+SUMMARY:Hippy Jim live at Windjammers on the Pier
+LOCATION:Windjammers on the Pier\, 8579 Gulf Blvd\, Navarre Beach\, FL 3256
+ 6
+DESCRIPTION:Sunday 1/3 · 12:00 PM to 4:00 PM\n\nPensacola singer and songw
+ riter Hippy Jim plays originals and covers on Navarre Beach from noon to 4
+  PM. It is the last show before Windjammers closes January 4 through 17 fo
+ r seasonal maintenance.\n\nPrice: No published price\n\nDetails: https://c
+ oastaleventures.com/events/ev-windjammers-hippy-jim-0103.html
+URL:https://coastaleventures.com/events/ev-windjammers-hippy-jim-0103.html
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_destin_library_mike_wendland_0106-2027-01-06@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20270106T140000
+DTEND;TZID=America/Chicago:20270106T153000
+SUMMARY:Winter Wednesdays speaker Mike Wendland at the Destin Library
+LOCATION:Destin Library\, David Neal Room\, 150 Sibert Ave\, Destin\, FL 32
+ 541
+DESCRIPTION:Wednesday 1/6 · 2:00 PM to 3:30 PM\n\nMichigan author\, former
+  reporter and travel podcaster Mike Wendland talks about his writing\, jou
+ rnalism career and travels at the Destin Library. It is aimed at adults\, 
+ listed for everyone\, and takes registration.\n\nPrice: No published price
+ \n\nDetails: https://coastaleventures.com/events/ev-destin-library-mike-we
+ ndland-0106.html
+URL:https://coastaleventures.com/events/ev-destin-library-mike-wendland-010
+ 6.html
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-01-08@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270108T170000
 DTEND;TZID=America/Chicago:20270108T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -292,7 +367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-01-09@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270109T080000
 DTEND;TZID=America/Chicago:20270109T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -312,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-01-09@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270109T090000
 DTEND;TZID=America/Chicago:20270109T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -332,7 +407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-01-09@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270109T090000
 DTEND;TZID=America/Chicago:20270109T130000
 SUMMARY:Seaside Farmers Market
@@ -351,7 +426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_foley_snowbird_coffee_0112-2027-01-12@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270112T090000
 DTEND;TZID=America/Chicago:20270112T120000
 SUMMARY:Foley Snowbird Coffee
@@ -368,7 +443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-01-15@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270115T170000
 DTEND;TZID=America/Chicago:20270115T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -385,7 +460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-01-16@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270116T090000
 DTEND;TZID=America/Chicago:20270116T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -405,7 +480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-01-16@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270116T090000
 DTEND;TZID=America/Chicago:20270116T130000
 SUMMARY:Seaside Farmers Market
@@ -424,7 +499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-01-22@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270122T170000
 DTEND;TZID=America/Chicago:20270122T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -441,7 +516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-01-23@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270123T080000
 DTEND;TZID=America/Chicago:20270123T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -461,7 +536,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-01-23@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270123T090000
 DTEND;TZID=America/Chicago:20270123T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -481,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-01-23@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270123T090000
 DTEND;TZID=America/Chicago:20270123T130000
 SUMMARY:Seaside Farmers Market
@@ -499,8 +574,25 @@ CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_milton_mardi_gras_parade_0123-2027-01-23@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20270123T140000
+DTEND;TZID=America/Chicago:20270123T150000
+SUMMARY:Milton Mardi Gras Parade
+LOCATION:Milton\, route to be announced\, Milton\, FL
+DESCRIPTION:Saturday 1/23/2027 · 2:00 PM\n\nThe Emerald Coast Krewe of Air
+ ship Pirates holds its 9th annual Milton Mardi Gras Parade on Saturday\, J
+ anuary 23\, 2027\, starting at 2 PM. The parade route has not been announc
+ ed yet.\n\nPrice: No published price\n\nDetails: https://coastaleventures.
+ com/events/ev-milton-mardi-gras-parade-0123.html
+URL:https://coastaleventures.com/events/ev-milton-mardi-gras-parade-0123.ht
+ ml
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-01-29@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270129T170000
 DTEND;TZID=America/Chicago:20270129T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -517,7 +609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-01-30@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270130T090000
 DTEND;TZID=America/Chicago:20270130T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -537,7 +629,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-01-30@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270130T090000
 DTEND;TZID=America/Chicago:20270130T130000
 SUMMARY:Seaside Farmers Market
@@ -556,7 +648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-02-05@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270205T170000
 DTEND;TZID=America/Chicago:20270205T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -573,7 +665,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-02-06@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270206T090000
 DTEND;TZID=America/Chicago:20270206T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -593,7 +685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-02-06@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270206T090000
 DTEND;TZID=America/Chicago:20270206T130000
 SUMMARY:Seaside Farmers Market
@@ -613,7 +705,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_krewe_de_kaoz_foley_mardi_gras_parade_0206-2027-02-06@coastaleventur
  es.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270206T110000
 DTEND;TZID=America/Chicago:20270206T120000
 SUMMARY:Krewe de Kaoz Foley Mardi Gras Parade
@@ -630,7 +722,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-02-12@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270212T170000
 DTEND;TZID=America/Chicago:20270212T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -647,7 +739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-02-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270213T080000
 DTEND;TZID=America/Chicago:20270213T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -667,7 +759,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-02-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270213T090000
 DTEND;TZID=America/Chicago:20270213T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -687,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-02-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270213T090000
 DTEND;TZID=America/Chicago:20270213T130000
 SUMMARY:Seaside Farmers Market
@@ -706,7 +798,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-02-19@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270219T170000
 DTEND;TZID=America/Chicago:20270219T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -723,7 +815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-02-20@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270220T090000
 DTEND;TZID=America/Chicago:20270220T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -743,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-02-20@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270220T090000
 DTEND;TZID=America/Chicago:20270220T130000
 SUMMARY:Seaside Farmers Market
@@ -763,7 +855,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_historic_mobile_hidden_history_lecture_0221-2027-02-21@coastaleventu
  res.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Mobile's Hidden History lecture at Oakleigh
@@ -783,7 +875,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_loxley_food_truck_fridays_1204-2027-02-26@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270226T170000
 DTEND;TZID=America/Chicago:20270226T200000
 SUMMARY:Food Truck Fridays at Loxley Municipal Park
@@ -800,7 +892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-02-27@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270227T080000
 DTEND;TZID=America/Chicago:20270227T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -819,8 +911,27 @@ CATEGORIES:Town and community
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_farmhouse_fair_milton_0227-2027-02-27@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20270227T084500
+DTEND;TZID=America/Chicago:20270227T170000
+SUMMARY:FarmHouse Fair at the Santa Rosa Fairgrounds
+LOCATION:Santa Rosa County Fairgrounds\, 8700 Randy Brown Rd\, Milton\, FL 
+ 32583
+DESCRIPTION:Saturday 2/27/2027 · 8:45 AM to 5:00 PM\n\nFarmHouse Fair is a
+  day of homesteading and farm education at the fairgrounds in Milton\, wit
+ h demonstrations\, vendors\, food trucks\, live music and activities for k
+ ids. Adults are $15\, ages 7-17 are $5\, and children 6 and under get in f
+ ree. Some hands-on classes need a separate ticket.\n\nPrice: from $5\n\nDe
+ tails: https://coastaleventures.com/events/ev-farmhouse-fair-milton-0227.h
+ tml
+URL:https://coastaleventures.com/events/ev-farmhouse-fair-milton-0227.html
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-02-27@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270227T090000
 DTEND;TZID=America/Chicago:20270227T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -840,7 +951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-02-27@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270227T090000
 DTEND;TZID=America/Chicago:20270227T130000
 SUMMARY:Seaside Farmers Market
@@ -859,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-03-06@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270306T090000
 DTEND;TZID=America/Chicago:20270306T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -879,7 +990,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-03-06@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270306T090000
 DTEND;TZID=America/Chicago:20270306T130000
 SUMMARY:Seaside Farmers Market
@@ -898,7 +1009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-03-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270313T080000
 DTEND;TZID=America/Chicago:20270313T130000
 SUMMARY:Downtown FWB Saturday Market
@@ -918,7 +1029,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-03-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270313T090000
 DTEND;TZID=America/Chicago:20270313T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -938,7 +1049,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-03-13@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270313T090000
 DTEND;TZID=America/Chicago:20270313T130000
 SUMMARY:Seaside Farmers Market
@@ -957,7 +1068,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-03-20@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270320T090000
 DTEND;TZID=America/Chicago:20270320T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -977,7 +1088,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seaside_farmers_market-2027-03-20@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270320T090000
 DTEND;TZID=America/Chicago:20270320T130000
 SUMMARY:Seaside Farmers Market
@@ -996,7 +1107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-03-27@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270327T090000
 DTEND;TZID=America/Chicago:20270327T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -1016,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-04-03@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270403T090000
 DTEND;TZID=America/Chicago:20270403T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -1036,7 +1147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-04-10@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270410T090000
 DTEND;TZID=America/Chicago:20270410T130000
 SUMMARY:Grand Boulevard Farmers Market
@@ -1056,9 +1167,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_grand_boulevard_farmers_market_1024-2027-04-17@coastaleventures.com
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/Chicago:20270417T090000
 DTEND;TZID=America/Chicago:20270417T130000
+SUMMARY:Grand Boulevard Farmers Market
+LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Boulevard\, 
+ Miramar Beach\, FL 32550
+DESCRIPTION:Saturdays · 9:00 AM to 1:00 PM\n\nGrand Boulevard holds an ope
+ n-air farmers market every Saturday morning in Grand Park\, between Cantin
+ a Laredo and Tommy Bahama. Vendors sell produce\, meats\, dairy\, eggs\, h
+ oney\, baked goods\, artisanal foods and handmade goods. The market runs y
+ ear-round in a walkable shopping district.\n\nPrice: Free\n\nDetails: http
+ s://coastaleventures.com/events/ev-grand-boulevard-farmers-market-1024.htm
+ l
+URL:https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-1
+ 024.html
+CATEGORIES:Town and community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grand_boulevard_farmers_market_1024-2027-04-24@coastaleventures.com
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/Chicago:20270424T090000
+DTEND;TZID=America/Chicago:20270424T130000
 SUMMARY:Grand Boulevard Farmers Market
 LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Boulevard\, 
  Miramar Beach\, FL 32550
