@@ -3230,6 +3230,53 @@ html .hk_day .t-comedyNight .cmdy.nite .cm_brick { opacity: 0.85; background-ima
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-bob, html:not(.hk_mo) .hk_nhaldi .ga-drift, html:not(.hk_mo) .hk_nhaldi .ga-wing-n, html:not(.hk_mo) .hk_nhaldi .ga-wing-f, html:not(.hk_mo) .hk_nhaldi .ga-sway, html:not(.hk_mo) .hk_nhaldi .ga-glint-a, html:not(.hk_mo) .hk_nhaldi .ga-glint-b, html:not(.hk_mo) .hk_nhaldi .ga-halo-a { animation: auto ease 0s 1 normal none running none; }}
 @media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_nhaldi .ga-in { animation: 0.8s ease 0s 1 normal both running ga_infade; }}
 .hero.hk_nhon > .hk_obird { position: absolute; inset: 0px; z-index: 5; overflow: hidden; pointer-events: none; }
+.hk_obird .ob-fly { position: absolute; left: 0px; top: 0px; transform-origin: 0px 0px; will-change: transform, opacity; }
+.hk_obird .ob-fly > svg { display: block; overflow: visible; }
+.hk_obird .ob-go { position: absolute; left: 0px; top: 0px; transform-origin: 0px 0px; display: block; pointer-events: auto; cursor: pointer; border-radius: 16px; outline: none; -webkit-tap-highlight-color: transparent; will-change: transform; }
+.hk_obird .ob-go:focus-visible { box-shadow: rgb(255, 246, 220) 0px 0px 0px 2px; }
+.hk_obird .ga-hero { --ga-wing: #7C6A58; --ga-dark: #4A3A2C; --ga-lite: #B9BFC8; --ga-head: #F6EAD2; --ga-nape: #8A5639; --ga-pouch: #684630; --ga-eye: #2A2019; --ob-paper: #FBF4E4; --ob-ink: #2A2019; --ob-beer: #E9A23B; --ob-glass: rgba(255,255,255,.55); --ob-dim: 0%; }
+.hk_obird.ob-dusk .ga-hero { --ga-wing: #785646; --ga-dark: #4C3329; --ga-lite: #EBA67C; --ga-head: #E8BC9F; --ga-nape: #844731; --ga-pouch: #673C2B; --ga-eye: #2B1A16; --ob-paper: #FFF1DE; --ob-ink: #2B1A16; --ob-beer: #F0A63A; --ob-dim: 10%; }
+.hk_obird.ob-night .ga-hero { --ga-wing: #2C3852; --ga-dark: #19223A; --ga-lite: #7E8BA3; --ga-head: #6F7A8E; --ga-nape: #363D50; --ga-pouch: #2B3142; --ga-eye: #0C1222; --ob-paper: #E6E2D4; --ob-ink: #141B2B; --ob-beer: #E0A048; --ob-glass: rgba(220,230,245,.45); --ob-dim: 22%; }
+.hk_obird .ga-wing { fill: var(--ga-wing); }
+.hk_obird .ga-dark { fill: var(--ga-dark); }
+.hk_obird .ga-lite { fill: var(--ga-lite); }
+.hk_obird .ga-head { fill: var(--ga-head); }
+.hk_obird .ga-nape { fill: var(--ga-nape); }
+.hk_obird .ga-pouch { fill: var(--ga-pouch); }
+.hk_obird .ga-eye { fill: var(--ga-eye); }
+.hk_obird .ob-b1 { fill: color-mix(in srgb, var(--ob-b1) calc(100% - var(--ob-dim)), #0A1A2C); }
+.hk_obird .ob-b1d { fill: color-mix(in srgb, var(--ob-b1) calc(70% - var(--ob-dim)), #0A1A2C); }
+.hk_obird .ob-b2 { fill: color-mix(in srgb, var(--ob-b2) calc(100% - var(--ob-dim)), #0A1A2C); }
+.hk_obird .ob-b2d { fill: color-mix(in srgb, var(--ob-b2) calc(70% - var(--ob-dim)), #0A1A2C); }
+.hk_obird .ob-b2s { fill: none; stroke: color-mix(in srgb, var(--ob-b2) calc(100% - var(--ob-dim)), #0A1A2C); stroke-width: 0.8; stroke-linecap: round; }
+.hk_obird .ob-paper { fill: var(--ob-paper); }
+.hk_obird .ob-ink { fill: var(--ob-ink); }
+.hk_obird .ob-beer { fill: var(--ob-beer); }
+.hk_obird .ob-glass { fill: var(--ob-glass); }
+.hk_obird .ob-shine { fill: none; stroke: rgb(255, 255, 255); stroke-opacity: 0.6; stroke-width: 0.55; stroke-linecap: round; }
+.hk_obird .ob-shade { fill: rgb(30, 58, 92); fill-opacity: 0.2; }
+.hk_obird.ob-dusk .ob-shade { fill: rgb(74, 42, 46); fill-opacity: 0.22; }
+.hk_obird.ob-night .ob-shade { fill: rgb(4, 18, 31); fill-opacity: 0.34; }
+.hk_obird .ga-wing-n { animation: ob_flap_n calc(2.2s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird .ga-wing-f { animation: ob_flap_f calc(2.2s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird .ob-sway { animation: ob_sway calc(3.1s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird .ob-glow { animation: ob_glow calc(1.8s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird .ob-ping circle { fill: none; stroke: rgb(255, 251, 234); stroke-width: 2.2; vector-effect: non-scaling-stroke; }
+.hk_obird.ob-night .ob-ping circle { stroke: rgb(255, 215, 120); }
+.hk_obird .ob-ping circle.ob-ping-sh { stroke: rgba(18, 28, 46, 0.4); stroke-width: 4.6; }
+.hk_obird .ob-ping { opacity: 0; }
+.hk_obird .ob-ping-a { animation: ob_beacon calc(2s*var(--gca-calm,1)) linear infinite; }
+.hk_obird .ob-ping-b { animation: ob_beacon calc(2s*var(--gca-calm,1)) linear calc(-1s*var(--gca-calm,1)) infinite; }
+.hk_obird .ob-star { fill: rgb(255, 248, 218); opacity: 0; transform-box: fill-box; transform-origin: center center; animation: ob_twinkle calc(.9s*var(--gca-calm,1)) ease-out both; }
+.hk_obird .ob-star0 { animation-delay: calc(1.2s*var(--gca-calm,1)); }
+.hk_obird .ob-star1 { animation-delay: calc(1.45s*var(--gca-calm,1)); }
+.hk_obird .ob-star2 { animation-delay: calc(1.7s*var(--gca-calm,1)); }
+.hk_obird .ob-star3 { animation-delay: calc(1.95s*var(--gca-calm,1)); }
+.hk_obird.ob-rest .ob-fly > svg { animation: ob_bob calc(3.2s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird.ob-night.ob-rest .ga-wing-n { animation: ga_wing_n calc(3.75s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_obird.ob-night.ob-rest .ga-wing-f { animation: ga_wing_f calc(3.75s*var(--gca-calm,1)) ease-in-out infinite; }
+.hk_still .hk_obird { display: none; }
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk_obird { display: none; }}
 .hero.hk_nhon .adcart { bottom: var(--nh-lane, 18px); }
 .hero.hk_nhon .adcart_art { transform: scale(calc(.62 * var(--nh-k, 1))); transform-origin: 0px 100%; }
 .hero.hk_nhon .hk_nh [id$="_ad-labels"] > text { transform-box: view-box; }
@@ -4797,6 +4844,44 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
 @keyframes ga_infade { 
   0% { opacity: 0; }
   100% { opacity: 1; }
+}
+@keyframes ob_flap_n { 
+  0%, 100% { transform: rotate(9deg) scaleY(1); }
+  12% { transform: rotate(-8deg) scaleY(-0.55); }
+  24% { transform: rotate(9deg) scaleY(1); }
+  36% { transform: rotate(-8deg) scaleY(-0.55); }
+  50% { transform: rotate(6deg) scaleY(1); }
+  75% { transform: rotate(3deg) scaleY(0.92); }
+}
+@keyframes ob_flap_f { 
+  0%, 100% { transform: rotate(-9deg) scaleY(1); }
+  12% { transform: rotate(8deg) scaleY(-0.55); }
+  24% { transform: rotate(-9deg) scaleY(1); }
+  36% { transform: rotate(8deg) scaleY(-0.55); }
+  50% { transform: rotate(-6deg) scaleY(1); }
+  75% { transform: rotate(-3deg) scaleY(0.92); }
+}
+@keyframes ob_sway { 
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes ob_glow { 
+  0%, 100% { transform: scale(0.9); opacity: 0.75; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+@keyframes ob_beacon { 
+  0% { transform: scale(0.7); opacity: 0; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  12% { opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+@keyframes ob_twinkle { 
+  0% { transform: scale(0) rotate(0deg); opacity: 0; }
+  45% { transform: scale(1.25) rotate(30deg); opacity: 1; }
+  100% { transform: scale(0) rotate(70deg); opacity: 0; }
+}
+@keyframes ob_bob { 
+  0%, 100% { transform: translateY(-1.2px); }
+  50% { transform: translateY(1.2px); }
 }
 @keyframes nh_fly1 { 
   0% { translate: 0px; scale: 1; opacity: 0; }
