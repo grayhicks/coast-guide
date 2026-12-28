@@ -5,10 +5,27 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gulf Coast: this weekend
 BEGIN:VEVENT
-UID:nl_sandshaker_live-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+UID:ev_proof_youth_group_gbpc-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T183000
+DTEND:20270101T210500
+SUMMARY:⛪ Proof Youth Group
+DESCRIPTION:Gulf Breeze Presbyterian Church runs its Proof Youth Group on 
+ Fridays from 6:30 to 9:05 PM\, at the church on Andrew Jackson Trail. The
+  group is open to the public and meets every week.\nPrice: not published 
+ by the venue\, so confirm before you go\nArea: Gulf Breeze & Navarre\nTim
+ es: Fridays · 6:30 PM to 9:05 PM\nChecked against the venue's own page o
+ n 2026-12-14\nhttps://coastaleventures.com/events/ev-proof-youth-group-gb
+ pc.html
+LOCATION:Gulf Breeze Presbyterian Church\, 100 Andrew Jackson Trail\, Gulf
+  Breeze\, FL
+URL:https://coastaleventures.com/events/ev-proof-youth-group-gbpc.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nl_sandshaker_live-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:🎵 Weekend Live Music: Sandshaker Lounge
 DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
  ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
@@ -21,10 +38,42 @@ LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\,
 URL:https://coastaleventures.com/events/nl-sandshaker-live.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_seville_karaoke-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T200000
-DTEND:20261227T230000
+UID:ev_seville_flipquarter-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000
+DTEND:20270101T200000
+SUMMARY:🍺 Flip My Quarter: Friday happy hour
+DESCRIPTION:Call the coin flip and the drink is free\; miss it and you pay
+ . It is two hours of the week's first exhale\, in the courtyard room\, be
+ fore the complex turns into a Friday night.\nPrice: not published by the 
+ venue\, so confirm before you go\nArea: Pensacola\nTimes: Fridays · 6:00
+ -8:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-seville-flipquarter.html
+LOCATION:Seville Quarter\, Apple Annie's\, 130 E Government St\, Pensacola
+ \, FL 32502
+URL:https://coastaleventures.com/events/ev-seville-flipquarter.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_seville_dueling-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T230000
+SUMMARY:🎵 Rosie O'Grady's Dueling Piano Show
+DESCRIPTION:Two pianos take requests shouted from the floor\, and the room
+  sings back. It is loud\, and the show carries the night for three hours.
+ \nPrice: not published by the venue\, so confirm before you go\nArea: Pen
+ sacola\nTimes: Wednesdays to Saturdays · 8:00 PM to 11:00 PM\nChecked ag
+ ainst the venue's own page on 2026-12-14\nhttps://coastaleventures.com/ev
+ ents/ev-seville-dueling.html
+LOCATION:Seville Quarter\, Rosie O'Grady's\, 130 E Government St\, Pensaco
+ la\, FL 32502
+URL:https://coastaleventures.com/events/ev-seville-dueling.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_seville_karaoke-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T230000
 SUMMARY:🎵 Lili Marlene's Karaoke
 DESCRIPTION:Karaoke runs every night but Monday in the aviators' room\, no
  t just on the weekend. It has a supportive room\, a real sound system\, a
@@ -37,114 +86,257 @@ LOCATION:Seville Quarter\, Lili Marlene's\, 130 E Government St\, Pensacol
 URL:https://coastaleventures.com/events/ev-seville-karaoke.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_seville_sundaybrunch-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T110000
-DTEND:20261227T140000
-SUMMARY:🎵 Sunday Brunch: Seville Quarter
-DESCRIPTION:Sunday Brunch in Apple Annie's\, with "a brand new brunch menu
- " and "live music every Sunday!" It is a daytime date that ends early eno
- ugh to still leave a Sunday afterward.\nPrice: not published by the venue
- \, so confirm before you go\nArea: Pensacola\nTimes: Sundays · 11:00 AM-
- 2:00 PM\nChecked against the venue's own page on 2026-12-23\nhttps://coas
- taleventures.com/events/ev-seville-sundaybrunch.html
-LOCATION:Seville Quarter\, Apple Annie's\, 130 E Government St\, Pensacola
- \, FL 32502
-URL:https://coastaleventures.com/events/ev-seville-sundaybrunch.html
+UID:ev_table_tennis_open_play_0901-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T083000
+DTEND:20270101T163000
+SUMMARY:🏅 Table Tennis Open Play
+DESCRIPTION:Niceville Senior Center's table tennis room is open for casual
+ \, drop-in play with no experience required. The city describes it as an 
+ active\, social way to spend the morning rather than a competitive league
+ . It shares the Tuesday 8:30 AM to 4:30 PM window with several other open
+ -play programs at the center\, and members age 55 and up are the intended
+  audience.\nPrice: not published by the venue\, so confirm before you go\
+ nArea: Destin & Fort Walton\nTimes: 8:30 AM to 4:30 PM\nChecked against t
+ he venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev
+ -table-tennis-open-play-0901.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-table-tennis-open-play-0901.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_brunch_and_rally_0823-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T130000
-DTEND:20261227T170000
-SUMMARY:🏅 Open Play Sunday
-DESCRIPTION:Pickleball at OWA runs indoor open play every Sunday afternoon
- . Paddles go down in a line and games run to 11\, with the winners rotati
- ng. Entry is $10 and members play free. You need a CourtReserve account t
- o join in.\nPrice: from $10\nArea: Orange Beach & Gulf Shores\nTimes: Sun
- days · 1:00 PM to 5:00 PM\nChecked against the venue's own page on 2026-
- 12-22\nhttps://coastaleventures.com/events/ev-brunch-and-rally-0823.html
-LOCATION:Pickleball at OWA\, 200-A N. OWA Blvd\, Foley\, AL 36535
-URL:https://coastaleventures.com/events/ev-brunch-and-rally-0823.html
+UID:ev_ping_pong_meet_up_0902-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T093000
+DTEND:20270101T110000
+SUMMARY:🏅 Ping Pong Meet-Up
+DESCRIPTION:This ping pong meetup at the Niceville Senior Center is open t
+ o beginners and experienced players alike\, and the city says no experien
+ ce is required to join in. It runs Wednesday mid morning and repeats on m
+ ultiple weekdays.\nPrice: not published by the venue\, so confirm before 
+ you go\nArea: Destin & Fort Walton\nTimes: 9:30 AM to 11:00 AM\nChecked a
+ gainst the venue's own page on 2026-12-14\nhttps://coastaleventures.com/e
+ vents/ev-ping-pong-meet-up-0902.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-ping-pong-meet-up-0902.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_game_days_at_marina_bar_and_grill_1001-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:🏅 Game Days at Marina Bar & Grill
-DESCRIPTION:Marina Bar & Grill at Baytowne Marina runs its own Game Days p
- rogram\, showing NCAA football on Saturdays and NFL games on Sundays plus
-  select Monday and Thursday nights. It sits right on the marina at Sandes
- tin.\nPrice: not published by the venue\, so confirm before you go\nArea:
-  Destin & Fort Walton\nTimes: Saturdays (college football) and Sundays (N
- FL)\, plus select Monday and Thursday nights\nChecked against the venue's
-  own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-game-days
- -at-marina-bar-and-grill-1001.html
-LOCATION:Marina Bar & Grill\, Sandestin Golf and Beach Resort\, 9300 Emera
- ld Coast Pkwy W\, Miramar Beach\, FL 32550
-URL:https://coastaleventures.com/events/ev-game-days-at-marina-bar-and-gri
- ll-1001.html
+UID:ev_mexican_train_dominoes_0902-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T130000
+SUMMARY:🎲 Mexican Train Dominoes
+DESCRIPTION:Mexican Train Dominoes at the Niceville Senior Center is pitch
+ ed as easy to learn\, welcoming first-time players alongside the regulars
+ . It runs Wednesday late morning into early afternoon and repeats on mult
+ iple weekdays.\nPrice: not published by the venue\, so confirm before you
+  go\nArea: Destin & Fort Walton\nTimes: 10:00 AM to 1:00 PM\nChecked agai
+ nst the venue's own page on 2026-12-14\nhttps://coastaleventures.com/even
+ ts/ev-mexican-train-dominoes-0902.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-mexican-train-dominoes-0902.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_bellingrath_magic_christmas_1120-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T170000
-DTEND:20261227T210000
-SUMMARY:🎄 31st Annual Magic Christmas in Lights at Bellingrath
-DESCRIPTION:Bellingrath Gardens lights its 65-acre grounds with thousands 
- of twinkling lights each winter\, and this is the 31st season of the walk
- -through show in Theodore. Evening hours run from 5 PM to 9 PM\, and the 
- last home tour starts at 8 PM. The show is closed on November 25 and 26\,
-  December 25 and January 1. Gardens-only evening tickets are $24 for adul
- ts on regular nights and $28 on peak nights\, with a Gardens and Home tic
- ket at $33 and $37.\nPrice: from $18\nTimes: Nov 20 to Jan 9 · 5 PM to 9
-  PM\, closed Dec 25 and Jan 1\nChecked against the venue's own page on 20
- 26-12-24\nhttps://coastaleventures.com/events/ev-bellingrath-magic-christ
- mas-1120.html
-LOCATION:Bellingrath Gardens and Home\, 12401 Bellingrath Gardens Rd\, The
- odore\, AL 36582
-URL:https://coastaleventures.com/events/ev-bellingrath-magic-christmas-112
- 0.html
+UID:ev_hearts_card_game_0909-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T130000
+DTEND:20270101T163000
+SUMMARY:🎲 Hearts Card Game
+DESCRIPTION:The Niceville Senior Center opens its doors on Wednesday after
+ noons for a drop in game of Hearts\, welcoming beginners and experienced 
+ players alike. No reservation is needed\, so you can just show up and fin
+ d a table. The center is open to members age 55 and up\, and City of Nice
+ ville residents get free membership. Non-resident membership pricing isn'
+ t published\, so call ahead.\nPrice: not published by the venue\, so conf
+ irm before you go\nArea: Destin & Fort Walton\nTimes: 1:00 PM to 4:30 PM\
+ nChecked against the venue's own page on 2026-12-14\nhttps://coastalevent
+ ures.com/events/ev-hearts-card-game-0909.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-hearts-card-game-0909.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_disney_lorcana_league_1010-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:🎲 Disney Lorcana League
-DESCRIPTION:Disney Lorcana League is casual league play at GameMasters Gui
- ld in Crestview. Players earn league points toward prizes and promo cards
- \, and you can borrow a deck or buy one. The shop describes it as great f
- or families. Casual play is free\, tournaments vary in price\, and a free
-  Carde.io account is needed to earn promos.\nPrice: Free\nTimes: Sundays 
- (confirm the time with the store)\nChecked against the venue's own page o
- n 2026-12-14\nhttps://coastaleventures.com/events/ev-disney-lorcana-leagu
- e-1010.html
+UID:ev_friday_night_karaoke_0904-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000
+DTEND:20270101T220000
+SUMMARY:🎶 Friday Night Karaoke
+DESCRIPTION:Cozumel Bar & Grill runs karaoke every Friday night at OWA\, l
+ etting guests sing between orders of food and drinks. Karaoke runs from 6
+ :00 PM to 10:00 PM.\nPrice: not published by the venue\, so confirm befor
+ e you go\nArea: Orange Beach & Gulf Shores\nTimes: Fridays · 6:00 PM to 
+ 10:00 PM\nChecked against the venue's own page on 2026-12-22\nhttps://coa
+ staleventures.com/events/ev-friday-night-karaoke-0904.html
+LOCATION:Cozumel Bar & Grill\, 104 S OWA Blvd Ste A\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-friday-night-karaoke-0904.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_cornhole_open_play_0901-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T083000
+DTEND:20270101T163000
+SUMMARY:🏠 Cornhole Open Play
+DESCRIPTION:Members toss bags at the boards during open-play cornhole at t
+ he Niceville Senior Center. It runs casually throughout the center's regu
+ lar weekday hours. City of Niceville residents play free\, and everyone e
+ lse pays a $5 day rate.\nPrice: from $5\nArea: Destin & Fort Walton\nTime
+ s: 8:30 AM to 4:30 PM\nChecked against the venue's own page on 2026-10-02
+ \nhttps://coastaleventures.com/events/ev-cornhole-open-play-0901.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-cornhole-open-play-0901.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_exercise_room_0901-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T083000
+DTEND:20270101T163000
+SUMMARY:💪 Exercise Room
+DESCRIPTION:The Niceville Senior Center's exercise room stays open for mem
+ bers to work through strength\, cardio\, and flexibility routines on thei
+ r own schedule. Equipment includes two recumbent bikes\, a treadmill\, fr
+ ee weights\, a stability ball\, mats\, and stretch bands. City of Nicevil
+ le residents get free access\, and everyone else pays a $5 day rate.\nPri
+ ce: from $5\nArea: Destin & Fort Walton\nTimes: 8:30 AM to 4:30 PM\nCheck
+ ed against the venue's own page on 2026-10-02\nhttps://coastaleventures.c
+ om/events/ev-exercise-room-0901.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-exercise-room-0901.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_putting_green_open_play_0901-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T083000
+DTEND:20270101T163000
+SUMMARY:🌲 Putting Green Open Play
+DESCRIPTION:Members check out putters and balls at the front desk to pract
+ ice on the Niceville Senior Center's putting green. It is casual\, and yo
+ u can work on your short game alone or play a round with friends. City of
+  Niceville residents get free access\, and everyone else pays a $5 day ra
+ te.\nPrice: from $5\nArea: Destin & Fort Walton\nTimes: 8:30 AM to 4:30 P
+ M\nChecked against the venue's own page on 2026-10-02\nhttps://coastaleve
+ ntures.com/events/ev-putting-green-open-play-0901.html
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 325
+ 78
+URL:https://coastaleventures.com/events/ev-putting-green-open-play-0901.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_art_classes_with_eastern_shore_art_center_fa_0904-2027-01-01@coast-
+ guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T153000
+DTEND:20270101T163000
+SUMMARY:🎓 Art Classes with Eastern Shore Art Center: Fairhope Public Li
+ brary
+DESCRIPTION:Fairhope Public Library's MakerSpace hosts a weekly art class 
+ for ages 7 to 12\, led by an Eastern Shore Art Center artist\, Friday fro
+ m 3:30 PM to 4:30 PM. Each week sends kids home with a different project.
+  Registration opens by month.\nPrice: not published by the venue\, so con
+ firm before you go\nArea: Mobile & Baldwin County\nTimes: Fridays · 3:30
+  PM to 4:30 PM\nChecked against the venue's own page on 2026-12-14\nhttps
+ ://coastaleventures.com/events/ev-art-classes-with-eastern-shore-art-cent
+ er-fa-0904.html
+LOCATION:Fairhope Public Library\, MakerSpace\, 501 Fairhope Avenue\, Fair
+ hope\, AL 36532
+URL:https://coastaleventures.com/events/ev-art-classes-with-eastern-shore-
+ art-center-fa-0904.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tbs_pensacola_pokemon_league-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000
+DTEND:20270101T210000
+SUMMARY:🧸 Pokémon League at TBS Comics Pensacola
+DESCRIPTION:TBS Comics Pensacola lists a weekly Pokémon session on its ga
+ ming schedule\, and the shop's league post welcomes beginners and veteran
+ s alike. The gaming page does not print an entry fee\, so ask when you ca
+ ll.\nPrice: not published by the venue\, so confirm before you go\nArea: 
+ Pensacola\nTimes: Fridays · 7:00 PM\nChecked against the venue's own pag
+ e on 2026-12-14\nhttps://coastaleventures.com/events/ev-tbs-pensacola-pok
+ emon-league.html
+LOCATION:TBS Comics Pensacola\, 6873 North 9th Ave\, Pensacola\, FL 32504
+URL:https://coastaleventures.com/events/ev-tbs-pensacola-pokemon-league.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_decades_by_request_gulf_club_1002-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T230000
+SUMMARY:🎵 The Decades by Request
+DESCRIPTION:DJ Matt mixes 80s\, 90s and 2000s hits with guests’ own requ
+ ests at The Gulf Club in Destin\, and dressing up is encouraged. It runs 
+ every Friday night through January 1 and is free to attend.\nPrice: Free\
+ nArea: Destin & Fort Walton\nTimes: Fridays · 8:00 PM to 11:00 PM\nCheck
+ ed against the venue's own page on 2026-12-14\nhttps://coastaleventures.c
+ om/events/ev-decades-by-request-gulf-club-1002.html
+LOCATION:The Gulf Club Restaurant and Sports Pub\, 960 US-98 Suite 112\, D
+ estin\, FL 32541
+URL:https://coastaleventures.com/events/ev-decades-by-request-gulf-club-10
+ 02.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_magic_commander_nights_and_command_1009-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000
+DTEND:20270101T210000
+SUMMARY:🎲 Magic Commander Nights and Commander Parties
+DESCRIPTION:Magic Commander Nights are free casual Magic: The Gathering Co
+ mmander play on Fridays from 3 to 9 PM at GameMasters Guild in Crestview.
+  Players use the Wizards Companion app\, and there are random promo drawi
+ ngs at the end of the night.\nPrice: Free\nTimes: Fridays · 3 PM-9 PM\nC
+ hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ es.com/events/ev-magic-commander-nights-and-command-1009.html
 LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
-URL:https://coastaleventures.com/events/ev-disney-lorcana-league-1010.html
+URL:https://coastaleventures.com/events/ev-magic-commander-nights-and-comm
+ and-1009.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_yu_gi_oh_weekly_casual_play_and_to_1004-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T130000
-DTEND:20261227T150000
-SUMMARY:🎲 Yu-Gi-Oh! Weekly Casual Play and Tournament
-DESCRIPTION:The Yu-Gi-Oh weekly tournament is an Advanced Constructed Yu-G
- i-Oh TCG event at GameMasters Guild in Crestview\, every Sunday at 1 PM. 
- Entry is $5 including tax. Every player gets an OTS pack\, and top placer
- s get more.\nPrice: from $5\nTimes: Sundays · 1 PM\nChecked against the 
- venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-yu
- -gi-oh-weekly-casual-play-and-to-1004.html
+UID:ev_riftbound_nexus_nights_and_radianc_1009-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T183000
+DTEND:20270101T203000
+SUMMARY:🎲 Riftbound Nexus Nights and Radiance Pre-Rift
+DESCRIPTION:Riftbound Nexus Nights are weekly Riftbound TCG tournaments at
+  GameMasters Guild in Crestview\, every Friday at 6:30 PM. Each is three 
+ rounds for $10\, with a Nexus Night pack plus a pack for every round you 
+ win. The weekly run is set to continue every Friday through December 18.\
+ nPrice: from $10\nTimes: Fridays · 6:30 PM\nChecked against the venue's 
+ own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-riftbound-
+ nexus-nights-and-radianc-1009.html
 LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
-URL:https://coastaleventures.com/events/ev-yu-gi-oh-weekly-casual-play-and
- -to-1004.html
+URL:https://coastaleventures.com/events/ev-riftbound-nexus-nights-and-radi
+ anc-1009.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_painting_with_a_twist_pensacola_pa_1003-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T110000
-DTEND:20261227T130000
+UID:ev_pensacola_beach_yoga_friday_and_we_1007-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T090000
+DTEND:20270101T110000
+SUMMARY:🏅 Pensacola Beach Yoga: Friday and Wednesday beach classes
+DESCRIPTION:Pensacola Beach Yoga runs drop-in yoga on the sand beside the 
+ Gulf Pier at 41 Fort Pickens Road in Pensacola Beach. Classes are Fridays
+  at 9 AM and Wednesdays at 6 PM\, and they cost $10 with no registration.
+  Bring a mat or towel.\nPrice: from $10\nArea: Pensacola Beach & Perdido\
+ nTimes: Fridays 9 AM and Wednesdays 6 PM\nChecked against the venue's own
+  page on 2026-12-08\nhttps://coastaleventures.com/events/ev-pensacola-bea
+ ch-yoga-friday-and-we-1007.html
+LOCATION:Pensacola Beach Yoga\, beside the Gulf Pier\, 41 Fort Pickens Roa
+ d\, Pensacola Beach\, FL
+URL:https://coastaleventures.com/events/ev-pensacola-beach-yoga-friday-and
+ -we-1007.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_painting_with_a_twist_pensacola_pa_1003-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T130000
 SUMMARY:🎨 Painting with a Twist Pensacola: paint-and-sip\, family paint
   days and date nights (weekly program)
 DESCRIPTION:Painting with a Twist Pensacola is an artist-led paint-and-sip
@@ -163,10 +355,1445 @@ URL:https://coastaleventures.com/events/ev-painting-with-a-twist-pensacola
  -pa-1003.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_painting_with_a_twist_fort_walton_1003-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T150000
-DTEND:20261227T170000
+UID:ev_tbs_comics_fort_walton_beach_weekl_1005-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T170000
+DTEND:20270101T190000
+SUMMARY:🎲 TBS Comics Fort Walton Beach weekly game nights (Yu-Gi-Oh\, D
+ &D\, Magic\, Lorcana\, One Piece and more)
+DESCRIPTION:TBS Comics Fort Walton Beach hosts weekly game nights at its s
+ hop on Mary Esther Blvd. Monday is Yu-Gi-Oh at 6 PM\, and Tuesday is D&D 
+ Adventurers League at 5 PM. Wednesday has casual Magic all day and Digimo
+ n at 6 PM\, and Friday has Magic Commander at 6 PM and Yu-Gi-Oh at 7 PM.\
+ nPrice: not published by the venue\, so confirm before you go\nArea: Dest
+ in & Fort Walton\nTimes: Game nights Monday\, Tuesday\, Wednesday and Fri
+ day · from 5 PM\nChecked against the venue's own page on 2026-12-14\nhtt
+ ps://coastaleventures.com/events/ev-tbs-comics-fort-walton-beach-weekl-10
+ 05.html
+LOCATION:TBS Comics Fort Walton Beach\, 550 Mary Esther Blvd\, Fort Walton
+  Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-tbs-comics-fort-walton-beach-we
+ ekl-1005.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mobile_museum_gateway_exhibition_0901-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T170000
+SUMMARY:🎨 Gateway: From Graffiti to Gallery at the Mobile Museum of Art
+DESCRIPTION:The Mobile Museum of Art traces how artists who started with g
+ raffiti in New York's subways moved into galleries\, with work by Basquia
+ t\, Haring\, Scharf\, KAWS and Banksy from the Masterworks Foundation col
+ lection. The show runs a full year\, Tuesday through Saturday. Mobile Cou
+ nty residents get in free on Thursdays.\nPrice: from $8\nArea: Mobile & B
+ aldwin County\nTimes: Tuesday to Saturday · 10:00 AM to 5:00 PM\, throug
+ h 9/1/2027\nChecked against the venue's own page on 2026-12-14\nhttps://c
+ oastaleventures.com/events/ev-mobile-museum-gateway-exhibition-0901.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Dr\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mobile-museum-gateway-exhibitio
+ n-0901.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mobile_museum_gateway_exhibition_0901-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T170000
+SUMMARY:🎨 Gateway: From Graffiti to Gallery at the Mobile Museum of Art
+DESCRIPTION:The Mobile Museum of Art traces how artists who started with g
+ raffiti in New York's subways moved into galleries\, with work by Basquia
+ t\, Haring\, Scharf\, KAWS and Banksy from the Masterworks Foundation col
+ lection. The show runs a full year\, Tuesday through Saturday. Mobile Cou
+ nty residents get in free on Thursdays.\nPrice: from $8\nArea: Mobile & B
+ aldwin County\nTimes: Tuesday to Saturday · 10:00 AM to 5:00 PM\, throug
+ h 9/1/2027\nChecked against the venue's own page on 2026-12-14\nhttps://c
+ oastaleventures.com/events/ev-mobile-museum-gateway-exhibition-0901.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Dr\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mobile-museum-gateway-exhibitio
+ n-0901.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_flora_bama_polar_bear_dip_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🐚 Flora-Bama Polar Bear Dip
+DESCRIPTION:Groups and families gather on the beach behind the Flora-Bama 
+ on New Year's Day and walk into the Gulf together at noon\, many in costu
+ me. Anyone who fully submerges gets a free draft beer and a New Year's lu
+ nch of ham\, black-eyed peas\, greens and cornbread. Wading in is optiona
+ l\, and the party inside continues with live music all day.\nPrice: Free\
+ nArea: Pensacola Beach & Perdido\nTimes: Friday 1/1 · noon plunge\nCheck
+ ed against the venue's own page on 2026-12-24\nhttps://coastaleventures.c
+ om/events/ev-flora-bama-polar-bear-dip-0101.html
+LOCATION:Flora-Bama Lounge\, 17401 Perdido Key Drive\, Pensacola\, FL 3250
+ 7
+URL:https://coastaleventures.com/events/ev-flora-bama-polar-bear-dip-0101.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_aminah_robinson_journeys_home_0109-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T170000
+SUMMARY:🎨 Aminah Robinson: Journeys Home at the Mobile Museum of Art
+DESCRIPTION:Aminah Robinson: Journeys Home is a special exhibition at the 
+ Mobile Museum of Art that draws on the artist's historical research\, fol
+ klore and personal narrative. The museum describes it as a visual memoir 
+ of her life and a tableau of the African American experience. It stays op
+ en through January 9\, 2027.\nPrice: from $8\nArea: Mobile & Baldwin Coun
+ ty\nTimes: Wednesday to Saturday · 10:00 AM to 5:00 PM · through 1/9\nC
+ hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ es.com/events/ev-mma-aminah-robinson-journeys-home-0109.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-aminah-robinson-journeys-ho
+ me-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_aminah_robinson_journeys_home_0109-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T170000
+SUMMARY:🎨 Aminah Robinson: Journeys Home at the Mobile Museum of Art
+DESCRIPTION:Aminah Robinson: Journeys Home is a special exhibition at the 
+ Mobile Museum of Art that draws on the artist's historical research\, fol
+ klore and personal narrative. The museum describes it as a visual memoir 
+ of her life and a tableau of the African American experience. It stays op
+ en through January 9\, 2027.\nPrice: from $8\nArea: Mobile & Baldwin Coun
+ ty\nTimes: Wednesday to Saturday · 10:00 AM to 5:00 PM · through 1/9\nC
+ hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ es.com/events/ev-mma-aminah-robinson-journeys-home-0109.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-aminah-robinson-journeys-ho
+ me-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_timeless_hats_0130-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T170000
+SUMMARY:🎨 Timeless Hats by Susie Mae Pugh-Williams at the Mobile Museum
+  of Art
+DESCRIPTION:Timeless Hats is a special exhibition of more than two dozen h
+ ats at the Mobile Museum of Art. Some were made by Mrs. Williams\, and ot
+ hers are hats she admired and drew inspiration from for her own creations
+ . It stays open through January 30\, 2027.\nPrice: from $8\nArea: Mobile 
+ & Baldwin County\nTimes: Tuesday to Saturday · 10:00 AM to 5:00 PM · th
+ rough 1/30\nChecked against the venue's own page on 2026-10-28\nhttps://c
+ oastaleventures.com/events/ev-mma-timeless-hats-0130.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-timeless-hats-0130.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_timeless_hats_0130-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T170000
+SUMMARY:🎨 Timeless Hats by Susie Mae Pugh-Williams at the Mobile Museum
+  of Art
+DESCRIPTION:Timeless Hats is a special exhibition of more than two dozen h
+ ats at the Mobile Museum of Art. Some were made by Mrs. Williams\, and ot
+ hers are hats she admired and drew inspiration from for her own creations
+ . It stays open through January 30\, 2027.\nPrice: from $8\nArea: Mobile 
+ & Baldwin County\nTimes: Tuesday to Saturday · 10:00 AM to 5:00 PM · th
+ rough 1/30\nChecked against the venue's own page on 2026-10-28\nhttps://c
+ oastaleventures.com/events/ev-mma-timeless-hats-0130.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-timeless-hats-0130.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_handle_with_care_0327-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T170000
+SUMMARY:🎨 Handle with Care at the Mobile Museum of Art
+DESCRIPTION:Handle with Care is an interactive special exhibition at the M
+ obile Museum of Art. Artists Calder Kamin of Austin and Jacob Reptile of 
+ New Orleans turn trash into soft\, complex sculptures that visitors move 
+ through as an environment. It stays open through March 27\, 2027.\nPrice:
+  from $8\nArea: Mobile & Baldwin County\nTimes: Tuesday to Saturday · 10
+ :00 AM to 5:00 PM · through 3/27\nChecked against the venue's own page o
+ n 2026-10-28\nhttps://coastaleventures.com/events/ev-mma-handle-with-care
+ -0327.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-handle-with-care-0327.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_handle_with_care_0327-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T170000
+SUMMARY:🎨 Handle with Care at the Mobile Museum of Art
+DESCRIPTION:Handle with Care is an interactive special exhibition at the M
+ obile Museum of Art. Artists Calder Kamin of Austin and Jacob Reptile of 
+ New Orleans turn trash into soft\, complex sculptures that visitors move 
+ through as an environment. It stays open through March 27\, 2027.\nPrice:
+  from $8\nArea: Mobile & Baldwin County\nTimes: Tuesday to Saturday · 10
+ :00 AM to 5:00 PM · through 3/27\nChecked against the venue's own page o
+ n 2026-10-28\nhttps://coastaleventures.com/events/ev-mma-handle-with-care
+ -0327.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-handle-with-care-0327.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_polar_bear_plunge_pensacola_beach_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T140000
+DTEND:20270101T160000
+SUMMARY:🐚 Polar Bear Plunge at Pensacola Beach
+DESCRIPTION:Pensacola Beach starts the New Year with a plunge into the San
+ ta Rosa Sound at 2 PM on January 1. The Santa Rosa Island Authority calen
+ dar invites visitors to brave the cold and take a dip. The page prints no
+  entry fee and no meeting spot.\nPrice: not published by the venue\, so c
+ onfirm before you go\nArea: Pensacola Beach & Perdido\nTimes: Friday 1/1 
+ · 2:00 PM\nChecked against the venue's own page on 2026-12-24\nhttps://c
+ oastaleventures.com/events/ev-polar-bear-plunge-pensacola-beach-0101.html
+LOCATION:The Sound\, Pensacola Beach\, 21 Via de Luna\, Pensacola Beach\, 
+ FL 32561
+URL:https://coastaleventures.com/events/ev-polar-bear-plunge-pensacola-bea
+ ch-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_history_museum_mobile_gilded_age_1009-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270607
+SUMMARY:📜 Mobile in the Gilded Age exhibition at the History Museum of 
+ Mobile
+DESCRIPTION:The History Museum of Mobile opened Mobile in the Gilded Age o
+ n October 9\, 2026\, and the exhibition stays up through June 6\, 2027. G
+ owns\, inventions and everyday objects show how railroads\, new technolog
+ y and department stores changed life in Mobile in the late 1800s and earl
+ y 1900s. The exhibition also covers the unequal opportunities and segrega
+ tion of the period.\nPrice: from $8\nArea: Mobile & Baldwin County\nTimes
+ : Monday to Saturday 9:00 AM to 5:00 PM · Sunday 1:00 PM to 5:00 PM · t
+ hrough 6/6/2027\nChecked against the venue's own page on 2026-10-28\nhttp
+ s://coastaleventures.com/events/ev-history-museum-mobile-gilded-age-1009.
+ html
+LOCATION:History Museum of Mobile\, 111 S Royal St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-history-museum-mobile-gilded-ag
+ e-1009.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_wharf_ice_rink_1113-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270119
+SUMMARY:🎉 Ice skating rink presented by Pepsi at The Wharf
+DESCRIPTION:The Wharf in Orange Beach opens a real ice rink for the holida
+ y season on November 13 and keeps it open through January 18. Skates are 
+ provided\, beginners are welcome\, and a DJ plays Friday and Saturday nig
+ hts from 7:00 PM to 10:00 PM.\nPrice: from $16\nArea: Orange Beach & Gulf
+  Shores\nTimes: Daily from 11/13 · hours vary by day\nChecked against th
+ e venue's own page on 2026-11-04\nhttps://coastaleventures.com/events/ev-
+ wharf-ice-rink-1113.html
+LOCATION:The Wharf\, 23101 Canal Road\, Orange Beach\, AL 36561
+URL:https://coastaleventures.com/events/ev-wharf-ice-rink-1113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gulf_shores_tinsel_trail_1130-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:🎄 Christmas Tree Tinsel Trail at Sims Park
+DESCRIPTION:The Gulf Shores Junior City Council debuts a trail of sponsore
+ d\, decorated Christmas trees at Sims Park. The trees are 8 feet tall and
+  each carries its sponsor's sign. The trail opens Monday November 30 and 
+ stays up through January 3. Sponsorship money supports the Angel Tree Pro
+ gram through the Christian Service Center.\nPrice: not published by the v
+ enue\, so confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes:
+  Monday 11/30 through Sunday 1/3\nChecked against the venue's own page on
+  2026-12-14\nhttps://coastaleventures.com/events/ev-gulf-shores-tinsel-tr
+ ail-1130.html
+LOCATION:Sims Park\, 2008 W 3rd St\, Gulf Shores\, AL 36542
+URL:https://coastaleventures.com/events/ev-gulf-shores-tinsel-trail-1130.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_henderson_christmas_village_1203-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T160000
+DTEND:20270101T200000
+SUMMARY:🎄 Christmas Village and Tinseltown Train at Henderson Beach Res
+ ort
+DESCRIPTION:Henderson Beach Resort turns its grounds into a Christmas vill
+ age. The Piazza has six life-size cottages\, a 100-foot tunnel of lights 
+ and the free Tinseltown Train. Santa Claus takes complimentary photos on 
+ Fridays and Saturdays. The village opens Thursday through Sunday from 4:0
+ 0 PM to 8:00 PM.\nPrice: not published by the venue\, so confirm before y
+ ou go\nArea: Destin & Fort Walton\nTimes: Thursday through Sunday evening
+ s\, 12/3 to 1/1 · 4:00 PM to 8:00 PM\nChecked against the venue's own pa
+ ge on 2026-12-02\nhttps://coastaleventures.com/events/ev-henderson-christ
+ mas-village-1203.html
+LOCATION:Henderson Beach Resort\, 200 Henderson Resort Way\, Destin\, FL 3
+ 2541
+URL:https://coastaleventures.com/events/ev-henderson-christmas-village-120
+ 3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gsp_first_day_hike_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T080000
+DTEND:20270101T093000
+SUMMARY:🌿 First Day Hike 2027: beach stroll at Gulf State Park
+DESCRIPTION:Gulf State Park's First Day Hike for 2027 is a free New Year's
+  Day beach stroll on Friday\, January 1\, from 8:00 AM to 9:30 AM. It sta
+ rts at the Beach Pavilion.\nPrice: Free\nArea: Orange Beach & Gulf Shores
+ \nTimes: Friday 1/1 · 8:00 AM to 9:30 AM\nChecked against the venue's ow
+ n page on 2026-12-24\nhttps://coastaleventures.com/events/ev-gsp-first-da
+ y-hike-0101.html
+LOCATION:Gulf State Park\, 22250 East Beach Blvd\, Gulf Shores\, AL 36542
+URL:https://coastaleventures.com/events/ev-gsp-first-day-hike-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grand_holiday_stroll_1128-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T170000
+DTEND:20270101T200000
+SUMMARY:🧸 Grand Holiday Stroll at the Grand Hotel
+DESCRIPTION:The Grand Hotel's fourth Holiday Stroll winds past Santa's Wor
+ kshops\, Santa's Sleigh\, a giant snow globe\, the Bent Oak in oversized 
+ ornaments and the Grand Live Oak lit with 30\,000 lights. The main buildi
+ ng has a gingerbread display and pastries in the local market. Each ticke
+ t includes a coupon for 15 percent off food in the resort's restaurants.\
+ nPrice: from $25\nArea: Orange Beach & Gulf Shores\nTimes: Select nights 
+ Nov 28 to Jan 1 · 5:00 PM to 8:00 PM\nChecked against the venue's own pa
+ ge on 2026-12-14\nhttps://coastaleventures.com/events/ev-grand-holiday-st
+ roll-1128.html
+LOCATION:Grand Hotel Golf Resort & Spa\, One Grand Boulevard\, Point Clear
+ \, AL 36564
+URL:https://coastaleventures.com/events/ev-grand-holiday-stroll-1128.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_navarre_pirate_plunge_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T120000
+DTEND:20270101T140000
+SUMMARY:🐚 9th Annual Pirate Plunge at Navarre Beach
+DESCRIPTION:Pirates on the Panhandle\, a Florida nonprofit\, runs its 9th 
+ Annual Pirate Plunge into the Gulf at noon on New Year's Day. Local offic
+ ials are invited to take the plunge with everyone else. An after-plunge P
+ irate Party follows until 3 PM with the Rowdies Rock Band\, food and drin
+ k for wristband holders\, and a 50/50 raffle. Proceeds support Shadows of
+  Strength.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Friday 1/1 
+ · 12 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coa
+ staleventures.com/events/ev-navarre-pirate-plunge-0101.html
+LOCATION:Navarre Beach\, first pavilions on the Gulf side east of the caus
+ eway\, 8649 Gulf Blvd\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-navarre-pirate-plunge-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_juanas_penguin_plunge_n_paddle_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T090000
+DTEND:20270101T110000
+SUMMARY:🚗 18th Annual Penguin Plunge'n Paddle at Juana's
+DESCRIPTION:Juana's hosts the 18th Annual Penguin Plunge'n Paddle on New Y
+ ear's Day from 9 AM to 4 PM. Participants dash from the beach into Santa 
+ Rosa Sound\, take a stand-up paddle lap\, or cheer from the sand. The day
+  supports the Gulf Coast Kiln Walk Society and its ceramic arts education
+  work. Raffle tickets run 5 for $20 in advance or 4 for $20 on the day.\n
+ Price: from $36.22\nArea: Gulf Breeze & Navarre\nTimes: Friday 1/1 · 9 A
+ M\nChecked against the venue's own page on 2026-12-09\nhttps://coastaleve
+ ntures.com/events/ev-juanas-penguin-plunge-n-paddle-0101.html
+LOCATION:Juana's Pagodas & Sailors' Grill\, 1451 Navarre Beach Causeway\, 
+ Navarre Beach\, FL 32566
+URL:https://coastaleventures.com/events/ev-juanas-penguin-plunge-n-paddle-
+ 0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_pensacola_golden_winter_fir_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000
+DTEND:20270101T170000
+SUMMARY:🎓 Golden Winter Fir at Painting with a Twist Pensacola
+DESCRIPTION:Golden Winter Fir is a painting class on Friday\, January 1 fr
+ om 3:00 PM to 5:00 PM at Painting with a Twist Pensacola. An artist guide
+ s the class step by step\, and no painting experience is needed. The clas
+ s page welcomes ages 12 and up. Outside food and non-alcoholic drinks are
+  welcome\, and the studio bar sells beer and wine to guests 21 and over.\
+ nPrice: from $37\nArea: Pensacola\nTimes: Friday 1/1 · 3:00 PM to 5:00 P
+ M\nChecked against the venue's own page on 2026-12-23\nhttps://coastaleve
+ ntures.com/events/ev-twist-pensacola-golden-winter-fir-0101.html
+LOCATION:Painting with a Twist Pensacola\, 4771 Bayou Blvd Suite C11\, Pen
+ sacola\, FL 32503
+URL:https://coastaleventures.com/events/ev-twist-pensacola-golden-winter-f
+ ir-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mbg_festive_nights_1203-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:🎄 Festive Nights at Mobile Botanical Gardens
+DESCRIPTION:Mobile Botanical Gardens turns its grounds into a holiday ligh
+ t show for 12 special nights. Visitors walk the lit gardens\, hear live m
+ usic\, take a picture with Santa and roast marshmallows around an open fi
+ re for s'mores. The nights are Thursday to Saturday from 12/3 to 12/19\, 
+ plus Saturday 12/26\, from 5:00 PM to 8:00 PM.\nPrice: from $6\nArea: Mob
+ ile & Baldwin County\nTimes: Thu to Sat 12/3 to 12/19\, plus Sat 12/26 an
+ d Sat 1/2 · 5:00 PM to 8:00 PM\nChecked against the venue's own page on 
+ 2026-12-18\nhttps://coastaleventures.com/events/ev-mbg-festive-nights-120
+ 3.html
+LOCATION:Mobile Botanical Gardens\, 5151 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mbg-festive-nights-1203.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_loxley_food_truck_fridays_1204-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T170000
+DTEND:20270101T200000
+SUMMARY:👪 Food Truck Fridays at Loxley Municipal Park
+DESCRIPTION:The City of Loxley hosts Food Truck Fridays at Municipal Park 
+ every Friday evening. The park sits near Highway 59 across from the Dobbi
+ ns Model Home. The city suggests grabbing dinner there and taking it home
+ .\nPrice: not published by the venue\, so confirm before you go\nTimes: F
+ ridays · 5:00 PM to 8:00 PM\nChecked against the venue's own page on 202
+ 6-12-14\nhttps://coastaleventures.com/events/ev-loxley-food-truck-fridays
+ -1204.html
+LOCATION:Loxley Municipal Park\, N Hickory St\, Loxley\, AL 36551
+URL:https://coastaleventures.com/events/ev-loxley-food-truck-fridays-1204.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_arctic_galaxy_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T183000
+DTEND:20270101T203000
+SUMMARY:🎓 Arctic Galaxy painting class at Painting with a Twist Fort Wa
+ lton Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Arctic Galaxy\
+ , a two hour guided painting class\, on Friday 1/1 from 6:30 PM to 8:30 P
+ M. A studio artist leads the whole room through the painting step by step
+ \, and no experience is needed. Painters must be 16 or older. Guests brin
+ g their own drinks and snacks\, and the studio supplies cups and bottle o
+ peners. A DIY scented candle upgrade costs $20 a seat\, and candle makers
+  arrive 30 minutes early.\nPrice: from $37\nArea: Destin & Fort Walton\nT
+ imes: Friday 1/1 · 6:30 PM to 8:30 PM\nChecked against the venue's own p
+ age on 2026-12-14\nhttps://coastaleventures.com/events/ev-twist-fwb-arcti
+ c-galaxy-0101.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-arctic-galaxy-0101.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_crescent_50_first_jokes_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000
+DTEND:20270101T210000
+SUMMARY:🎨 50 First Jokes comedy night at the Crescent Theater
+DESCRIPTION:Fifty comics each get one joke they have never performed befor
+ e\, hosted by Zeke Buckhaults\, to start the new year. Tickets are $5 onl
+ ine. The theater admits guests 18 or older\, or under 18 with a parent or
+  guardian.\nPrice: from $5\nArea: Mobile & Baldwin County\nTimes: Friday 
+ 1/1 · 7:00 PM (doors 6:00 PM)\nChecked against the venue's own page on 2
+ 026-12-14\nhttps://coastaleventures.com/events/ev-crescent-50-first-jokes
+ -0101.html
+LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-crescent-50-first-jokes-0101.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_juanas_new_years_eve_1231-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T203000
+DTEND:20270102T003000
+SUMMARY:🥳 New Year's Eve party at Juana's Pagodas on Navarre Beach
+DESCRIPTION:Juana's Pagodas & Sailors' Grill on Navarre Beach runs a New Y
+ ear's Eve party from 8:30 PM to 12:30 AM. The listing mentions five open 
+ bars\, live music in the Pagoda with Vinyl Revival and a DJ in the Club. 
+ The listing text on the special events page is cut off\, so the price and
+  the rest of the lineup are not confirmed.\nPrice: not published by the v
+ enue\, so confirm before you go\nArea: Gulf Breeze & Navarre\nTimes: Thur
+ sday 12/31 · 8:30 PM to 12:30 AM\nChecked against the venue's own page o
+ n 2026-12-09\nhttps://coastaleventures.com/events/ev-juanas-new-years-eve
+ -1231.html
+LOCATION:Juana's Pagodas & Sailors' Grill\, 1451 Navarre Beach Causeway\, 
+ Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-juanas-new-years-eve-1231.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_baytowne_on_ice_1101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270208
+SUMMARY:🧸 Baytowne On Ice: seasonal ice skating
+DESCRIPTION:Baytowne On Ice is the village's outdoor winter rink\, open th
+ rough Sunday\, February 7. A 90-minute skate is $15 and skate rental is $
+ 3. Skaters must be at least 3 and fit the available skates\, and children
+  under 6 need a parent or adult family member with them. A waiver filled 
+ out online skips the wait.\nPrice: from $3\nArea: Destin & Fort Walton\nT
+ imes: Daily through 2/7 · hours vary\, see the rink calendar\nChecked ag
+ ainst the venue's own page on 2026-12-14\nhttps://coastaleventures.com/ev
+ ents/ev-baytowne-on-ice-1101.html
+LOCATION:The Village of Baytowne Wharf\, 9300 Emerald Coast Pkwy W\, Miram
+ ar Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-baytowne-on-ice-1101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_beach_house_polar_plunge_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T133000
+SUMMARY:🐚 Polar Plunge 2027 at The Beach House
+DESCRIPTION:A first-time New Year's Day plunge at The Beach House at Sande
+ stin. Run into the waves\, then warm up at fire pits with hot cocoa. Soup
+ s\, French dip sandwiches and $10 Bloody Marys are served through the aft
+ ernoon. The page says the plunge is free and open to everyone.\nPrice: Fr
+ ee\nArea: Destin & Fort Walton\nTimes: Friday 1/1 · 11:00 AM to 1:30 PM\
+ nChecked against the venue's own page on 2026-12-14\nhttps://coastalevent
+ ures.com/events/ev-beach-house-polar-plunge-0101.html
+LOCATION:The Beach House Restaurant\, 9300 Emerald Coast Pkwy W\, Miramar 
+ Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-beach-house-polar-plunge-0101.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_eglin_yacht_club_family_night_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000
+DTEND:20270101T200000
+SUMMARY:👪 Family Night cookout at the Yacht Club\, Eglin AFB
+DESCRIPTION:Base access: the Yacht Club's first Friday family cookout\, wi
+ th freshly grilled burgers\, hot dogs and all the fixings for $7 per pers
+ on. Kids under 5 eat free. Reservations are required. The page does not s
+ ay who beyond the club's members and boating and diving fans may come\, s
+ o confirm when you reserve.\nPrice: from $7\nArea: Destin & Fort Walton\n
+ Times: Friday 1/1 · 6:00 PM\nChecked against the venue's own page on 202
+ 6-12-18\nhttps://coastaleventures.com/events/ev-eglin-yacht-club-family-n
+ ight-0101.html
+LOCATION:Yacht Club\, Building 2816\, Eglin AFB\, Building 2816\, Eglin AF
+ B\, FL 32542
+URL:https://coastaleventures.com/events/ev-eglin-yacht-club-family-night-0
+ 101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pelican_plunge_okaloosa_island_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T130000
+SUMMARY:🐚 2027 Pelican Plunge at The Boardwalk
+DESCRIPTION:The Boardwalk and The Emerald Coast Foundation hold their 11th
+  Annual Pelican Plunge into the Gulf on New Year's Day. Registration open
+ s at 9 AM\, the costume contest is at 10:30 AM and the plunge is at 11 AM
+ . Tickets are $27 in advance and $35 the day of\, and all proceeds suppor
+ t the foundation's children.\nPrice: from $27\nArea: Destin & Fort Walton
+ \nTimes: Friday 1/1 · plunge at 11:00 AM\nChecked against the venue's ow
+ n page on 2026-12-21\nhttps://coastaleventures.com/events/ev-pelican-plun
+ ge-okaloosa-island-0101.html
+LOCATION:The Boardwalk\, Okaloosa Island (Rockin' Tacos)\, 1450 Miracle St
+ rip Parkway SE\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-pelican-plunge-okaloosa-island-
+ 0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tropic_falls_christmas_break_1226-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T180000
+SUMMARY:🧸 Tropic Falls open over the school holiday break at OWA
+DESCRIPTION:Tropic Falls\, OWA's indoor water park under a convertible roo
+ f\, is open through the school holiday break\, closed December 24 and 25.
+  OWA's calendar lists 10 AM to 6 PM on Saturday Dec 26\, Sunday Dec 27\, 
+ each weekday Dec 28 to Jan 1\, and Saturday and Sunday Jan 2 and 3.\nPric
+ e: not published by the venue\, so confirm before you go\nArea: Orange Be
+ ach & Gulf Shores\nTimes: Dec 26 to Jan 3 · 10:00 AM to 6:00 PM\nChecked
+  against the venue's own page on 2026-12-21\nhttps://coastaleventures.com
+ /events/ev-tropic-falls-christmas-break-1226.html
+LOCATION:Tropic Falls at OWA\, 1501 S OWA Blvd\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-tropic-falls-christmas-break-12
+ 26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tropic_falls_christmas_break_1226-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T180000
+SUMMARY:🧸 Tropic Falls open over the school holiday break at OWA
+DESCRIPTION:Tropic Falls\, OWA's indoor water park under a convertible roo
+ f\, is open through the school holiday break\, closed December 24 and 25.
+  OWA's calendar lists 10 AM to 6 PM on Saturday Dec 26\, Sunday Dec 27\, 
+ each weekday Dec 28 to Jan 1\, and Saturday and Sunday Jan 2 and 3.\nPric
+ e: not published by the venue\, so confirm before you go\nArea: Orange Be
+ ach & Gulf Shores\nTimes: Dec 26 to Jan 3 · 10:00 AM to 6:00 PM\nChecked
+  against the venue's own page on 2026-12-21\nhttps://coastaleventures.com
+ /events/ev-tropic-falls-christmas-break-1226.html
+LOCATION:Tropic Falls at OWA\, 1501 S OWA Blvd\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-tropic-falls-christmas-break-12
+ 26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tropic_falls_christmas_break_1226-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T100000
+DTEND:20270103T180000
+SUMMARY:🧸 Tropic Falls open over the school holiday break at OWA
+DESCRIPTION:Tropic Falls\, OWA's indoor water park under a convertible roo
+ f\, is open through the school holiday break\, closed December 24 and 25.
+  OWA's calendar lists 10 AM to 6 PM on Saturday Dec 26\, Sunday Dec 27\, 
+ each weekday Dec 28 to Jan 1\, and Saturday and Sunday Jan 2 and 3.\nPric
+ e: not published by the venue\, so confirm before you go\nArea: Orange Be
+ ach & Gulf Shores\nTimes: Dec 26 to Jan 3 · 10:00 AM to 6:00 PM\nChecked
+  against the venue's own page on 2026-12-21\nhttps://coastaleventures.com
+ /events/ev-tropic-falls-christmas-break-1226.html
+LOCATION:Tropic Falls at OWA\, 1501 S OWA Blvd\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-tropic-falls-christmas-break-12
+ 26.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gulf_shores_polar_bear_dip_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T100000
+DTEND:20270101T120000
+SUMMARY:🐚 Gulf Shores Polar Bear Dip
+DESCRIPTION:Gulf Shores starts 2027 with a free Polar Bear Dip into the Gu
+ lf at noon on New Year's Day\, Friday\, January 1\, on the public beach b
+ y The Hangout. The Kiwanis Club hosts it\, and doors open at 10:00 AM.\nP
+ rice: Free\nArea: Orange Beach & Gulf Shores\nTimes: Friday 1/1 · doors 
+ 10:00 AM\, plunge at noon\nChecked against the venue's own page on 2026-1
+ 2-24\nhttps://coastaleventures.com/events/ev-gulf-shores-polar-bear-dip-0
+ 101.html
+LOCATION:The Hangout beach\, 101 E. Beach Blvd\, Gulf Shores\, AL 36542
+URL:https://coastaleventures.com/events/ev-gulf-shores-polar-bear-dip-0101
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_navarre_beach_pier_plunge_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🐚 Navarre Beach Pier Plunge
+DESCRIPTION:Windjammers hosts a free New Year's Day plunge into the Gulf a
+ t noon on Friday\, January 1\, on the beach beside the Navarre Beach Fish
+ ing Pier. Event shirts are sold to help the Navarre Beach Marine Science 
+ Station. Six Piece Suits plays live music\, and the pier calendar lists 1
+ 2 PM to 4:30 PM.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Friday
+  1/1 · noon plunge\nChecked against the venue's own page on 2026-12-24\n
+ https://coastaleventures.com/events/ev-navarre-beach-pier-plunge-0101.htm
+ l
+LOCATION:Windjammers on the Pier\, 8579 Gulf Blvd\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-navarre-beach-pier-plunge-0101.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_carriage_di_new_year_wine_tasting_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000
+DTEND:20270101T210000
+SUMMARY:🛒 New Year\, New Wines tasting at The Carriage on Dauphin Islan
+ d
+DESCRIPTION:The Carriage starts the year with a tasting of three wines: a 
+ sparkling rose from Illahe Vineyards in Oregon\, an Italian Vernaccia and
+  a French Chinon Cabernet Franc. Space is strictly limited and the shop a
+ sks you to reserve a glass.\nPrice: not published by the venue\, so confi
+ rm before you go\nTimes: Friday 1/1 · 7:00 PM\nChecked against the venue
+ 's own page on 2026-12-24\nhttps://coastaleventures.com/events/ev-carriag
+ e-di-new-year-wine-tasting-0101.html
+LOCATION:The Carriage Wine & Market\, 1522 Bienville Blvd\, Dauphin Island
+ \, AL 36528
+URL:https://coastaleventures.com/events/ev-carriage-di-new-year-wine-tasti
+ ng-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_agcmh_friday_saturday_dance_party_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T170000
+DTEND:20270101T190000
+SUMMARY:🎵 Friday and Saturday dance party at the Big Red Barn
+DESCRIPTION:The Big Red Barn in Foley holds a dance party each Friday and 
+ Saturday with The Favorites band and a spacious dance floor. Doors open a
+ t 5 PM and the music starts at 7 PM. The hall calls itself family friendl
+ y\, and a private or special event can take the place of a dance night.\n
+ Price: not published by the venue\, so confirm before you go\nArea: Orang
+ e Beach & Gulf Shores\nTimes: Fridays and Saturdays from 1/1 · doors 5:0
+ 0 PM · music 7:00 PM\nChecked against the venue's own page on 2026-12-24
+ \nhttps://coastaleventures.com/events/ev-agcmh-friday-saturday-dance-part
+ y-0101.html
+LOCATION:Alabama Gulf Coast Music Hall (the Big Red Barn)\, 12615-A Foley 
+ Beach Express\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-agcmh-friday-saturday-dance-par
+ ty-0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_aj_bayou_new_years_jazz_brunch_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T150000
+SUMMARY:🎵 New Year's Day jazz brunch at AJ's on the Bayou
+DESCRIPTION:AJ's on the Bayou serves a jazz brunch on New Year's Day from 
+ 11 AM to 3 PM with live music by Jones & Company and bottomless mimosas. 
+ The restaurant invites families and friends.\nPrice: not published by the
+  venue\, so confirm before you go\nArea: Destin & Fort Walton\nTimes: Fri
+ day 1/1 · 11:00 AM to 3:00 PM\nChecked against the venue's own page on 2
+ 026-12-24\nhttps://coastaleventures.com/events/ev-aj-bayou-new-years-jazz
+ -brunch-0101.html
+LOCATION:AJ's on the Bayou\, 200 Eglin Pkwy NE\, Fort Walton Beach\, FL 32
+ 547
+URL:https://coastaleventures.com/events/ev-aj-bayou-new-years-jazz-brunch-
+ 0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grand_blvd_nye_carriage_1231-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000
+DTEND:20270101T180000
+SUMMARY:🥳 Horse and Carriage Rides at Grand Boulevard\, New Year's Eve 
+ and Day
+DESCRIPTION:Classic horse and carriage rides run along Grand Boulevard on 
+ New Year's Eve and New Year's Day. Carriages arrive at 3 PM and finish at
+  6 PM at Grand Park.\nPrice: not published by the venue\, so confirm befo
+ re you go\nArea: Destin & Fort Walton\nTimes: Thu 12/31 and Fri 1/1 · 3:
+ 00 PM to 6:00 PM\nChecked against the venue's own page on 2026-12-24\nhtt
+ ps://coastaleventures.com/events/ev-grand-blvd-nye-carriage-1231.html
+LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 585 Grand Boulevard\,
+  Miramar Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-grand-blvd-nye-carriage-1231.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tune_in_to_troon_lightshow_1205-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000
+DTEND:20270101T213000
+SUMMARY:🎄 Tune In To Troon Christmas Lightshow
+DESCRIPTION:A free home light show in Bluewater Bay\, with lights that dan
+ ce to classic Christmas songs and modern mixes. The 30 minute show runs n
+ ightly from 6 PM to 9:30 PM\, and the last one starts at 9 PM. Watch from
+  your car on 101.3 FM or stand roadside by the candy canes.\nPrice: Free\
+ nArea: Destin & Fort Walton\nTimes: Nightly Dec 5 to Jan 6 · 6:00 PM to 
+ 9:30 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coas
+ taleventures.com/events/ev-tune-in-to-troon-lightshow-1205.html
+LOCATION:1074 Troon Drive East\, Bluewater Bay\, 1074 Troon Dr E\, Nicevil
+ le\, FL 32578
+URL:https://coastaleventures.com/events/ev-tune-in-to-troon-lightshow-1205
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tune_in_to_troon_lightshow_1205-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T180000
+DTEND:20270102T213000
+SUMMARY:🎄 Tune In To Troon Christmas Lightshow
+DESCRIPTION:A free home light show in Bluewater Bay\, with lights that dan
+ ce to classic Christmas songs and modern mixes. The 30 minute show runs n
+ ightly from 6 PM to 9:30 PM\, and the last one starts at 9 PM. Watch from
+  your car on 101.3 FM or stand roadside by the candy canes.\nPrice: Free\
+ nArea: Destin & Fort Walton\nTimes: Nightly Dec 5 to Jan 6 · 6:00 PM to 
+ 9:30 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coas
+ taleventures.com/events/ev-tune-in-to-troon-lightshow-1205.html
+LOCATION:1074 Troon Drive East\, Bluewater Bay\, 1074 Troon Dr E\, Nicevil
+ le\, FL 32578
+URL:https://coastaleventures.com/events/ev-tune-in-to-troon-lightshow-1205
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tune_in_to_troon_lightshow_1205-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T180000
+DTEND:20270103T213000
+SUMMARY:🎄 Tune In To Troon Christmas Lightshow
+DESCRIPTION:A free home light show in Bluewater Bay\, with lights that dan
+ ce to classic Christmas songs and modern mixes. The 30 minute show runs n
+ ightly from 6 PM to 9:30 PM\, and the last one starts at 9 PM. Watch from
+  your car on 101.3 FM or stand roadside by the candy canes.\nPrice: Free\
+ nArea: Destin & Fort Walton\nTimes: Nightly Dec 5 to Jan 6 · 6:00 PM to 
+ 9:30 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coas
+ taleventures.com/events/ev-tune-in-to-troon-lightshow-1205.html
+LOCATION:1074 Troon Drive East\, Bluewater Bay\, 1074 Troon Dr E\, Nicevil
+ le\, FL 32578
+URL:https://coastaleventures.com/events/ev-tune-in-to-troon-lightshow-1205
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_saenger_mobile_moneybagg_yo_nocap_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T200000
+DTEND:20270102T220000
+SUMMARY:🎵 Moneybagg Yo with NoCap at the Mobile Saenger
+DESCRIPTION:Moneybagg Yo plays the Saenger Theatre in downtown Mobile on S
+ aturday\, January 2\, with Mobile's own NoCap. The theatre bills it as a 
+ night of Southern hip-hop. Tickets are sold through Ticketmaster and the 
+ box office\, and the page does not print a price or an age rule. This is 
+ a second Moneybagg Yo date at the Saenger\, after the November 28 show.\n
+ Price: not published by the venue\, so confirm before you go\nArea: Mobil
+ e & Baldwin County\nTimes: Saturday 1/2 · 8:00 PM\, doors 7:00 PM\nCheck
+ ed against the venue's own page on 2026-12-14\nhttps://coastaleventures.c
+ om/events/ev-saenger-mobile-moneybagg-yo-nocap-0102.html
+LOCATION:Saenger Theatre\, Mobile\, 6 S Joachim St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-saenger-mobile-moneybagg-yo-noc
+ ap-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_qigong_for_beginners_0912-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T103000
+DTEND:20270102T113000
+SUMMARY:💪 Qigong for Beginners
+DESCRIPTION:An adults-only beginner Qigong class at the Moorer/Spring Hill
+  Branch Library combines gentle repetitive movement\, breathing and focus
+ ed meditation. It meets every other Saturday morning\, and registration i
+ s required through the branch.\nPrice: not published by the venue\, so co
+ nfirm before you go\nArea: Mobile & Baldwin County\nTimes: Saturdays · 1
+ 0:30 AM to 11:30 AM\nChecked against the venue's own page on 2026-12-14\n
+ https://coastaleventures.com/events/ev-qigong-for-beginners-0912.html
+LOCATION:Monte L. Moorer/Spring Hill Branch Library\, 4 S McGregor Ave\, M
+ obile\, AL 36608
+URL:https://coastaleventures.com/events/ev-qigong-for-beginners-0912.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_moorer_0905-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T140000
+DTEND:20270102T160000
+SUMMARY:🧸 Chess Club for Everyone at Moorer
+DESCRIPTION:The Monte L. Moorer/Spring Hill Branch Library runs a chess cl
+ ub open to beginners and experienced players alike. The library says the 
+ program suits ages 6 and up\, including teens\, and it emphasizes concent
+ ration and problem solving over competition. Saturday sessions at 2 PM re
+ peat weekly.\nPrice: not published by the venue\, so confirm before you g
+ o\nArea: Mobile & Baldwin County\nTimes: Saturdays · 2:00 PM to 4:00 PM\
+ nChecked against the venue's own page on 2026-12-14\nhttps://coastalevent
+ ures.com/events/ev-chess-club-for-everyone-at-moorer-0905.html
+LOCATION:Monte L. Moorer/Spring Hill Branch Library\, 4 S McGregor Ave\, M
+ obile\, AL 36608
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-moor
+ er-0905.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_live_music_at_the_lobby_bar_friday_saturday_-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T193000
+DTEND:20270102T233000
+SUMMARY:🎵 Live Music at The Lobby Bar: Friday/Saturday Series
+DESCRIPTION:The Lobby Bar at Hotel Effie hosts live music every Friday and
+  Saturday from 7:30 to 11:30 PM\, with a rotating lineup of performers. A
+  Thursday show sometimes runs too\, but the published times conflict\, so
+  it isn't listed here.\nPrice: not published by the venue\, so confirm be
+ fore you go\nArea: Destin & Fort Walton\nTimes: Fridays and Saturdays · 
+ 7:30 PM to 11:30 PM\nChecked against the venue's own page on 2026-12-23\n
+ https://coastaleventures.com/events/ev-live-music-at-the-lobby-bar-friday
+ -saturday.html
+LOCATION:The Lobby Bar\, Hotel Effie\, 1 Grand Sandestin Blvd\, Miramar Be
+ ach\, FL 32550
+URL:https://coastaleventures.com/events/ev-live-music-at-the-lobby-bar-fri
+ day-saturday.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_seaside_farmers_market-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T090000
+DTEND:20270102T130000
+SUMMARY:🛒 Seaside Farmers Market
+DESCRIPTION:The Seaside Farmers Market fills the amphitheater in Seaside's
+  Central Square every Saturday morning with local farmers\, growers and a
+ rtisans. Stalls sell fresh produce\, baked goods and specialty foods\, an
+ d live music plays while you browse. The market runs rain or shine unless
+  the weather turns unsafe.\nPrice: not published by the venue\, so confir
+ m before you go\nArea: 30A & South Walton\nTimes: Saturdays · 9:00 AM to
+  1:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps://coa
+ staleventures.com/events/ev-seaside-farmers-market.html
+LOCATION:Seaside Amphitheater\, Central Square\, Santa Rosa Beach\, FL 324
+ 59
+URL:https://coastaleventures.com/events/ev-seaside-farmers-market.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bellingrath_magic_christmas_1120-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎄 31st Annual Magic Christmas in Lights at Bellingrath
+DESCRIPTION:Bellingrath Gardens lights its 65-acre grounds with thousands 
+ of twinkling lights each winter\, and this is the 31st season of the walk
+ -through show in Theodore. Evening hours run from 5 PM to 9 PM\, and the 
+ last home tour starts at 8 PM. The show is closed on November 25 and 26\,
+  December 25 and January 1. Gardens-only evening tickets are $24 for adul
+ ts on regular nights and $28 on peak nights\, with a Gardens and Home tic
+ ket at $33 and $37.\nPrice: from $18\nTimes: Nov 20 to Jan 9 · 5 PM to 9
+  PM\, closed Dec 25 and Jan 1\nChecked against the venue's own page on 20
+ 26-12-24\nhttps://coastaleventures.com/events/ev-bellingrath-magic-christ
+ mas-1120.html
+LOCATION:Bellingrath Gardens and Home\, 12401 Bellingrath Gardens Rd\, The
+ odore\, AL 36582
+URL:https://coastaleventures.com/events/ev-bellingrath-magic-christmas-112
+ 0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_bellingrath_magic_christmas_1120-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T170000
+DTEND:20270103T210000
+SUMMARY:🎄 31st Annual Magic Christmas in Lights at Bellingrath
+DESCRIPTION:Bellingrath Gardens lights its 65-acre grounds with thousands 
+ of twinkling lights each winter\, and this is the 31st season of the walk
+ -through show in Theodore. Evening hours run from 5 PM to 9 PM\, and the 
+ last home tour starts at 8 PM. The show is closed on November 25 and 26\,
+  December 25 and January 1. Gardens-only evening tickets are $24 for adul
+ ts on regular nights and $28 on peak nights\, with a Gardens and Home tic
+ ket at $33 and $37.\nPrice: from $18\nTimes: Nov 20 to Jan 9 · 5 PM to 9
+  PM\, closed Dec 25 and Jan 1\nChecked against the venue's own page on 20
+ 26-12-24\nhttps://coastaleventures.com/events/ev-bellingrath-magic-christ
+ mas-1120.html
+LOCATION:Bellingrath Gardens and Home\, 12401 Bellingrath Gardens Rd\, The
+ odore\, AL 36582
+URL:https://coastaleventures.com/events/ev-bellingrath-magic-christmas-112
+ 0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_tbs_fwb_pokemon_saturday-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T110000
+DTEND:20270102T130000
+SUMMARY:🧸 Pokémon at TBS Comics Fort Walton Beach
+DESCRIPTION:TBS Comics in Fort Walton Beach lists a Saturday morning Poké
+ mon session on its gaming schedule. The page prints no entry fee and no d
+ escription\, so call the shop for the format.\nPrice: not published by th
+ e venue\, so confirm before you go\nArea: Destin & Fort Walton\nTimes: Sa
+ turdays · 11:00 AM\nChecked against the venue's own page on 2026-12-14\n
+ https://coastaleventures.com/events/ev-tbs-fwb-pokemon-saturday.html
+LOCATION:TBS Comics Fort Walton Beach\, 550 Mary Esther Blvd Unit 5\, Fort
+  Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-tbs-fwb-pokemon-saturday.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_make_your_own_glass_hot_glass_by_a_1007-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎨 Make Your Own Glass (hot glass\, by appointment)
+DESCRIPTION:Make Your Own Glass is a hands-on hot glass session at First C
+ ity Art Center in Pensacola\, where each participant makes a piece with a
+  glassblower. It's for ages 8 and up including adults\, by appointment on
+  Wednesdays from 5-9 PM and Saturdays from 8-11 AM. The finished piece co
+ ols in an annealing oven and is picked up the following week. Standard pi
+ eces cost $85\, and premium pieces such as a pumpkin\, ornament\, cup or 
+ bowl cost $110-$140.\nPrice: from $85\nArea: Pensacola\nTimes: By appoint
+ ment: Wednesdays 5 PM-9 PM\, Saturdays 8 AM-11 AM\nChecked against the ve
+ nue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-make
+ -your-own-glass-hot-glass-by-a-1007.html
+LOCATION:First City Art Center\, 1060 N Guillemard St\, Pensacola\, FL 325
+ 01
+URL:https://coastaleventures.com/events/ev-make-your-own-glass-hot-glass-b
+ y-a-1007.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_artel_jam_session_1007-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000
+DTEND:20270102T190000
+SUMMARY:🎵 Artel Jam Session
+DESCRIPTION:Artel Jam Session is an open musical gathering at Artel Galler
+ y\, 223 Palafox Pl in downtown Pensacola. It meets every Wednesday and Sa
+ turday from 4-7 PM and welcomes participants from the community.\nPrice: 
+ not published by the venue\, so confirm before you go\nArea: Pensacola\nT
+ imes: Wednesdays and Saturdays · 4 PM-7 PM\nChecked against the venue's 
+ own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-artel-jam-
+ session-1007.html
+LOCATION:Artel Gallery\, 223 Palafox Pl\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-artel-jam-session-1007.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ride_more_bicycles_saturday_shop_r_1010-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T073000
+DTEND:20270102T093000
+SUMMARY:🏅 Ride MORE Bicycles Saturday Shop Ride
+DESCRIPTION:The Ride MORE Bicycles Saturday Shop Ride is a weekly road gro
+ up ride that leaves the shop at 59 E Gregory St. in Pensacola. It covers 
+ about 30 miles at a 17-19 mph average\, with sprints and regrouping spots
+ . The ride runs 7:30-9:30 AM every Saturday and road bikes are required.\
+ nPrice: not published by the venue\, so confirm before you go\nArea: Pens
+ acola\nTimes: Saturdays · 7:30 AM\nChecked against the venue's own page 
+ on 2026-12-14\nhttps://coastaleventures.com/events/ev-ride-more-bicycles-
+ saturday-shop-r-1010.html
+LOCATION:Ride MORE Bicycles\, 59 E Gregory St.\, Pensacola\, FL
+URL:https://coastaleventures.com/events/ev-ride-more-bicycles-saturday-sho
+ p-r-1010.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_grand_boulevard_farmers_market_1024-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T090000
+DTEND:20270102T130000
+SUMMARY:🛒 Grand Boulevard Farmers Market
+DESCRIPTION:Grand Boulevard holds an open-air farmers market every Saturda
+ y morning in Grand Park\, between Cantina Laredo and Tommy Bahama. Vendor
+ s sell produce\, meats\, dairy\, eggs\, honey\, baked goods\, artisanal f
+ oods and handmade goods. The market runs year-round in a walkable shoppin
+ g district.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Saturdays ·
+  9:00 AM to 1:00 PM\nChecked against the venue's own page on 2026-12-14\n
+ https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-102
+ 4.html
+LOCATION:Grand Park\, Grand Boulevard at Sandestin\, 600 Grand Boulevard\,
+  Miramar Beach\, FL 32550
+URL:https://coastaleventures.com/events/ev-grand-boulevard-farmers-market-
+ 1024.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_foley_library_story_time_craft_1031-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T120000
+SUMMARY:📖 Story Time and Craft at Foley Community Library
+DESCRIPTION:The Foley Community Library holds a story time with a craft ev
+ ery Tuesday and Saturday from August through May. Tuesday sessions run at
+  10:00 AM and 5:30 PM\, and the Saturday session runs at 10:00 AM. No age
+  limit or price is posted.\nPrice: not published by the venue\, so confir
+ m before you go\nArea: Orange Beach & Gulf Shores\nTimes: Tuesdays 10:00 
+ AM and 5:30 PM · Saturdays 10:00 AM\nChecked against the venue's own pag
+ e on 2026-12-14\nhttps://coastaleventures.com/events/ev-foley-library-sto
+ ry-time-craft-1031.html
+LOCATION:Foley Community Library\, 230 East Orange Ave\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-foley-library-story-time-craft-
+ 1031.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_crescent_sean_patton_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000
+DTEND:20270102T210000
+SUMMARY:🎨 Sean Patton at Crescent Theater
+DESCRIPTION:Sean Patton is a New Orleans-born comedian and storyteller who
+ se hour special Number One streamed on Peacock. He plays the Crescent The
+ ater in downtown Mobile on a Saturday night. Guests must be 18 or older.\
+ nPrice: from $26.96\nArea: Mobile & Baldwin County\nTimes: Saturday 1/2 
+ · 7:00 PM (doors 6:00 PM)\nChecked against the venue's own page on 2026-
+ 12-14\nhttps://coastaleventures.com/events/ev-crescent-sean-patton-0102.h
+ tml
+LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL
+URL:https://coastaleventures.com/events/ev-crescent-sean-patton-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_usa_wbb_app_state_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T130000
+DTEND:20270102T150000
+SUMMARY:🏅 South Alabama women's basketball vs App State
+DESCRIPTION:South Alabama women's basketball plays App State in the Mitche
+ ll Center arena. Tip-off is 1:00 PM on Saturday\, January 2.\nPrice: not 
+ published by the venue\, so confirm before you go\nArea: Mobile & Baldwin
+  County\nTimes: Saturday 1/2 · 1:00 PM\nChecked against the venue's own 
+ page on 2026-12-14\nhttps://coastaleventures.com/events/ev-usa-wbb-app-st
+ ate-0102.html
+LOCATION:Mitchell Center\, University of South Alabama\, 5950 Old Shell Ro
+ ad\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-usa-wbb-app-state-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pmg_kickoff_celebration_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T190000
+SUMMARY:🎊 Pensacola Mardi Gras Kick Off Celebration at Seville Quarter
+DESCRIPTION:The Pensacola Mardi Gras season opens with a Second Line proce
+ ssion led by the New Orleans Ramblers brass band. Costumed krewes escort 
+ the floats through the route\, and clergy and community leaders bless the
+  floats and krewes at the end. Free King Cake is handed out while supplie
+ s last. The organiser's page does not list an admission price.\nPrice: no
+ t published by the venue\, so confirm before you go\nArea: Pensacola\nTim
+ es: Saturday 1/2 · 5:00 PM\nChecked against the venue's own page on 2026
+ -12-14\nhttps://coastaleventures.com/events/ev-pmg-kickoff-celebration-01
+ 02.html
+LOCATION:Seville Quarter\, 130 East Government Street\, Pensacola\, FL 325
+ 02
+URL:https://coastaleventures.com/events/ev-pmg-kickoff-celebration-0102.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gulfarium_pilates_with_dolphins_1205-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T073000
+DTEND:20270102T093000
+SUMMARY:🩺 Pilates with Dolphins at Gulfarium
+DESCRIPTION:A Pilates instructor from Flote leads an all-levels class at D
+ olphin Oasis while Gulfarium's bottlenose dolphins swim nearby. The class
+  runs 7:30 to 8:30 AM and park admission is not required. Guests bring th
+ eir own mat and arrive 15 minutes early to check in at the front lobby.\n
+ Price: from $40\nArea: Destin & Fort Walton\nTimes: Select Saturdays and 
+ Wednesdays · 7:30 AM\nChecked against the venue's own page on 2026-12-14
+ \nhttps://coastaleventures.com/events/ev-gulfarium-pilates-with-dolphins-
+ 1205.html
+LOCATION:Gulfarium Marine Adventure Park\, 1010 Miracle Strip Parkway SE\,
+  Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-gulfarium-pilates-with-dolphins
+ -1205.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gulfarium_military_weekends_1128-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T090000
+DTEND:20270102T163000
+SUMMARY:🌿 Military Weekends at the Gulfarium
+DESCRIPTION:Every Saturday and Sunday this winter\, military ID holders an
+ d their immediate families get 50 percent off admission to the Gulfarium.
+  Tickets are bought at the park with a valid military ID. The offer canno
+ t be combined with other discounts. The park is open 9:00 AM to 4:30 PM\,
+  and admission closes at 3:30 PM.\nPrice: from $13.48\nArea: Destin & For
+ t Walton\nTimes: Saturdays and Sundays\, 11/28 to 2/28 · 9:00 AM to 4:30
+  PM\nChecked against the venue's own page on 2026-12-18\nhttps://coastale
+ ventures.com/events/ev-gulfarium-military-weekends-1128.html
+LOCATION:Gulfarium Marine Adventure Park\, 1010 Miracle Strip Parkway SE\,
+  Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-gulfarium-military-weekends-112
+ 8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gmg_pokemon_league_challenges_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T130000
+DTEND:20270102T150000
+SUMMARY:🧸 Pokémon League Challenges (TCG\, VG Champions\, GO)\, Jan 2
+DESCRIPTION:GameMasters Guild in Crestview runs three Pokémon League Chal
+ lenges on Saturday\, January 2. Pokémon GO starts at 1:00 PM for $5\, th
+ e TCG event at 2:00 PM for $10 and the VG Champions event at 6:00 PM for 
+ $5. The TCG event is capped at 48 players across all age divisions and de
+ ck lists are required.\nPrice: from $5\nTimes: Saturday 1/2 · 1:00 PM\nC
+ hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ es.com/events/ev-gmg-pokemon-league-challenges-0102.html
+LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
+URL:https://coastaleventures.com/events/ev-gmg-pokemon-league-challenges-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lulus_gulf_shores_music_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000
+DTEND:20270102T200000
+SUMMARY:🎵 Live music at LuLu's Gulf Shores\, January and February 2027
+DESCRIPTION:LuLu's has already posted a handful of winter shows at Gulf Sh
+ ores. Thicc and Thinn play Saturday 1/2\, Brent Burns plays Thursdays 1/7
+ \, 1/14 and 1/21\, and Thicc and Thinn return Thursday 1/28\, Saturday 2/
+ 20 and Thursday 2/25. All of them run 4:00 PM to 8:00 PM\, and the calend
+ ar fills in as the weeks get closer.\nPrice: not published by the venue\,
+  so confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes: Satur
+ day 1/2 to Thursday 2/25 · 4:00 PM to 8:00 PM\nChecked against the venue
+ 's own page on 2026-12-09\nhttps://coastaleventures.com/events/ev-lulus-g
+ ulf-shores-music-0102.html
+LOCATION:LuLu's Gulf Shores\, 200 East 25th Avenue\, Gulf Shores\, AL 3654
+ 2
+URL:https://coastaleventures.com/events/ev-lulus-gulf-shores-music-0102.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_uwf_mbb_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T130000
+DTEND:20270102T150000
+SUMMARY:🏅 UWF men's basketball vs Austin Peay
+DESCRIPTION:The University of West Florida Argonauts host Austin Peay in m
+ en's basketball at the PenAir Field House. The schedule bills the night a
+ s 2027 Tip-Off. Tickets are sold through the UWF Athletics ticket page\, 
+ and the page does not print a price.\nPrice: not published by the venue\,
+  so confirm before you go\nArea: Pensacola\nTimes: Saturday 1/2 · 1:00 P
+ M\nChecked against the venue's own page on 2026-12-14\nhttps://coastaleve
+ ntures.com/events/ev-uwf-mbb-0102.html
+LOCATION:PenAir Field House at UWF\, 11000 University Pkwy\, Pensacola\, F
+ L 32514
+URL:https://coastaleventures.com/events/ev-uwf-mbb-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gng_pokemon_vg_league_cup_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T150000
+DTEND:20270102T170000
+SUMMARY:🧸 Pokémon VG League Cup at Gamers N Geeks (Jan 2)
+DESCRIPTION:Gamers N Geeks in Mobile hosts a Pokémon video game League Cu
+ p using Pokémon Champions. Sign-ups start at 2 PM and play starts at 3 P
+ M. A team sheet is required\, entry is $25\, and the format is double bat
+ tles\, best of 3. Bring a Switch\, Switch 2 or phone.\nPrice: from $25\nA
+ rea: Mobile & Baldwin County\nTimes: Saturday 1/2 · 3:00 PM\nChecked aga
+ inst the venue's own page on 2026-12-09\nhttps://coastaleventures.com/eve
+ nts/ev-gng-pokemon-vg-league-cup-0102.html
+LOCATION:Gamers N Geeks\, 5701 Moffett Rd Ste N\, Mobile\, AL 36618
+URL:https://coastaleventures.com/events/ev-gng-pokemon-vg-league-cup-0102.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_moonlit_shores_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T180000
+DTEND:20270102T200000
+SUMMARY:🎓 Moonlit Shores painting class at Painting with a Twist Fort W
+ alton Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Moonlit Shores
+ \, a two hour guided painting class\, on Saturday 1/2 from 6:00 PM to 8:0
+ 0 PM. A studio artist leads the whole room through the painting step by s
+ tep\, and no experience is needed. Painters must be 16 or older. Guests b
+ ring their own drinks and snacks\, and the studio supplies cups and bottl
+ e openers. A DIY scented candle upgrade costs $20 a seat\, and candle mak
+ ers arrive 30 minutes early.\nPrice: from $37\nArea: Destin & Fort Walton
+ \nTimes: Saturday 1/2 · 6:00 PM to 8:00 PM\nChecked against the venue's 
+ own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-twist-fwb-
+ moonlit-shores-0102.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-moonlit-shores-0102.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_open_studio_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T120000
+DTEND:20270102T140000
+SUMMARY:🎨 All ages Open Studio at Painting with a Twist Fort Walton Bea
+ ch
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Open Studio\, 
+ a two hour guided painting class\, on Saturday 1/2 from 12:00 PM to 2:00 
+ PM. Open Studio is a freestyle session where each guest paints a picture 
+ of their own choice\, and the studio calls it not recommended for novice 
+ painters. The artist gives written instructions and minimal help. The lis
+ ting is marked all ages. No alcohol is allowed in the all ages classes.\n
+ Price: from $37\nArea: Destin & Fort Walton\nTimes: Saturday 1/2 · 12:00
+  PM to 2:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps
+ ://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_misty_hike_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T150000
+DTEND:20270102T170000
+SUMMARY:🎓 Misty Hike painting class at Painting with a Twist Fort Walto
+ n Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Misty Hike\, a
+  two hour guided painting class\, on Saturday 1/2 from 3:00 PM to 5:00 PM
+ . A studio artist leads the whole room through the painting step by step\
+ , and no experience is needed. Painters must be 16 or older. Guests bring
+  their own drinks and snacks\, and the studio supplies cups and bottle op
+ eners.\nPrice: from $37\nArea: Destin & Fort Walton\nTimes: Saturday 1/2 
+ · 3:00 PM to 5:00 PM\nChecked against the venue's own page on 2026-12-14
+ \nhttps://coastaleventures.com/events/ev-twist-fwb-misty-hike-0102.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-misty-hike-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pensacola_bay_center_public_skate_1219-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T133000
+DTEND:20270102T153000
+SUMMARY:🏅 Public ice skating at the Pensacola Bay Center\, December 21 
+ to January 31
+DESCRIPTION:The Pensacola Bay Center opens its ice for one-hour public ska
+ te sessions from December 21 to January 31. Sessions run December 21 to 2
+ 3\, 26\, 29 and 30\; January 2 and 3\; January 15 to 17\; January 23 and 
+ 24\; and January 29 to 31\, with none on December 24 or 25. Capacity is l
+ imited for each session\, so tickets are worth buying ahead.\nPrice: from
+  $15\nArea: Pensacola\nTimes: 12/21 to 1/31 · one-hour sessions: 12/21\,
+  12/22\, 12/29 and 12/30 at 2:00 PM\, 3:30 PM\, 5:00 PM and 6:30 PM\; 12/
+ 23 and 12/26 at 9:30 PM\; 1/2\, 1/3\, 1/23 and 1/24 at 1:30 PM\, 3:00 PM 
+ and 4:30 PM\; 1/15\, 1/16 and 1/17 at 9:30 PM\; 1/29 at 9:30 PM\; 1/30 an
+ d 1/31 at 9:30 PM\nChecked against the venue's own page on 2026-12-22\nht
+ tps://coastaleventures.com/events/ev-pensacola-bay-center-public-skate-12
+ 19.html
+LOCATION:Pensacola Bay Center\, 201 E Gregory St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-pensacola-bay-center-public-ska
+ te-1219.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pensacola_bay_center_public_skate_1219-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T133000
+DTEND:20270103T153000
+SUMMARY:🏅 Public ice skating at the Pensacola Bay Center\, December 21 
+ to January 31
+DESCRIPTION:The Pensacola Bay Center opens its ice for one-hour public ska
+ te sessions from December 21 to January 31. Sessions run December 21 to 2
+ 3\, 26\, 29 and 30\; January 2 and 3\; January 15 to 17\; January 23 and 
+ 24\; and January 29 to 31\, with none on December 24 or 25. Capacity is l
+ imited for each session\, so tickets are worth buying ahead.\nPrice: from
+  $15\nArea: Pensacola\nTimes: 12/21 to 1/31 · one-hour sessions: 12/21\,
+  12/22\, 12/29 and 12/30 at 2:00 PM\, 3:30 PM\, 5:00 PM and 6:30 PM\; 12/
+ 23 and 12/26 at 9:30 PM\; 1/2\, 1/3\, 1/23 and 1/24 at 1:30 PM\, 3:00 PM 
+ and 4:30 PM\; 1/15\, 1/16 and 1/17 at 9:30 PM\; 1/29 at 9:30 PM\; 1/30 an
+ d 1/31 at 9:30 PM\nChecked against the venue's own page on 2026-12-22\nht
+ tps://coastaleventures.com/events/ev-pensacola-bay-center-public-skate-12
+ 19.html
+LOCATION:Pensacola Bay Center\, 201 E Gregory St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-pensacola-bay-center-public-ska
+ te-1219.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_navarre_ropes_course_holiday_days_1226-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T120000
+DTEND:20270102T180000
+SUMMARY:🧸 Ropes course holiday days at Navarre Family Watersports
+DESCRIPTION:Check the venue's Facebook first. Navarre Family Watersports p
+ osted that its ropes course opens for four holiday days\, December 26\, 2
+ 7 and 30 and January 2\, from noon to 6 PM\, with the last climber going 
+ up at 5 PM.\nPrice: not published by the venue\, so confirm before you go
+ \nArea: Gulf Breeze & Navarre\nTimes: Open 12:00 PM to 6:00 PM\, Last cli
+ mb goes up at 5:00 PM\, Only Dec 26 · 27 · 30 and Jan 2\nhttps://coasta
+ leventures.com/events/ev-navarre-ropes-course-holiday-days-1226.html
+LOCATION:Navarre Family Watersports\, 8671 Navarre Pkwy\, Navarre\, FL 325
+ 66
+URL:https://coastaleventures.com/events/ev-navarre-ropes-course-holiday-da
+ ys-1226.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lagunas_noon_years_party_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T110000
+DTEND:20270102T150000
+SUMMARY:🎵 Noon Year's Party at Laguna's Adventure Park
+DESCRIPTION:Laguna's holds a family-friendly Noon Year's Party for the new
+  year\, for all ages on Saturday\, January 2\, from 11 AM to 3 PM\, with 
+ live entertainment\, a beach ball drop and a complimentary toast at noon.
+  Party activities need a park pass or a food and drink purchase.\nPrice: 
+ not published by the venue\, so confirm before you go\nArea: Pensacola Be
+ ach & Perdido\nTimes: Saturday 1/2 · 11:00 AM to 3:00 PM\, beach ball dr
+ op and toast at noon\nChecked against the venue's own page on 2026-12-24\
+ nhttps://coastaleventures.com/events/ev-lagunas-noon-years-party-0102.htm
+ l
+LOCATION:Laguna's Adventure Park\, 460 Pensacola Beach Blvd\, Pensacola Be
+ ach\, FL 32561
+URL:https://coastaleventures.com/events/ev-lagunas-noon-years-party-0102.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_suds_willy_wonka_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T183000
+DTEND:20270102T203000
+SUMMARY:🎬 Willy Wonka and the Chocolate Factory at Suds N Cinema
+DESCRIPTION:Suds N Cinema shows the 1971 Willy Wonka and the Chocolate Fac
+ tory at 6:30 PM from January 2 to January 5 for $5 a ticket. The film run
+ s 100 minutes\, and the page suggests arriving at 5:45 PM to order dinner
+  and drinks.\nPrice: from $5\nArea: Destin & Fort Walton\nTimes: Saturday
+  1/2 to Tuesday 1/5 · 6:30 PM\nChecked against the venue's own page on 2
+ 026-12-21\nhttps://coastaleventures.com/events/ev-suds-willy-wonka-0102.h
+ tml
+LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, F
+ L 32548
+URL:https://coastaleventures.com/events/ev-suds-willy-wonka-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_suds_willy_wonka_0102-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T183000
+DTEND:20270103T203000
+SUMMARY:🎬 Willy Wonka and the Chocolate Factory at Suds N Cinema
+DESCRIPTION:Suds N Cinema shows the 1971 Willy Wonka and the Chocolate Fac
+ tory at 6:30 PM from January 2 to January 5 for $5 a ticket. The film run
+ s 100 minutes\, and the page suggests arriving at 5:45 PM to order dinner
+  and drinks.\nPrice: from $5\nArea: Destin & Fort Walton\nTimes: Saturday
+  1/2 to Tuesday 1/5 · 6:30 PM\nChecked against the venue's own page on 2
+ 026-12-21\nhttps://coastaleventures.com/events/ev-suds-willy-wonka-0102.h
+ tml
+LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, F
+ L 32548
+URL:https://coastaleventures.com/events/ev-suds-willy-wonka-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_hurlburt_library_build_it_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T100000
+DTEND:20270102T110000
+SUMMARY:🧸 Build It! Bricks at the Hurlburt Field Library
+DESCRIPTION:Kids ages 5 to 12 build with Build It! bricks at the Hurlburt 
+ Field Library on the first Saturday of every month\, and creations are di
+ splayed for at least one week. The page prints no price and carries a not
+ ice that the event may be impacted by the furlough. Base access: the page
+  does not say who may enter. Hurlburt Field is an active installation\, s
+ o a DoD ID holder or sponsor is the practical way in.\nPrice: not publish
+ ed by the venue\, so confirm before you go\nArea: Destin & Fort Walton\nT
+ imes: Saturday 1/2 · 10:00 AM to 11:00 AM\nChecked against the venue's o
+ wn page on 2026-12-21\nhttps://coastaleventures.com/events/ev-hurlburt-li
+ brary-build-it-0102.html
+LOCATION:Hurlburt Field Library\, 443 Cody Ave\, Hurlburt Field\, FL 32544
+URL:https://coastaleventures.com/events/ev-hurlburt-library-build-it-0102.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_seville_sundaybrunch-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T110000
+DTEND:20270103T140000
+SUMMARY:🎵 Sunday Brunch: Seville Quarter
+DESCRIPTION:Sunday Brunch in Apple Annie's\, with "a brand new brunch menu
+ " and "live music every Sunday!" It is a daytime date that ends early eno
+ ugh to still leave a Sunday afterward.\nPrice: not published by the venue
+ \, so confirm before you go\nArea: Pensacola\nTimes: Sundays · 11:00 AM-
+ 2:00 PM\nChecked against the venue's own page on 2026-12-23\nhttps://coas
+ taleventures.com/events/ev-seville-sundaybrunch.html
+LOCATION:Seville Quarter\, Apple Annie's\, 130 E Government St\, Pensacola
+ \, FL 32502
+URL:https://coastaleventures.com/events/ev-seville-sundaybrunch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_brunch_and_rally_0823-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T130000
+DTEND:20270103T170000
+SUMMARY:🏅 Open Play Sunday
+DESCRIPTION:Pickleball at OWA runs indoor open play every Sunday afternoon
+ . Paddles go down in a line and games run to 11\, with the winners rotati
+ ng. Entry is $10 and members play free. You need a CourtReserve account t
+ o join in.\nPrice: from $10\nArea: Orange Beach & Gulf Shores\nTimes: Sun
+ days · 1:00 PM to 5:00 PM\nChecked against the venue's own page on 2026-
+ 12-22\nhttps://coastaleventures.com/events/ev-brunch-and-rally-0823.html
+LOCATION:Pickleball at OWA\, 200-A N. OWA Blvd\, Foley\, AL 36535
+URL:https://coastaleventures.com/events/ev-brunch-and-rally-0823.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_sevillequarter_club27comedy-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T190000
+DTEND:20270103T210000
+SUMMARY:🎤 Club 27 Comedy Show
+DESCRIPTION:Lili Marlene's inside Seville Quarter runs a recurring comedy 
+ night with a rotating lineup of comedians on the first and third Sunday o
+ f the month\, doors at 6 PM and the show at 7 PM. A ticket also gets you 
+ into Seville Quarter's other entertainment rooms for the rest of the nigh
+ t.\nPrice: from $20\nArea: Pensacola\nTimes: 1st and 3rd Sundays · 7:00 
+ PM show\, doors 6:00 PM · next 1/3\nChecked against the venue's own page
+  on 2026-12-24\nhttps://coastaleventures.com/events/ev-sevillequarter-clu
+ b27comedy.html
+LOCATION:Lili Marlene's at Seville Quarter\, 130 East Government Street\, 
+ Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-sevillequarter-club27comedy.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_disney_lorcana_league_1010-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🎲 Disney Lorcana League
+DESCRIPTION:Disney Lorcana League is casual league play at GameMasters Gui
+ ld in Crestview. Players earn league points toward prizes and promo cards
+ \, and you can borrow a deck or buy one. The shop describes it as great f
+ or families. Casual play is free\, tournaments vary in price\, and a free
+  Carde.io account is needed to earn promos.\nPrice: Free\nTimes: Sundays 
+ (confirm the time with the store)\nChecked against the venue's own page o
+ n 2026-12-14\nhttps://coastaleventures.com/events/ev-disney-lorcana-leagu
+ e-1010.html
+LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
+URL:https://coastaleventures.com/events/ev-disney-lorcana-league-1010.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_yu_gi_oh_weekly_casual_play_and_to_1004-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T130000
+DTEND:20270103T150000
+SUMMARY:🎲 Yu-Gi-Oh! Weekly Casual Play and Tournament
+DESCRIPTION:The Yu-Gi-Oh weekly tournament is an Advanced Constructed Yu-G
+ i-Oh TCG event at GameMasters Guild in Crestview\, every Sunday at 1 PM. 
+ Entry is $5 including tax. Every player gets an OTS pack\, and top placer
+ s get more.\nPrice: from $5\nTimes: Sundays · 1 PM\nChecked against the 
+ venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-yu
+ -gi-oh-weekly-casual-play-and-to-1004.html
+LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
+URL:https://coastaleventures.com/events/ev-yu-gi-oh-weekly-casual-play-and
+ -to-1004.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_painting_with_a_twist_fort_walton_1003-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T150000
+DTEND:20270103T170000
 SUMMARY:🎨 Painting with a Twist Fort Walton Beach: paint nights and all
  -ages sessions (weekly program)
 DESCRIPTION:Painting with a Twist Fort Walton Beach is an artist-led canva
@@ -186,10 +1813,10 @@ URL:https://coastaleventures.com/events/ev-painting-with-a-twist-fort-walt
  on-1003.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_pokemon_league_at_trinity_games_1004-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T130000
-DTEND:20261227T160000
+UID:ev_pokemon_league_at_trinity_games_1004-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T130000
+DTEND:20270103T160000
 SUMMARY:🎲 Pokémon League at Trinity Games
 DESCRIPTION:Pokémon League at Trinity Games is a free weekly play session
   every Sunday from 1-4 PM at the shop in Pensacola. Trinity Games is a Wi
@@ -204,575 +1831,47 @@ URL:https://coastaleventures.com/events/ev-pokemon-league-at-trinity-games
  -1004.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_16th_annual_round_the_bay_relay_an_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T040000
-DTEND:20261227T060000
-SUMMARY:🏅 16th Annual Round the Bay Relay and Ultra
-DESCRIPTION:The 16th Annual Round the Bay Relay and Ultra is a 36.8-mile r
- elay for teams of 2 to 6 people\, or a solo ultra\, around the bay. It st
- arts at the Elks Lodge on Okaloosa Island in Fort Walton Beach at 4 AM on
-  Sunday 12/27. Participants get a dri-fit shirt\, socks\, and gloves or t
- owels\, and ultra finishers get a commemorative growler. Music\, food and
-  drinks follow the race.\nPrice: from $65\nArea: Destin & Fort Walton\nTi
- mes: Sunday 12/27 · 4:00 AM\nChecked against the venue's own page on 202
- 6-12-14\nhttps://coastaleventures.com/events/ev-16th-annual-round-the-bay
- -relay-an-1227.html
-LOCATION:Elks Lodge on Okaloosa Island\, 1335 Miracle Strip Pkwy SE\, Fort
-  Walton Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-16th-annual-round-the-bay-relay
- -an-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_ice_flyers_moana_night_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T160500
-DTEND:20261227T180500
-SUMMARY:🏅 Ice Flyers Moana Night vs Athens Rock
-DESCRIPTION:The Pensacola Ice Flyers host the Athens Rock Lobsters on Moan
- a Night at the Pensacola Bay Center on Sunday\, 12/27. Puck drop is at 4:
- 05 PM. The team lists a new theme or giveaway for each of its 30 home gam
- es.\nPrice: not published by the venue\, so confirm before you go\nArea: 
- Pensacola\nTimes: Sunday 12/27 · 4:05 PM\nChecked against the venue's ow
- n page on 2026-10-07\nhttps://coastaleventures.com/events/ev-ice-flyers-m
- oana-night-1227.html
-LOCATION:Pensacola Bay Center\, 201 E Gregory St\, Pensacola\, FL 32502
-URL:https://coastaleventures.com/events/ev-ice-flyers-moana-night-1227.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_christmas_nights_in_lights_mobile_1106-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T180000
-DTEND:20261227T210000
-SUMMARY:🎄 Christmas Nights in Lights drive-thru
-DESCRIPTION:Christmas Nights in Lights is a drive-thru display of more tha
- n one million lights synchronized to holiday songs on the car radio. Cars
-  roll through the grounds of Dauphin Way Baptist Church in Mobile on sele
- cted nights. Pets are welcome as long as they stay in the car. Tickets ca
- n be bought online or at the drive-up.\nPrice: from $9.99\nArea: Mobile &
-  Baldwin County\nTimes: Select nights 11/6 to 12/27 · 6:00 PM to 9:00 PM
- \nChecked against the venue's own page on 2026-10-28\nhttps://coastaleven
- tures.com/events/ev-christmas-nights-in-lights-mobile-1106.html
-LOCATION:Dauphin Way Baptist Church\, 3661 Dauphin St\, Mobile\, AL 36608
-URL:https://coastaleventures.com/events/ev-christmas-nights-in-lights-mobi
- le-1106.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_flounders_sunday_music_1101-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T120000
-DTEND:20261227T160000
-SUMMARY:🎵 Sunday afternoon live music at Flounder's Chowder House
-DESCRIPTION:Flounder's Chowder House on Quietwater Beach schedules live mu
- sic on Sunday afternoons from 12:00 PM to 4:00 PM. Tim Spencer plays Dece
- mber 27.\nPrice: not published by the venue\, so confirm before you go\nA
- rea: Gulf Breeze & Navarre\nTimes: Sundays 11/1 through 12/27 · 12:00 PM
-  to 4:00 PM\nChecked against the venue's own page on 2026-12-07\nhttps://
- coastaleventures.com/events/ev-flounders-sunday-music-1101.html
-LOCATION:Flounder's Chowder House\, 800 Quietwater Beach Road\, Gulf Breez
- e\, FL 32561
-URL:https://coastaleventures.com/events/ev-flounders-sunday-music-1101.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_history_museum_mobile_gilded_age_1009-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270607
-SUMMARY:📜 Mobile in the Gilded Age exhibition at the History Museum of 
- Mobile
-DESCRIPTION:The History Museum of Mobile opened Mobile in the Gilded Age o
- n October 9\, 2026\, and the exhibition stays up through June 6\, 2027. G
- owns\, inventions and everyday objects show how railroads\, new technolog
- y and department stores changed life in Mobile in the late 1800s and earl
- y 1900s. The exhibition also covers the unequal opportunities and segrega
- tion of the period.\nPrice: from $8\nArea: Mobile & Baldwin County\nTimes
- : Monday to Saturday 9:00 AM to 5:00 PM · Sunday 1:00 PM to 5:00 PM · t
- hrough 6/6/2027\nChecked against the venue's own page on 2026-10-28\nhttp
- s://coastaleventures.com/events/ev-history-museum-mobile-gilded-age-1009.
- html
-LOCATION:History Museum of Mobile\, 111 S Royal St\, Mobile\, AL 36602
-URL:https://coastaleventures.com/events/ev-history-museum-mobile-gilded-ag
- e-1009.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_wharf_ice_rink_1113-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270119
-SUMMARY:🎉 Ice skating rink presented by Pepsi at The Wharf
-DESCRIPTION:The Wharf in Orange Beach opens a real ice rink for the holida
- y season on November 13 and keeps it open through January 18. Skates are 
- provided\, beginners are welcome\, and a DJ plays Friday and Saturday nig
- hts from 7:00 PM to 10:00 PM.\nPrice: from $16\nArea: Orange Beach & Gulf
-  Shores\nTimes: Daily from 11/13 · hours vary by day\nChecked against th
- e venue's own page on 2026-11-04\nhttps://coastaleventures.com/events/ev-
- wharf-ice-rink-1113.html
-LOCATION:The Wharf\, 23101 Canal Road\, Orange Beach\, AL 36561
-URL:https://coastaleventures.com/events/ev-wharf-ice-rink-1113.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_gulf_shores_tinsel_trail_1130-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270104
-SUMMARY:🎄 Christmas Tree Tinsel Trail at Sims Park
-DESCRIPTION:The Gulf Shores Junior City Council debuts a trail of sponsore
- d\, decorated Christmas trees at Sims Park. The trees are 8 feet tall and
-  each carries its sponsor's sign. The trail opens Monday November 30 and 
- stays up through January 3. Sponsorship money supports the Angel Tree Pro
- gram through the Christian Service Center.\nPrice: not published by the v
- enue\, so confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes:
-  Monday 11/30 through Sunday 1/3\nChecked against the venue's own page on
-  2026-12-14\nhttps://coastaleventures.com/events/ev-gulf-shores-tinsel-tr
- ail-1130.html
-LOCATION:Sims Park\, 2008 W 3rd St\, Gulf Shores\, AL 36542
-URL:https://coastaleventures.com/events/ev-gulf-shores-tinsel-trail-1130.h
- tml
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_henderson_christmas_village_1203-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T160000
-DTEND:20261227T200000
-SUMMARY:🎄 Christmas Village and Tinseltown Train at Henderson Beach Res
- ort
-DESCRIPTION:Henderson Beach Resort turns its grounds into a Christmas vill
- age. The Piazza has six life-size cottages\, a 100-foot tunnel of lights 
- and the free Tinseltown Train. Santa Claus takes complimentary photos on 
- Fridays and Saturdays. The village opens Thursday through Sunday from 4:0
- 0 PM to 8:00 PM.\nPrice: not published by the venue\, so confirm before y
- ou go\nArea: Destin & Fort Walton\nTimes: Thursday through Sunday evening
- s\, 12/3 to 1/1 · 4:00 PM to 8:00 PM\nChecked against the venue's own pa
- ge on 2026-12-02\nhttps://coastaleventures.com/events/ev-henderson-christ
- mas-village-1203.html
-LOCATION:Henderson Beach Resort\, 200 Henderson Resort Way\, Destin\, FL 3
- 2541
-URL:https://coastaleventures.com/events/ev-henderson-christmas-village-120
- 3.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_downtown_mobile_cocoa_crawl_1201-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270101
-SUMMARY:👪 Cocoa Crawl in Downtown Mobile
-DESCRIPTION:The Downtown Mobile Alliance's fourth Cocoa Crawl runs all of 
- December. Follow the holiday sidewalk stickers to downtown businesses ser
- ving cocoa treats\, coffee and hot chocolate\, and shop along the way. Wa
- lking the trail is free\; each stop sells its own treats.\nPrice: Free\nA
- rea: Mobile & Baldwin County\nTimes: Tuesday 12/1 to Thursday 12/31 · 8:
- 00 AM to 10:00 PM\nChecked against the venue's own page on 2026-11-18\nht
- tps://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-1201.htm
- l
-LOCATION:Downtown Mobile\, 261 Dauphin Street\, Mobile\, AL 36602
-URL:https://coastaleventures.com/events/ev-downtown-mobile-cocoa-crawl-120
- 1.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_gulfarium_military_weekends_1128-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T090000
-DTEND:20261227T163000
-SUMMARY:🌿 Military Weekends at the Gulfarium
-DESCRIPTION:Every Saturday and Sunday this winter\, military ID holders an
- d their immediate families get 50 percent off admission to the Gulfarium.
-  Tickets are bought at the park with a valid military ID. The offer canno
- t be combined with other discounts. The park is open 9:00 AM to 4:30 PM\,
-  and admission closes at 3:30 PM.\nPrice: from $13.48\nArea: Destin & For
- t Walton\nTimes: Saturdays and Sundays\, 11/28 to 2/28 · 9:00 AM to 4:30
-  PM\nChecked against the venue's own page on 2026-12-18\nhttps://coastale
- ventures.com/events/ev-gulfarium-military-weekends-1128.html
-LOCATION:Gulfarium Marine Adventure Park\, 1010 Miracle Strip Parkway SE\,
-  Fort Walton Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-gulfarium-military-weekends-112
- 8.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_fwb_festival_of_trees_1201-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261231
-SUMMARY:🎉 Festival of Trees holiday tree trek in Fort Walton Beach
-DESCRIPTION:The Fort Walton Beach Woman's Club presents its third Festival
-  of Trees. Local businesses decorate holiday trees and windows\, and visi
- tors follow Holiday Tree Treks using downloadable cards. Take selfies at 
- the trees and submit them to Get the Coast for random prize drawings\, wi
- th a $500 grand prize.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: D
- ecember 1 to December 30 · self guided\nChecked against the venue's own 
- page on 2026-12-14\nhttps://coastaleventures.com/events/ev-fwb-festival-o
- f-trees-1201.html
-LOCATION:Participating businesses around Fort Walton Beach\, Starts in For
- t Walton Beach\, FL 32548\; stops are at participating businesses
-URL:https://coastaleventures.com/events/ev-fwb-festival-of-trees-1201.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_grand_holiday_stroll_1128-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T170000
-DTEND:20261227T200000
-SUMMARY:🧸 Grand Holiday Stroll at the Grand Hotel
-DESCRIPTION:The Grand Hotel's fourth Holiday Stroll winds past Santa's Wor
- kshops\, Santa's Sleigh\, a giant snow globe\, the Bent Oak in oversized 
- ornaments and the Grand Live Oak lit with 30\,000 lights. The main buildi
- ng has a gingerbread display and pastries in the local market. Each ticke
- t includes a coupon for 15 percent off food in the resort's restaurants.\
- nPrice: from $25\nArea: Orange Beach & Gulf Shores\nTimes: Select nights 
- Nov 28 to Jan 1 · 5:00 PM to 8:00 PM\nChecked against the venue's own pa
- ge on 2026-12-14\nhttps://coastaleventures.com/events/ev-grand-holiday-st
- roll-1128.html
-LOCATION:Grand Hotel Golf Resort & Spa\, One Grand Boulevard\, Point Clear
- \, AL 36564
-URL:https://coastaleventures.com/events/ev-grand-holiday-stroll-1128.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_mbg_festive_nights_1203-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270103
-SUMMARY:🎄 Festive Nights at Mobile Botanical Gardens
-DESCRIPTION:Mobile Botanical Gardens turns its grounds into a holiday ligh
- t show for 12 special nights. Visitors walk the lit gardens\, hear live m
- usic\, take a picture with Santa and roast marshmallows around an open fi
- re for s'mores. The nights are Thursday to Saturday from 12/3 to 12/19\, 
- plus Saturday 12/26\, from 5:00 PM to 8:00 PM.\nPrice: from $6\nArea: Mob
- ile & Baldwin County\nTimes: Thu to Sat 12/3 to 12/19\, plus Sat 12/26 an
- d Sat 1/2 · 5:00 PM to 8:00 PM\nChecked against the venue's own page on 
- 2026-12-18\nhttps://coastaleventures.com/events/ev-mbg-festive-nights-120
- 3.html
-LOCATION:Mobile Botanical Gardens\, 5151 Museum Drive\, Mobile\, AL 36608
-URL:https://coastaleventures.com/events/ev-mbg-festive-nights-1203.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_pwat_pensacola_winters_edge_with_a_20_bottomless_mimo_1227-2026-12-
- 27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T110000
-DTEND:20261227T130000
-SUMMARY:🎓 December Moon with a $20 bottomless mimosa at Painting with a
-  Twist Pensacola
-DESCRIPTION:Painting with a Twist Pensacola holds December Moon with a $20
-  bottomless mimosa on Sunday\, December 27\, from 11:00 AM to 1:00 PM. Th
- e class is open to painters 18 and older. An artist guides every guest st
- ep by step\, and all painting supplies are included. The studio sells bee
- r and wine to guests 21 and older and does not allow outside alcohol.\nPr
- ice: from $37\nArea: Pensacola\nTimes: Sunday 12/27 · 11:00 AM to 1:00 P
- M\nChecked against the venue's own page on 2026-12-23\nhttps://coastaleve
- ntures.com/events/ev-pwat-pensacola-winters-edge-with-a-20-bottomless-mim
- o-1227.html
-LOCATION:Painting with a Twist Pensacola\, 4771 Bayou Blvd Suite C11\, Pen
- sacola\, FL 32503
-URL:https://coastaleventures.com/events/ev-pwat-pensacola-winters-edge-wit
- h-a-20-bottomless-mimo-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_pwat_pensacola_snowflake_magic_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T140000
-DTEND:20261227T160000
-SUMMARY:🎄 Merry Little Christmas at Painting with a Twist Pensacola
-DESCRIPTION:Painting with a Twist Pensacola holds Merry Little Christmas o
- n Sunday\, December 27\, from 2:00 PM to 4:00 PM. The listing is for ages
-  8 and up. An artist guides every guest step by step\, and all painting s
- upplies are included. The studio sells beer and wine to guests 21 and old
- er and does not allow outside alcohol.\nPrice: from $37\nArea: Pensacola\
- nTimes: Sunday 12/27 · 2:00 PM to 4:00 PM\nChecked against the venue's o
- wn page on 2026-12-23\nhttps://coastaleventures.com/events/ev-pwat-pensac
- ola-snowflake-magic-1227.html
-LOCATION:Painting with a Twist Pensacola\, 4771 Bayou Blvd Suite C11\, Pen
- sacola\, FL 32503
-URL:https://coastaleventures.com/events/ev-pwat-pensacola-snowflake-magic-
- 1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_panhandle_paintball_airsoft_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T090000
-DTEND:20261227T160000
-SUMMARY:🏅 Airsoft Sunday at Panhandle Paintball
-DESCRIPTION:Panhandle Paintball runs airsoft on select Sundays\, with door
- s at 9:00 AM and games until 4:00 PM. Entry is $20 with your own gear or 
- $40 with the full rental package\, BBs included. Minimum age is 14 withou
- t an adult on the field or 12 with a parent on the field\, and no paintba
- ll runs that day.\nPrice: from $40\nTimes: Sunday 12/27 · 9:00 AM to 4:0
- 0 PM\nChecked against the venue's own page on 2026-12-14\nhttps://coastal
- eventures.com/events/ev-panhandle-paintball-airsoft-1227.html
-LOCATION:Panhandle Paintball\, 4428 Cooper Lane\, Holt\, FL 32564
-URL:https://coastaleventures.com/events/ev-panhandle-paintball-airsoft-122
- 7.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_lulus_gulf_shores_music_1217-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T130000
-DTEND:20261227T170000
-SUMMARY:🎵 Live music at LuLu's Gulf Shores\, December 17 to 30
-DESCRIPTION:The Gulf Shores LuLu's calendar keeps a band on the stage thro
- ugh the holiday week. Posted acts are Brent Burns on 12/17\, Light Travel
- ers on 12/18\, Garrett Howell on 12/19\, Mike Estep and John Keuler on Su
- nday 12/20\, Light Travelers on 12/22\, Tennessee Tim and Doug Drake on 1
- 2/23\, The Jeri Duo on 12/26 and Sunday 12/27\, Brent Burns on 12/28\, Sm
- ith and Kern on 12/29 and the Patrick! Duo on 12/30. Nothing is posted fo
- r Christmas Eve or Christmas Day.\nPrice: not published by the venue\, so
-  confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes: Thursday
-  12/17 to Wednesday 12/30 · 4:00 PM to 8:00 PM\, Sundays 1:00 PM to 5:00
-  PM\nChecked against the venue's own page on 2026-12-14\nhttps://coastale
- ventures.com/events/ev-lulus-gulf-shores-music-1217.html
-LOCATION:LuLu's Gulf Shores\, 200 East 25th Avenue\, Gulf Shores\, AL 3654
- 2
-URL:https://coastaleventures.com/events/ev-lulus-gulf-shores-music-1217.ht
- ml
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_lulus_destin_music_1218-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T130000
-DTEND:20261227T170000
-SUMMARY:🎵 Live music at LuLu's Destin\, December 18 to 30
-DESCRIPTION:LuLu's Destin books live music on its harbor stage through the
-  week of Christmas. The posted lineup is Martin Lane on 12/18 and 12/26\,
-  Gypsy Pearl on 12/19 and 12/23\, The 78s on Sunday 12/20\, Ronnie Presle
- y on 12/22\, John Keuler on Sunday 12/27 and the Axl Steele Duo on 12/29 
- and 12/30. Most sets run 4:00 PM to 8:00 PM\, and the Sunday sets run 1:0
- 0 PM to 5:00 PM.\nPrice: not published by the venue\, so confirm before y
- ou go\nArea: Destin & Fort Walton\nTimes: Friday 12/18 to Wednesday 12/30
-  · 4:00 PM to 8:00 PM\, Sundays 1:00 PM to 5:00 PM\nChecked against the 
- venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-lu
- lus-destin-music-1218.html
-LOCATION:LuLu's Destin\, 4607 Legendary Marina Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-lulus-destin-music-1218.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_twist_pensacola_lighted_palms_at_sunset_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T180000
-DTEND:20261227T200000
-SUMMARY:🎓 Lighted Palms at Sunset painting class at Painting with a Twi
- st Pensacola
-DESCRIPTION:Painting with a Twist Pensacola hosts Lighted Palms at Sunset\
- , a two hour guided painting class\, on Sunday 12/27 from 6:00 PM to 8:00
-  PM. A studio artist leads the whole room through the painting step by st
- ep\, and no experience is needed. Evening events are for ages 18 and up\,
-  and ages 15 to 17 are welcome with a paid adult. The studio is licensed 
- to serve beer and wine to guests 21 and older\, and outside alcohol is no
- t allowed.\nPrice: from $40\nArea: Pensacola\nTimes: Sunday 12/27 · 6:00
-  PM to 8:00 PM\nChecked against the venue's own page on 2026-12-23\nhttps
- ://coastaleventures.com/events/ev-twist-pensacola-lighted-palms-at-sunset
- -1227.html
-LOCATION:Painting with a Twist Pensacola\, 4771 Bayou Blvd Suite C11\, Pen
- sacola\, FL 32503
-URL:https://coastaleventures.com/events/ev-twist-pensacola-lighted-palms-a
- t-sunset-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_twist_fwb_stormy_seaoats_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T150000
-DTEND:20261227T170000
-SUMMARY:🎓 Stormy Seaoats painting class at Painting with a Twist Fort W
- alton Beach
-DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Stormy Seaoats
- \, a two hour guided painting class\, on Sunday 12/27 from 3:00 PM to 5:0
- 0 PM. A studio artist leads the whole room through the painting step by s
- tep\, and no experience is needed. Painters must be 16 or older. Guests b
- ring their own drinks and snacks\, and the studio supplies cups and bottl
- e openers.\nPrice: from $30\nArea: Destin & Fort Walton\nTimes: Sunday 12
- /27 · 3:00 PM to 5:00 PM\nChecked against the venue's own page on 2026-1
- 2-14\nhttps://coastaleventures.com/events/ev-twist-fwb-stormy-seaoats-122
- 7.html
+UID:ev_twist_fwb_a_new_day_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T150000
+DTEND:20270103T170000
+SUMMARY:🎓 A New Day painting class at Painting with a Twist Fort Walton
+  Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts A New Day\, a 
+ two hour guided painting class\, on Sunday 1/3 from 3:00 PM to 5:00 PM. A
+  studio artist leads the whole room through the painting step by step\, a
+ nd no experience is needed. Painters must be 16 or older. Guests bring th
+ eir own drinks and snacks\, and the studio supplies cups and bottle opene
+ rs.\nPrice: from $30\nArea: Destin & Fort Walton\nTimes: Sunday 1/3 · 3:
+ 00 PM to 5:00 PM\nChecked against the venue's own page on 2026-12-14\nhtt
+ ps://coastaleventures.com/events/ev-twist-fwb-a-new-day-0103.html
 LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-twist-fwb-stormy-seaoats-1227.h
- tml
+URL:https://coastaleventures.com/events/ev-twist-fwb-a-new-day-0103.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_weber_holiday_day_skates_1221-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261231
-SUMMARY:🏅 Holiday Day Skates at Weber's Skate World
-DESCRIPTION:Weber's Skate World in Milton opens for daytime skating on six
-  days of the Christmas break\, from noon to 3:00 PM. Those days are Decem
- ber 21\, 22\, 23\, 28\, 29 and 30. Admission is $11 plus skate rental\, s
- o it works for a school break afternoon.\nPrice: from $11\nArea: Milton &
-  Pace\nTimes: 12/21\, 12/22\, 12/23\, 12/28\, 12/29 and 12/30 · 12:00 PM
-  to 3:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps://
- coastaleventures.com/events/ev-weber-holiday-day-skates-1221.html
-LOCATION:Weber's Skate World\, 6056 Stewart St\, Milton\, FL 32570
-URL:https://coastaleventures.com/events/ev-weber-holiday-day-skates-1221.h
- tml
+UID:ev_seville_bare_ball_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T200000
+DTEND:20270104T020000
+SUMMARY:🎵 2027 B.A.R.E. Ball at Seville Quarter
+DESCRIPTION:Seville Quarter throws a New Year's Eve style gala on Sunday\,
+  January 3\, made for bar and restaurant workers who spent the holidays s
+ erving everyone else. The page lists live entertainment\, a cocktail buff
+ et\, free top-shelf well drinks\, an All Star DJ Showcase in Phineas Phog
+ g's and a balloon drop countdown at midnight. Tickets are $80 per person.
+  Black tie is preferred and jeans are out.\nPrice: from $80\nArea: Pensac
+ ola\nTimes: Sunday 1/3 · 8:00 PM to 2:00 AM\nChecked against the venue's
+  own page on 2026-12-21\nhttps://coastaleventures.com/events/ev-seville-b
+ are-ball-0103.html
+LOCATION:Seville Quarter\, 130 E Government St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-seville-bare-ball-0103.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_crescent_gulf_coast_comedy_showcase_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T180000
-DTEND:20261227T200000
-SUMMARY:🎨 Gulf Coast Comedy Showcase at Crescent Theater
-DESCRIPTION:Whipper Snapper Comedy presents the Gulf Coast Comedy Showcase
- \, hosted by Carson Taylor\, at the Crescent Theater in downtown Mobile. 
- Four Gulf Coast comics share one stage for one ticket price. Guests must 
- be 18 or older.\nPrice: from $10\nArea: Mobile & Baldwin County\nTimes: S
- unday 12/27 · 6:00 PM (doors 5:00 PM)\nChecked against the venue's own p
- age on 2026-12-14\nhttps://coastaleventures.com/events/ev-crescent-gulf-c
- oast-comedy-showcase-1227.html
-LOCATION:Crescent Theater\, 208 Dauphin St\, Mobile\, AL 36602
-URL:https://coastaleventures.com/events/ev-crescent-gulf-coast-comedy-show
- case-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_navarre_ropes_course_holiday_days_1226-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T120000
-DTEND:20261227T180000
-SUMMARY:🧸 Ropes course holiday days at Navarre Family Watersports
-DESCRIPTION:Check the venue's Facebook first. Navarre Family Watersports p
- osted that its ropes course opens for four holiday days\, December 26\, 2
- 7 and 30 and January 2\, from noon to 6 PM\, with the last climber going 
- up at 5 PM.\nPrice: not published by the venue\, so confirm before you go
- \nArea: Gulf Breeze & Navarre\nTimes: Open 12:00 PM to 6:00 PM\, Last cli
- mb goes up at 5:00 PM\, Only Dec 26 · 27 · 30 and Jan 2\nhttps://coasta
- leventures.com/events/ev-navarre-ropes-course-holiday-days-1226.html
-LOCATION:Navarre Family Watersports\, 8671 Navarre Pkwy\, Navarre\, FL 325
- 66
-URL:https://coastaleventures.com/events/ev-navarre-ropes-course-holiday-da
- ys-1226.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_destin_commons_gingerbread_friends_tree_1231-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270101
-SUMMARY:🎄 Gingerbread Friends and the 50-foot Christmas tree at Destin 
- Commons
-DESCRIPTION:Destin Commons has larger-than-life Gingerbread Friends on The
-  Lawn through December 31\, set up as a holiday photo spot for kids and f
- amilies. The center's blog also points to a lit 50-foot Christmas tree at
-  the heart of the center. The pages list no admission price.\nPrice: not 
- published by the venue\, so confirm before you go\nArea: Destin & Fort Wa
- lton\nTimes: Now through Thursday 12/31 · The Lawn\nChecked against the 
- venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/ev-de
- stin-commons-gingerbread-friends-tree-1231.html
-LOCATION:Destin Commons\, 4100 Legendary Drive\, Destin\, FL 32541
-URL:https://coastaleventures.com/events/ev-destin-commons-gingerbread-frie
- nds-tree-1231.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_baytowne_on_ice_1101-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270208
-SUMMARY:🧸 Baytowne On Ice: seasonal ice skating
-DESCRIPTION:Baytowne On Ice is the village's outdoor winter rink\, open th
- rough Sunday\, February 7. A 90-minute skate is $15 and skate rental is $
- 3. Skaters must be at least 3 and fit the available skates\, and children
-  under 6 need a parent or adult family member with them. A waiver filled 
- out online skips the wait.\nPrice: from $3\nArea: Destin & Fort Walton\nT
- imes: Daily through 2/7 · hours vary\, see the rink calendar\nChecked ag
- ainst the venue's own page on 2026-12-14\nhttps://coastaleventures.com/ev
- ents/ev-baytowne-on-ice-1101.html
-LOCATION:The Village of Baytowne Wharf\, 9300 Emerald Coast Pkwy W\, Miram
- ar Beach\, FL 32550
-URL:https://coastaleventures.com/events/ev-baytowne-on-ice-1101.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_agc_zoo_keeper_talks_1214-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T091500
-DTEND:20261227T144500
-SUMMARY:🌿 Keeper Talks and Chats at the Alabama Gulf Coast Zoo
-DESCRIPTION:Zoo keepers give short talks all day. Daily on the zoo's sched
- ule: South American Adventure Bird Talk at 9:15 AM\, Animal Walkabout at 
- 10:45 AM\, a different Keeper Chat each day at 11 AM\, Bird Talk at 1 PM\
- , Animal Training Tales at 1:45 PM\, Aviary Feeding at 2:15 PM and Barn C
- hat at 2:45 PM. Weekday extras include Goat Agility\, Bobcat\, Baboon\, B
- ig Cat and Bear chats. The zoo says the keeper chats are included with re
- gular paid admission.\nPrice: from $15.95\nArea: Orange Beach & Gulf Shor
- es\nTimes: Daily · 9:15 AM to 2:45 PM\nChecked against the venue's own p
- age on 2026-12-14\nhttps://coastaleventures.com/events/ev-agc-zoo-keeper-
- talks-1214.html
-LOCATION:Alabama Gulf Coast Zoo\, 20499 Oak Road East\, Gulf Shores\, AL 3
- 6542
-URL:https://coastaleventures.com/events/ev-agc-zoo-keeper-talks-1214.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_ecsc_winter_workshops_1221-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261231
-SUMMARY:🧸 Winter Workshops at the Emerald Coast Science Center
-DESCRIPTION:The Emerald Coast Science Center runs Winter Workshops on Dece
- mber 21 to 23 and December 28 to 30\, with new activities each day to cel
- ebrate the season. The center is open 10 AM to 3 PM on those days. Regist
- ering online does not hold a spot\, but the center asks for an RSVP so it
-  can plan supplies.\nPrice: not published by the venue\, so confirm befor
- e you go\nArea: Destin & Fort Walton\nTimes: 12/21 to 12/23 and 12/28 to 
- 12/30 · 10:00 AM to 3:00 PM\nChecked against the venue's own page on 202
- 6-12-18\nhttps://coastaleventures.com/events/ev-ecsc-winter-workshops-122
- 1.html
-LOCATION:Emerald Coast Science Center\, 31 Memorial Parkway SW\, Fort Walt
- on Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-ecsc-winter-workshops-1221.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_gng_one_piece_st37_st38_release_1218-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261229
-SUMMARY:🧸 One Piece ST37 and ST38 release events at Gamers N Geeks
-DESCRIPTION:Gamers N Geeks in Mobile runs three One Piece Card Game releas
- e events for the ST37 and ST38 starter decks: Friday 12/18 at 7:30 PM\, M
- onday 12/21 at 6:00 PM and Monday 12/28 at 6:00 PM. Entry is $16.99\, the
-  price of the deck. Each event is limited to 16 players\, and players mus
- t apply on the Bandai TCG+ app to take part.\nPrice: from $16.99\nArea: M
- obile & Baldwin County\nTimes: Fri 12/18 · 7:30 PM\, Mon 12/21 · 6:00 P
- M\, Mon 12/28 · 6:00 PM\nChecked against the venue's own page on 2026-12
- -18\nhttps://coastaleventures.com/events/ev-gng-one-piece-st37-st38-relea
- se-1218.html
-LOCATION:Gamers N Geeks\, 5701 Moffett Rd Ste N\, Mobile\, AL 36618
-URL:https://coastaleventures.com/events/ev-gng-one-piece-st37-st38-release
- -1218.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_suds_elf_christmas_story_double_1226-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T183000
-DTEND:20261227T203000
-SUMMARY:🎄 Elf and A Christmas Story double feature at Suds N Cinema
-DESCRIPTION:Suds N Cinema runs Elf and then A Christmas Story back to back
-  on December 26 and 27\, starting at 6:30 PM\, for $5 total per ticket. B
- oth films are rated PG.\nPrice: from $5\nArea: Destin & Fort Walton\nTime
- s: Saturday 12/26 and Sunday 12/27 · 6:30 PM\nChecked against the venue'
- s own page on 2026-12-21\nhttps://coastaleventures.com/events/ev-suds-elf
- -christmas-story-double-1226.html
-LOCATION:Suds N Cinema\, 174 Miracle Strip Pkwy SE\, Fort Walton Beach\, F
- L 32548
-URL:https://coastaleventures.com/events/ev-suds-elf-christmas-story-double
- -1226.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_tropic_falls_christmas_break_1226-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T100000
-DTEND:20261227T180000
-SUMMARY:🧸 Tropic Falls open over the school holiday break at OWA
-DESCRIPTION:Tropic Falls\, OWA's indoor water park under a convertible roo
- f\, is open through the school holiday break\, closed December 24 and 25.
-  OWA's calendar lists 10 AM to 6 PM on Saturday Dec 26\, Sunday Dec 27\, 
- each weekday Dec 28 to Jan 1\, and Saturday and Sunday Jan 2 and 3.\nPric
- e: not published by the venue\, so confirm before you go\nArea: Orange Be
- ach & Gulf Shores\nTimes: Dec 26 to Jan 3 · 10:00 AM to 6:00 PM\nChecked
-  against the venue's own page on 2026-12-21\nhttps://coastaleventures.com
- /events/ev-tropic-falls-christmas-break-1226.html
-LOCATION:Tropic Falls at OWA\, 1501 S OWA Blvd\, Foley\, AL 36535
-URL:https://coastaleventures.com/events/ev-tropic-falls-christmas-break-12
- 26.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_groovy_goat_music_bingo_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T170000
-DTEND:20261227T200000
+UID:ev_groovy_goat_music_bingo_1227-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T170000
+DTEND:20270103T200000
 SUMMARY:🎲 Music Bingo at Groovy Goat\, OWA (Sundays)
 DESCRIPTION:Groovy Goat in Downtown OWA runs Music Bingo on Sunday evening
  s from 5 to 8 PM. OWA's calendar lists Dec 27 and Jan 3 in this window. T
@@ -786,162 +1885,130 @@ URL:https://coastaleventures.com/events/ev-groovy-goat-music-bingo-1227.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
-UID:ev_pbhl_ironman_4v4_cowley_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T140000
-DTEND:20261227T160000
-SUMMARY:🏅 4v4 Ironman roller hockey tournament at Cowley Park
-DESCRIPTION:Check the venue's Facebook first. A free 4v4 Ironman roller ho
- ckey tournament is posted for Sunday\, December 27\, at Cowley Park on Pe
- nsacola Beach. You sign up on your own\, four teams are picked at warm up
- \, and each plays three 10 minute games before the playoffs.\nPrice: Free
- \nArea: Pensacola Beach & Perdido\nTimes: Sunday 12/27 · warm up and pic
- k teams at 2:00 PM\, first puck drop at 2:30 PM\nhttps://coastaleventures
- .com/events/ev-pbhl-ironman-4v4-cowley-1227.html
-LOCATION:Cowley Park\, 920 Via De Luna Dr\, Pensacola Beach\, FL 32561
-URL:https://coastaleventures.com/events/ev-pbhl-ironman-4v4-cowley-1227.ht
- ml
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_lights_of_dauphin_island_scavenger_hunt_1224-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270101
-SUMMARY:🎄 Lights of Dauphin Island tree walk and scavenger hunt
-DESCRIPTION:Walk 17 decorated trees at Water Tower Plaza\, including a glo
- wing sea turtle tree and a Christmas Vacation tribute. The Dauphin Island
-  Chamber of Commerce offers a printable 15 clue scavenger hunt for kids a
- nd adults\, with an answer key. The Chamber says the display stays lit th
- roughout the holiday season.\nPrice: not published by the venue\, so conf
- irm before you go\nTimes: Lit through the holiday season · no nightly ho
- urs posted\nChecked against the venue's own page on 2026-12-24\nhttps://c
- oastaleventures.com/events/ev-lights-of-dauphin-island-scavenger-hunt-122
- 4.html
-LOCATION:Water Tower Plaza\, 914 Alabama Ave\, Dauphin Island\, AL 36528
-URL:https://coastaleventures.com/events/ev-lights-of-dauphin-island-scaven
- ger-hunt-1224.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_salt_hop_popup_karaoke_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T170000
-DTEND:20261227T190000
-SUMMARY:🎵 Pop-up karaoke at Salt Hop Brewing
-DESCRIPTION:Check the venue's Facebook first. The listing says Salt Hop Br
- ewing in Fort Walton Beach holds pop-up karaoke on Sunday\, December 27 a
- t 5 PM. It is family friendly and all ages are welcome. No price is liste
- d.\nPrice: not published by the venue\, so confirm before you go\nArea: D
- estin & Fort Walton\nTimes: Sunday 12/27 · 5:00 PM\nhttps://coastalevent
- ures.com/events/ev-salt-hop-popup-karaoke-1227.html
-LOCATION:Salt Hop Brewing Co.\, 196 Brooks St SE\, Fort Walton Beach\, FL 
- 32548
-URL:https://coastaleventures.com/events/ev-salt-hop-popup-karaoke-1227.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_chapter_co_harry_potter_watch_party_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T160000
-DTEND:20261227T180000
-SUMMARY:🧸 Harry Potter watch party at Chapter & Co Books\, free
-DESCRIPTION:Check the venue's Facebook first. The listing says Chapter & C
- o Books holds a free watch party for the first episode of the new Harry P
- otter series on Sunday\, December 27 at 4 PM inside La Calle Food Hall. A
-  game starts at 4:30 and the show at 5. The bar has themed drinks and but
- terbeer.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Sunday 12/27 ·
-  4:00 PM to 6:00 PM\nhttps://coastaleventures.com/events/ev-chapter-co-ha
- rry-potter-watch-party-1227.html
-LOCATION:Chapter & Co Books at La Calle Food Hall\, 125 Eglin Pkwy SE\, Fo
- rt Walton Beach\, FL 32548
-URL:https://coastaleventures.com/events/ev-chapter-co-harry-potter-watch-p
- arty-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_brickyard_coltrane_electronic_christmas_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T140000
-DTEND:20261227T160000
-SUMMARY:🎄 John Coltrane Electronic Christmas Party at The Brickyard
-DESCRIPTION:Check the venue's Facebook first. The listing says The Brickya
- rd in Mobile holds its yearly John Coltrane Electronic Christmas Party on
-  Sunday\, December 27. Doors open at 2 PM and live music starts at 8 PM. 
- No price is listed.\nPrice: not published by the venue\, so confirm befor
- e you go\nArea: Mobile & Baldwin County\nTimes: Sunday 12/27 · doors 2:0
- 0 PM\, music 8:00 PM\nhttps://coastaleventures.com/events/ev-brickyard-co
- ltrane-electronic-christmas-1227.html
-LOCATION:The Brickyard\, 266 Dauphin St\, Mobile\, AL 36602
-URL:https://coastaleventures.com/events/ev-brickyard-coltrane-electronic-c
- hristmas-1227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_docs_seafood_tim_robinson_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T170000
-DTEND:20261227T200000
-SUMMARY:🎵 Tim Robinson live on the lawn at Doc's Seafood & Steaks
-DESCRIPTION:Check the venue's Facebook first. The listing says Tim Robinso
- n plays live on the lawn at Doc's Seafood & Steaks in Orange Beach on Sun
- day\, December 27\, from 5 to 8 PM. No price is listed.\nPrice: not publi
- shed by the venue\, so confirm before you go\nArea: Orange Beach & Gulf S
- hores\nTimes: Sunday 12/27 · 5:00 PM to 8:00 PM\nhttps://coastaleventure
- s.com/events/ev-docs-seafood-tim-robinson-1227.html
-LOCATION:Doc's Seafood & Steaks\, 24221 Perdido Beach Blvd\, Orange Beach\
- , AL 36561
-URL:https://coastaleventures.com/events/ev-docs-seafood-tim-robinson-1227.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_baytowne_nights_of_lights_1224-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T200000
-DTEND:20261227T220000
-SUMMARY:🧸 Nights of Lights at Baytowne Wharf
-DESCRIPTION:A free light show plays on the village tree and the Events Pla
- za Lawn every night through December 31. There are three shows each night
- \, at 6\, 7 and 8 PM.\nPrice: not published by the venue\, so confirm bef
- ore you go\nArea: Destin & Fort Walton\nTimes: Nightly through 12/31 · s
- hows at 6:00\, 7:00 and 8:00 PM\nChecked against the venue's own page on 
- 2026-12-24\nhttps://coastaleventures.com/events/ev-baytowne-nights-of-lig
- hts-1224.html
-LOCATION:Events Plaza Lawn\, The Village of Baytowne Wharf\, 9300 Emerald 
- Coast Pkwy W\, Miramar Beach\, FL 32550
-URL:https://coastaleventures.com/events/ev-baytowne-nights-of-lights-1224.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_portside_cinema_sunday_movies_1227-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T120000
-DTEND:20261227T170000
-SUMMARY:🎬 Sunday movies at Portside Cinema\, NAS Pensacola
-DESCRIPTION:Portside Cinema lists five films on Sunday\, Dec 27\, starting
-  from noon to 5 PM\, including The Cat in the Hat (PG) at 2:30 PM. Adults
-  are $6\, ages 6-11 are $4 and 5 and under are free. Base access: open to
-  military\, DoD\, contractors and their dependents\, per the schedule.\nP
- rice: from $4\nArea: Pensacola\nTimes: Sunday 12/27 · shows 12:00 to 5:0
- 0 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coastal
- eventures.com/events/ev-portside-cinema-sunday-movies-1227.html
-LOCATION:Portside Cinema\, NAS Pensacola\, Saufley St\, Bldg 606\, Pensaco
- la\, FL 32508
-URL:https://coastaleventures.com/events/ev-portside-cinema-sunday-movies-1
- 227.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_tune_in_to_troon_lightshow_1205-2026-12-27@coast-guide
-DTSTAMP:20261227T000000Z
-DTSTART:20261227T180000
-DTEND:20261227T213000
-SUMMARY:🎄 Tune In To Troon Christmas Lightshow
-DESCRIPTION:A free home light show in Bluewater Bay\, with lights that dan
- ce to classic Christmas songs and modern mixes. The 30 minute show runs n
- ightly from 6 PM to 9:30 PM\, and the last one starts at 9 PM. Watch from
-  your car on 101.3 FM or stand roadside by the candy canes.\nPrice: Free\
- nArea: Destin & Fort Walton\nTimes: Nightly Dec 5 to Jan 6 · 6:00 PM to 
- 9:30 PM\nChecked against the venue's own page on 2026-12-24\nhttps://coas
- taleventures.com/events/ev-tune-in-to-troon-lightshow-1205.html
-LOCATION:1074 Troon Drive East\, Bluewater Bay\, 1074 Troon Dr E\, Nicevil
- le\, FL 32578
-URL:https://coastaleventures.com/events/ev-tune-in-to-troon-lightshow-1205
+UID:ev_trip_down_memory_lane_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T150000
+DTEND:20270103T170000
+SUMMARY:🎨 Trip Down Memory Lane at Brandon Styles Theater (Jan 3)
+DESCRIPTION:Brandon Styles performs the greatest hits of the 1950s\, 60s a
+ nd 70s in this musical show at his Foley theater. The show page lists Sun
+ day Jan 3 at 3 PM\, runs every other Sunday through Feb 28\, 2027\, and s
+ ays tickets start at $30. It is family friendly with no dress code or age
+  limits.\nPrice: from $30\nArea: Orange Beach & Gulf Shores\nTimes: Sunda
+ y 1/3 · 3:00 PM to 5:00 PM\nChecked against the venue's own page on 2026
+ -12-21\nhttps://coastaleventures.com/events/ev-trip-down-memory-lane-0103
  .html
+LOCATION:Brandon Styles Theater at OWA\, 101 South OWA Blvd\, Foley\, AL 3
+ 6535
+URL:https://coastaleventures.com/events/ev-trip-down-memory-lane-0103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_emerald_collectibles_pokemon_casual_league_0103-2027-01-03@coast-gu
+ ide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T130000
+DTEND:20270103T210000
+SUMMARY:🧸 Pokémon Casual League at Emerald Collectibles (Jan 3)
+DESCRIPTION:Emerald Collectibles in Pensacola holds a free Pokémon Casual
+  League on Sunday\, January 3 from 1 to 9 PM. It is the first event after
+  the shop's holiday break\, which runs December 24 through January 2.\nPr
+ ice: Free\nArea: Pensacola\nTimes: Sunday 1/3 · 1:00 PM to 9:00 PM\nChec
+ ked against the venue's own page on 2026-12-21\nhttps://coastaleventures.
+ com/events/ev-emerald-collectibles-pokemon-casual-league-0103.html
+LOCATION:Emerald Collectibles\, 6707 Plantation Rd\, Suite C1\, Pensacola\
+ , FL 32504
+URL:https://coastaleventures.com/events/ev-emerald-collectibles-pokemon-ca
+ sual-league-0103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_history_museum_free_first_sunday_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T130000
+DTEND:20270103T170000
+SUMMARY:📜 Free First Sunday at the History Museum of Mobile and Fort Co
+ nde (Jan 3)
+DESCRIPTION:Admission is free from 1 to 5 PM on Sunday\, January 3\, at th
+ ree historic sites in downtown Mobile: the History Museum of Mobile\, Col
+ onial Fort Conde and the Phoenix Fire Museum. The Oakleigh Belles lead li
+ ving history demonstrations at the museum\, and the Phoenix Fire Museum o
+ ffers architectural tours through the afternoon.\nPrice: Free\nArea: Mobi
+ le & Baldwin County\nTimes: Sunday 1/3 · 1:00 PM to 5:00 PM\nChecked aga
+ inst the venue's own page on 2026-12-21\nhttps://coastaleventures.com/eve
+ nts/ev-history-museum-free-first-sunday-0103.html
+LOCATION:History Museum of Mobile\, 111 S Royal St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-history-museum-free-first-sunda
+ y-0103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_3rd_planet_bluegrass_jam_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T120000
+DTEND:20270103T150000
+SUMMARY:🎵 Monthly bluegrass jam at 3rd Planet Brewing
+DESCRIPTION:Local hosts gather musicians from across north Florida for a m
+ onthly bluegrass jam in the Launchpad Room at 3rd Planet Brewing in Nicev
+ ille. Players bring mandolin\, fiddle\, guitar\, upright bass\, dobro and
+  banjo. The listing is for a jam session\, so expect a casual afternoon o
+ f picking.\nPrice: not published by the venue\, so confirm before you go\
+ nArea: Destin & Fort Walton\nTimes: Sunday 1/3 · 12:00 PM to 3:00 PM\nCh
+ ecked against the venue's own page on 2026-12-21\nhttps://coastaleventure
+ s.com/events/ev-3rd-planet-bluegrass-jam-0103.html
+LOCATION:3rd Planet Brewing\, 1400 E John Sims Parkway\, Niceville\, FL 32
+ 578
+URL:https://coastaleventures.com/events/ev-3rd-planet-bluegrass-jam-0103.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_surge_sensory_sunday_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T100000
+DTEND:20270103T120000
+SUMMARY:🧸 Sensory Sunday at Surge Adventure Park
+DESCRIPTION:Surge holds a quieter play session for children with special n
+ eeds on the first and third Sunday of the month. There is no loud music o
+ r flashing lights\, and the park is closed to the general public during i
+ t. The page lists $7.99 per person per hour.\nPrice: from $7.99\nTimes: S
+ unday 1/3 · 10:00 AM to 12:00 PM\nChecked against the venue's own page o
+ n 2026-12-24\nhttps://coastaleventures.com/events/ev-surge-sensory-sunday
+ -0103.html
+LOCATION:Surge Adventure Park\, 300 Mary Esther Blvd Ste 117\, Mary Esther
+ \, FL 32569
+URL:https://coastaleventures.com/events/ev-surge-sensory-sunday-0103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_windjammers_hippy_jim_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T120000
+DTEND:20270103T160000
+SUMMARY:🎵 Hippy Jim live at Windjammers on the Pier
+DESCRIPTION:Pensacola singer and songwriter Hippy Jim plays originals and 
+ covers on Navarre Beach from noon to 4 PM. It is the last show before Win
+ djammers closes January 4 through 17 for seasonal maintenance.\nPrice: no
+ t published by the venue\, so confirm before you go\nArea: Gulf Breeze & 
+ Navarre\nTimes: Sunday 1/3 · 12:00 PM to 4:00 PM\nChecked against the ve
+ nue's own page on 2026-12-24\nhttps://coastaleventures.com/events/ev-wind
+ jammers-hippy-jim-0103.html
+LOCATION:Windjammers on the Pier\, 8579 Gulf Blvd\, Navarre Beach\, FL 325
+ 66
+URL:https://coastaleventures.com/events/ev-windjammers-hippy-jim-0103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_icehouse_songwriter_sundays_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🎵 Songwriter Sundays at Icehouse Tap Room
+DESCRIPTION:Icehouse Tap Room opens its Songwriter Sundays competition on 
+ Sunday\, January 3. Ten local songwriters each play two original songs an
+ d tell the stories behind them\, and three judges award a $1\,000 prize. 
+ The start time and lineup are not posted yet.\nPrice: not published by th
+ e venue\, so confirm before you go\nArea: Orange Beach & Gulf Shores\nTim
+ es: Sunday 1/3 · start time not yet posted\nChecked against the venue's 
+ own page on 2026-12-24\nhttps://coastaleventures.com/events/ev-icehouse-s
+ ongwriter-sundays-0103.html
+LOCATION:Icehouse Tap Room\, 112 Windmill Ridge Road\, Gulf Shores\, AL 36
+ 542
+URL:https://coastaleventures.com/events/ev-icehouse-songwriter-sundays-010
+ 3.html
 END:VEVENT
 END:VCALENDAR
