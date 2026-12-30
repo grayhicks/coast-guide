@@ -3682,25 +3682,42 @@ html .hk:not(.hk_sitecards) .hk_nav.hk_nav.hk_nav.hk_nav .dock .fbar [data-testi
 .hk.hk.hk :is(.hk_c3findbar, .hk_c3gbar, .hk_c3btn, .hk_c3pill, .hk_insfrontk, .hk_calqb), .hk.hk.hk .hk_c3gs.on > .hk_c3key, .hk.hk.hk .hk_c3day.on .hk_c3dc { --k3-lip: 1px; --k3-e4: var(--k3-e3); --k3-e5: var(--k3-e3); --k3-e6: var(--k3-e3); }
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab { border-width: 1px; }
 .hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab::before { inset: -1px; border-width: 1px; background: var(--k3-tab-kf) padding-box, linear-gradient(180deg, var(--k3-tab-e1) 0, var(--k3-tab-e2) 35%, var(--k3-tab-e3) 100%) border-box; }
+.hk.hk .dock .hk_seg .hk_segb > .hk_tlab { translate: 0px -5px; }
+.hk.hk .dock .hk_seg .hk_segb > .si { translate: 0px -4.5px; }
+.hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on { overflow: visible; }
+.hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on .hk_tlab.hk_tlab::before { inset: -2px -2.5px -2.3px; transform: none; will-change: transform; border-radius: 8px 30px 15.5px 19.5px / 50% 45% 47.5% 47.5%; box-shadow: var(--k3-tab-ks), var(--k3-tab-bc); animation: 7.4s ease-in-out 0s infinite normal none running hk_tabbub_a, 7.4s ease-in-out -3.7s infinite normal none running hk_tabbub_b, 7.4s ease-in-out -1.85s infinite normal none running hk_tabbub_c, 7.4s ease-in-out -5.55s infinite normal none running hk_tabbub_d; }
+.hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on:first-child .hk_tlab.hk_tlab::before { left: calc(50% - 48.34px); right: calc(50% - 48.34px); }
+.hk.hk .hk_seg[data-off] .hk_segb.on .hk_tlab.hk_tlab::before { animation-play-state: paused; }
+@media (max-width: 359px){.hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on:first-child .hk_tlab { margin-left: 0px; margin-right: -2px; }}
+@media (max-width: 359px){.hk.hk:not(.hk_sitecards) .hk_seg .hk_segb.on:first-child .hk_tlab.hk_tlab::before { left: max(-2.67px, 50% - 45.17px); right: calc(50% - 45.17px); border-top-left-radius: 5.5px 50%; border-bottom-left-radius: 14.5px 47.5%; box-shadow: var(--k3-tab-ks), var(--k3-tab-bcn); animation-name: hk_tabbub_an, hk_tabbub_b, hk_tabbub_c, hk_tabbub_dn; }}
+.hk.hk.hk_still .hk_seg .hk_segb.on .hk_tlab.hk_tlab::before { animation: auto ease 0s 1 normal none running none !important; }
+@media (prefers-reduced-motion: reduce){html:not(.hk_mo) .hk.hk .hk_seg .hk_segb.on .hk_tlab.hk_tlab::before { animation: auto ease 0s 1 normal none running none !important; }}
 .hk.hk .dnx_home_t { text-box: cap alphabetic; padding-top: calc(-0.5cap + 0.5lh); padding-bottom: calc(-0.5cap + 0.5lh); }
 .hk.hk .dnx .dnx_tag.tap { padding-left: 7.2px; padding-right: 8.8px; }
-.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(343px, 289px) scale(1.7); }
-.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(358.6px, 220.3px) scale(1.5) translate(-333px, -248.6px); }
-@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(336px, 289px) scale(1.5); }}
-@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform: translate(348px, 228.4px) scale(1.3) translate(-333px, -248.6px); }}
-@media (max-width: 359.98px){.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(330px, 289px) scale(1.3); }}
-@media (max-width: 359.98px){.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform: translate(331px, 236.6px) scale(1.15) translate(-333px, -248.6px); }}
+.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(347.44px, 289px) scale(1.445); }
+.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(329.96px, 186.05px) scale(1.5) translate(-333px, -248.6px); }
+@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(339.92px, 289px) scale(1.275); }}
+@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform: translate(324.49px, 197.87px) scale(1.3) translate(-333px, -248.6px); }}
+@media (max-width: 359.98px){.hk .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(333.39px, 289px) scale(1.105); }}
+@media (max-width: 359.98px){.hk .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform: translate(320.02px, 209.56px) scale(1.15) translate(-333px, -248.6px); }}
 .hk .hero .crab[transform="translate(352 263.6) scale(0.6)"] { transform: translate(206px, 282px) scale(0.6); }
 .hk .hero .crab[transform="translate(376.5 272.4) scale(0.8)"] { transform: translate(384px, 272.4px) scale(0.8); }
-.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(343px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.7) translate(-325px, -289px); }
-.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(343px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.7) translate(-325px, -289px); }
-.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(343px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.7) translate(-325px, -289px); }
-@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(336px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.5) translate(-325px, -289px); }}
-@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(336px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.5) translate(-325px, -289px); }}
-@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(336px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.5) translate(-325px, -289px); }}
-@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
-@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
-@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(330px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.3) translate(-325px, -289px); }}
+.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(347.44px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.445) translate(-325px, -289px); }
+.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(347.44px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.445) translate(-325px, -289px); }
+.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(347.44px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.445) translate(-325px, -289px); }
+@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(339.92px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.275) translate(-325px, -289px); }}
+@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(339.92px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.275) translate(-325px, -289px); }}
+@media (min-width: 360px) and (max-width: 389.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(339.92px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.275) translate(-325px, -289px); }}
+@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(333.39px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.105) translate(-325px, -289px); }}
+@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(333.39px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.105) translate(-325px, -289px); }}
+@media (max-width: 359.98px){.hk .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(333.39px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(1.105) translate(-325px, -289px); }}
+.hero [id$="_ad-labels"] > text[x="314.4"][y="250.2"] { fill: var(--c7) !important; stroke: var(--cda) !important; fill-opacity: 1 !important; }
+.hero :is([id^="nhd_"], [id^="nhk_"])[id$="_ad-labels"] > text[x="314.4"][y="250.2"] { fill: rgb(7, 16, 31) !important; }
+.scene-stage .hero [id$="_ad-cooler-cart"] > g[transform="translate(325 289)"] { transform: translate(327.61px, 289px) scale(0.85); }
+.scene-stage .hero [id$="_ad-labels"] text[x="314.4"][y="250.2"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(317.32px, 226.9px) translate(-333px, -248.6px); }
+.scene-stage .hero [id$="_gh-shade"] use[transform="translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(327.61px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(0.85) translate(-325px, -289px); }
+.scene-stage .hero [id$="_gh-shade"] use[transform="translate(-0.75 0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-0.75px, 0.3px) translate(327.61px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(0.85) translate(-325px, -289px); }
+.scene-stage .hero [id$="_gh-shade"] use[transform="translate(0.75 -0.3) translate(325 289) matrix(1 0 0.92 -0.3 0 0) translate(-325 -289)"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(0.75px, -0.3px) translate(327.61px, 289px) matrix(1, 0, 0.92, -0.3, 0, 0) scale(0.85) translate(-325px, -289px); }
 .hk .hero [id$="_ad-night-ship"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-44.25px, 0px) translate(154.25px, 105.7px) scale(1.15) translate(-154.25px, -97.1px); }
 .hk .hero [id$="_ad-labels"] > text[x="120.6"][y="139.6"] { transform-box: view-box; transform-origin: 0px 0px; transform: translate(-44.25px, 0px) translate(154.25px, 105.7px) scale(1.15) translate(-154.25px, -103.1px); }
 .hk_nh svg :is([id$="_umbrella"], [id$="_chair"], [id$="_reader"], [id$="_reader-night"]) { display: none; }
@@ -5209,6 +5226,30 @@ html:not(#hk_d) body .hk.hk.hk.hk .card.card:not(.hk_sc) .hbody .meta .daterail 
   50% { transform: translate(4px, 0px) scale(1); opacity: 0.5; animation-timing-function: ease-out; }
   75% { transform: translate(0px, 0px) scale(0.8); opacity: 0.3; animation-timing-function: ease-in; }
   100% { transform: translate(-4px, 0px) scale(1); opacity: 0.5; }
+}
+@keyframes hk_tabbub_a { 
+  0%, 100% { border-top-left-radius: 8px 50%; }
+  50% { border-top-left-radius: 12px 46%; }
+}
+@keyframes hk_tabbub_b { 
+  0%, 100% { border-top-right-radius: 9px 50%; }
+  50% { border-top-right-radius: 30px 45%; }
+}
+@keyframes hk_tabbub_c { 
+  0%, 100% { border-bottom-right-radius: 9px 50%; }
+  50% { border-bottom-right-radius: 22px 45%; }
+}
+@keyframes hk_tabbub_d { 
+  0%, 100% { border-bottom-left-radius: 9px 50%; }
+  50% { border-bottom-left-radius: 30px 45%; }
+}
+@keyframes hk_tabbub_an { 
+  0%, 100% { border-top-left-radius: 5.5px 50%; }
+  50% { border-top-left-radius: 6.5px 46%; }
+}
+@keyframes hk_tabbub_dn { 
+  0%, 100% { border-bottom-left-radius: 8px 50%; }
+  50% { border-bottom-left-radius: 21px 45%; }
 }
 @keyframes hk_xmtw { 
   0% { opacity: 0.25; }
