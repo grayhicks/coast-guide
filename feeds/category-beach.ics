@@ -141,19 +141,38 @@ BEGIN:VEVENT
 UID:ev_polar_bear_plunge_pensacola_beach_0101-2027-01-01@coastaleventures.c
  om
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/Chicago:20270101T140000
+DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T150000
 SUMMARY:Polar Bear Plunge at Pensacola Beach
 LOCATION:The Sound\, Pensacola Beach\, 21 Via de Luna\, Pensacola Beach\, F
  L 32561
-DESCRIPTION:Friday 1/1 · 2:00 PM\n\nPensacola Beach starts the New Year wi
- th a plunge into the Santa Rosa Sound at 2 PM on January 1. The Santa Rosa
-  Island Authority calendar invites visitors to brave the cold and take a d
- ip. The page prints no entry fee and no meeting spot.\n\nPrice: No publish
- ed price\n\nDetails: https://coastaleventures.com/events/ev-polar-bear-plu
- nge-pensacola-beach-0101.html
+DESCRIPTION:Friday 1/1 · 12:00 PM to 3:00 PM · Plunge 2:00 PM\n\nPensacol
+ a Beach starts the New Year with a plunge into the Santa Rosa Sound at 2 P
+ M on January 1. The Santa Rosa Island Authority calendar invites visitors 
+ to brave the cold and take a dip. The beach chamber runs it from noon to 3
+  PM with Paradise Bar & Grill as host\, and registration opens at noon.\n\
+ nPrice: $15\n\nDetails: https://coastaleventures.com/events/ev-polar-bear-
+ plunge-pensacola-beach-0101.html
 URL:https://coastaleventures.com/events/ev-polar-bear-plunge-pensacola-beac
  h-0101.html
+CATEGORIES:Beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_flounders_polar_plunge_0101-2027-01-01@coastaleventures.com
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Chicago:20270101T130000
+DTEND;TZID=America/Chicago:20270101T140000
+SUMMARY:Polar Plunge at Flounder's Chowder House
+LOCATION:Flounder's Chowder House\, 800 Quietwater Beach Road\, Pensacola B
+ each\, FL 32561
+DESCRIPTION:Friday 1/1 · 1:00 PM\n\nCheck the venue's Facebook first. Flou
+ nder's Chowder House on Pensacola Beach holds its Polar Plunge at 1 PM on 
+ New Year's Day\, with a $500 costume contest. There is free beer\, free bl
+ ack-eyed peas and cornbread\, and free T-shirts while they last. DJ Avani 
+ plays that day.\n\nPrice: No published price\n\nDetails: https://coastalev
+ entures.com/events/ev-flounders-polar-plunge-0101.html
+URL:https://coastaleventures.com/events/ev-flounders-polar-plunge-0101.html
 CATEGORIES:Beach
 TRANSP:TRANSPARENT
 END:VEVENT
