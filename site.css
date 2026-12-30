@@ -1665,12 +1665,11 @@ section.band-cta.home-sec{padding:var(--s-6)}
 .take-h{margin:0 0 10px;font:800 var(--fs-kicker)/1 var(--font-sans);letter-spacing:.16em;
   text-transform:uppercase;color:var(--ink-3)}
 .take .btn{margin-top:0}
-.take-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
 
-@media (max-width:389px){ .take-row{grid-template-columns:minmax(0,1fr)} }
+.take-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.take-row > .take-b{flex:1 1 max(50% - 4px, 7.5em + 18px);white-space:nowrap}
 .take-b{display:inline-flex;align-items:center;justify-content:center;
   padding:10px 8px;line-height:1.2;text-align:center;text-decoration:none;overflow-wrap:anywhere}
-.take-b.wide{grid-column:1 / -1}
 .take-say{margin:8px 0 0;min-height:1.4em;color:var(--ink-2);font-size:var(--fs-small)}
 
 .acts-bill{position:relative;margin-top:var(--s-4);padding:var(--s-5) var(--s-5) var(--s-4);
