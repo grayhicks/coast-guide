@@ -2049,7 +2049,8 @@ main{flex:1 0 auto}
 
 
 .verify-note .note{color:var(--ink-2);font-size:var(--fs-small);line-height:1.55;margin:10px 0 0;
-  padding-left:0}
+  
+  padding-inline:calc(var(--s-4) + var(--s-1))}
 
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);
@@ -2274,6 +2275,8 @@ main > .wrap > section.home-sec:only-child .quick > .quick-card[href="thirty-a.h
   text-transform:uppercase;color:var(--ok-ink)}
 .verify-note .head svg{width:26px;height:26px;padding:5px;flex:none;
   background:var(--ok-wash);border:1px solid var(--ok-line);border-radius:50%}
+
+.verify-note .head .tick{stroke:var(--ok)}
 .verify-note > p{font-size:var(--fs-body)}
 .verify-note > p.not,.verify-note > p.note{font-size:var(--fs-small)}
 .verify-note .mono{color:var(--ok-ink);font-weight:700}
