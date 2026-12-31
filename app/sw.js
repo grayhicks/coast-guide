@@ -3,7 +3,7 @@
    plus a version.txt probe it deliberately never caches (see the note in the fetch handler).
    Nothing here reports anything anywhere, which is a product guarantee, not an implementation
    detail — gate_pwa.js asserts it against this file. */
-const CACHE = "gca-c7a0f1146fa9314c";
+const CACHE = "gca-f2ab6ea2d31a5dec";
 
  
 self.addEventListener("install", e => {
@@ -13,7 +13,7 @@ self.addEventListener("install", e => {
       if (!res || !res.ok) throw new Error("precache: index.html " + (res && res.status));
       /* put() twice off ONE response — clone before the body is consumed by the first put */
       return c.put("./index.html", res.clone()).then(() => c.put("./", res));
-    }).then(() => c.add("./app-c7a0f1146fa9314c.js")).then(() => c.add("./data-c7a0f1146fa9314c.js")).then(() => c.add(new Request("./app.webmanifest", { cache: "reload" })))
+    }).then(() => c.add("./app-f2ab6ea2d31a5dec.js")).then(() => c.add("./data-f2ab6ea2d31a5dec.js")).then(() => c.add(new Request("./app.webmanifest", { cache: "reload" })))
   ).then(() => self.skipWaiting()));
 });
 
