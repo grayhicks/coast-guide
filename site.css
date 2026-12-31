@@ -1915,10 +1915,11 @@ div.foot-fine{border-top:1px solid var(--line-soft);margin-top:var(--s-6);paddin
 }
 
 
+
 @media (max-width:900px){
-  .scene.band .scene-copy h1,
-  .scene.band .scene-copy .sub,
-  .scene.band .scene-copy .lead{max-width:calc(100% - 142px)}
+  .scene.band:not(.short) .scene-copy h1,
+  .scene.band:not(.short) .scene-copy .sub,
+  .scene.band:not(.short) .scene-copy .lead{max-width:calc(100% - 142px)}
 }
 
 @media (min-width:901px){
