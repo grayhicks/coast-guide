@@ -3747,6 +3747,21 @@ html.hk_xmas .hero.hk_nhon > .hk_xms::after { background-size: 103px 150px; opac
 @media (prefers-reduced-motion: no-preference){html.hk_xmas .hero.hk_nhon > .hk_xms::after { animation: hk_xmfall calc(14s * var(--gca-calm, 1)) linear infinite; }}
 @media (prefers-reduced-motion: reduce){html.hk_xmas .hero.hk_nhon > .hk_xms { display: none; }}
 html.hk_xmas .hero.zzz > .hk_xmg::before, html.hk_xmas .hero.zzz > .hk_xmg::after, html.hk_xmas .hero.zzz > .hk_xms::before, html.hk_xmas .hero.zzz > .hk_xms::after { animation: auto ease 0s 1 normal none running none; }
+.hk_xnd { display: none; }
+html.hk_xmas.hk_xny .hero.hk_nhon > .hk_xmg { --nu: calc(var(--xm-hh) / 298); width: calc(var(--nu) * 172); height: calc(var(--nu) * 27); margin-left: calc(var(--nu) * -86); background-image: var(--ny-day); }
+html.hk_xmas.hk_xny .hero.hk_nhon.ph-night > .hk_xmg { background-image: var(--ny-night); }
+html.hk_xmas.hk_xny .hero.hk_nhon > .hk_xmg::before, html.hk_xmas.hk_xny .hero.hk_nhon > .hk_xmg::after { background: var(--ny-glow-a) 50% 0/auto 100% no-repeat; }
+html.hk_xmas.hk_xny .hero.hk_nhon > .hk_xmg::after { background-image: var(--ny-glow-b); }
+html.hk_xny .hk_xmg > .hk_xnd { display: block; position: absolute; z-index: 1; top: calc(var(--nu) * 11.2); left: calc(50% - var(--nu) * 5.7); width: calc(var(--nu) * 11.4); height: calc(var(--nu) * 11.4); background: var(--ny-digits) calc(var(--d) * 100% / 9) 0/1000% 200% no-repeat; }
+html.hk_xny .ph-night > .hk_xmg > .hk_xnd { background-position-y: 100%; }
+html.hk_xny .hk_xmg > .hk_xnd:nth-child(1) { transform: translate(calc(var(--nu) * -25.8), calc(var(--nu) * -.2)); }
+html.hk_xny .hk_xmg > .hk_xnd:nth-child(2) { transform: translateX(calc(var(--nu) * -8.6)); }
+html.hk_xny .hk_xmg > .hk_xnd:nth-child(3) { transform: translateX(calc(var(--nu) * 8.6)); }
+html.hk_xny .hk_xmg > .hk_xnd:nth-child(4) { transform: translate(calc(var(--nu) * 25.8), calc(var(--nu) * -.2)); }
+@media (max-width: 374px){html.hk_xmas.hk_xny .hero.hk_nhon > .hk_xmg { width: calc(var(--nu) * 122); margin-left: calc(var(--nu) * -61); background-image: var(--ny-short-day); }}
+@media (max-width: 374px){html.hk_xmas.hk_xny .hero.hk_nhon.ph-night > .hk_xmg { background-image: var(--ny-short-night); }}
+@media (max-width: 374px){html.hk_xny .hk_xmg > .hk_xnd:nth-child(1) { transform: translate(calc(var(--nu) * -25.8), calc(var(--nu) * -.6)); }}
+@media (max-width: 374px){html.hk_xny .hk_xmg > .hk_xnd:nth-child(4) { transform: translate(calc(var(--nu) * 25.8), calc(var(--nu) * -.6)); }}
 @media (max-width: 437px){.hk_ts_lg .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
 @media (max-width: 494px){.hk_ts_xl .tabpanel .card:not(.hk_sc) .daterail { gap: 0px; }}
 .hk_fywplan.on .hk_fywt { text-decoration: underline rgb(79, 179, 172); text-underline-offset: 3px; }
