@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev_exploreum_noon_year_1231-2026-12-31@coastaleventures.com
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/Chicago:20261231T093000
-DTEND;TZID=America/Chicago:20261231T140000
-SUMMARY:Happy Noon Year at the Exploreum Science Center
-LOCATION:Exploreum Science Center\, 65 Government Street\, Mobile\, AL 3660
- 2
-DESCRIPTION:Thursday 12/31 · 9:30 AM to 2:00 PM\n\nThe Exploreum rings in 
- the New Year early\, at noon\, with element themed science demos\, hands-o
- n STEM activities and a family countdown to noon. The Elemental film plays
-  in the dome theater at 10:00 AM and 2:00 PM\, with advance tickets encour
- aged. Holly Jolly Snowcones are on sale\, and the museum closes at 2:00 PM
-  after the event.\n\nPrice: from $12\n\nDetails: https://coastaleventures.
- com/events/ev-exploreum-noon-year-1231.html
-URL:https://coastaleventures.com/events/ev-exploreum-noon-year-1231.html
-CATEGORIES:STEM and learning
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ev_ecsc_noon_years_eve_1231-2026-12-31@coastaleventures.com
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/Chicago:20261231T110000
-DTEND;TZID=America/Chicago:20261231T130000
-SUMMARY:Noon Year's Eve at the Emerald Coast Science Center
-LOCATION:Emerald Coast Science Center\, 31 Memorial Parkway SW\, Fort Walto
- n Beach\, FL 32548
-DESCRIPTION:Thursday 12/31 · 11:00 AM to 1:00 PM\n\nThis party is sold out
- . The Emerald Coast Science Center counts down to 2027 at noon instead of 
- midnight\, with no tickets at the door and no general admission while it r
- uns from 11 AM to 1 PM.\n\nPrice: from $15\n\nDetails: https://coastaleven
- tures.com/events/ev-ecsc-noon-years-eve-1231.html
-URL:https://coastaleventures.com/events/ev-ecsc-noon-years-eve-1231.html
-CATEGORIES:STEM and learning
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ev_quadrantids_0103-2027-01-03@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270105
 SUMMARY:Quadrantid meteor shower
@@ -78,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_ob_tech_class_ai_0104-2027-01-04@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270104T103000
 DTEND;TZID=America/Chicago:20270104T113000
 SUMMARY:Tech class on AI at the Orange Beach Public Library
@@ -94,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-05@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270105T160000
 DTEND;TZID=America/Chicago:20270105T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -111,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-01-07@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270107T101500
 DTEND;TZID=America/Chicago:20270107T111500
 SUMMARY:iPhone & iPad
@@ -129,7 +93,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-07@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270107T150000
 DTEND;TZID=America/Chicago:20270107T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -147,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_ob_3d_print_club_0108-2027-01-08@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270108T160000
 DTEND;TZID=America/Chicago:20270108T164500
 SUMMARY:3D Print Club at the Orange Beach Public Library
@@ -163,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-12@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270112T160000
 DTEND;TZID=America/Chicago:20270112T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -180,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-01-14@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270114T101500
 DTEND;TZID=America/Chicago:20270114T111500
 SUMMARY:iPhone & iPad
@@ -198,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-14@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270114T150000
 DTEND;TZID=America/Chicago:20270114T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -216,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_mary_esther_lego_free_play_0116-2027-01-16@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270116T100000
 DTEND;TZID=America/Chicago:20270116T120000
 SUMMARY:Lego Free Play at the Mary Esther Library
@@ -235,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_homeschool_explorations_sound_off_0111-2027-01-19@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270119T090000
 DTEND;TZID=America/Chicago:20270119T130000
 SUMMARY:Homeschool Explorations: Sound Off! at the Pensacola MESS Hall
@@ -254,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-19@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270119T160000
 DTEND;TZID=America/Chicago:20270119T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -271,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-01-21@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270121T101500
 DTEND;TZID=America/Chicago:20270121T111500
 SUMMARY:iPhone & iPad
@@ -289,7 +253,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-21@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270121T150000
 DTEND;TZID=America/Chicago:20270121T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -307,7 +271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-01-26@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270126T160000
 DTEND;TZID=America/Chicago:20270126T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -324,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-01-28@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270128T101500
 DTEND;TZID=America/Chicago:20270128T111500
 SUMMARY:iPhone & iPad
@@ -342,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-01-28@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270128T150000
 DTEND;TZID=America/Chicago:20270128T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -361,7 +325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_homeschool_explorations_watery_world_0201-2027-02-01@coastaleventure
  s.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270201T090000
 DTEND;TZID=America/Chicago:20270201T130000
 SUMMARY:Homeschool Explorations: Watery World at the Pensacola MESS Hall
@@ -380,7 +344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-02@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270202T160000
 DTEND;TZID=America/Chicago:20270202T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -397,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-02-04@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270204T101500
 DTEND;TZID=America/Chicago:20270204T111500
 SUMMARY:iPhone & iPad
@@ -415,7 +379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-04@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270204T150000
 DTEND;TZID=America/Chicago:20270204T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -433,7 +397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-09@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270209T160000
 DTEND;TZID=America/Chicago:20270209T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -450,7 +414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-02-11@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270211T101500
 DTEND;TZID=America/Chicago:20270211T111500
 SUMMARY:iPhone & iPad
@@ -468,7 +432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-11@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270211T150000
 DTEND;TZID=America/Chicago:20270211T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -486,7 +450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-16@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270216T160000
 DTEND;TZID=America/Chicago:20270216T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -503,7 +467,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-02-18@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270218T101500
 DTEND;TZID=America/Chicago:20270218T111500
 SUMMARY:iPhone & iPad
@@ -521,7 +485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-18@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270218T150000
 DTEND;TZID=America/Chicago:20270218T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -540,7 +504,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_bellingrath_naturenauts_soil_sleuths_0219-2027-02-19@coastaleventure
  s.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270219T100000
 DTEND;TZID=America/Chicago:20270219T110000
 SUMMARY:NatureNauts Academy: Soil Sleuths at Bellingrath
@@ -560,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-02-23@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270223T160000
 DTEND;TZID=America/Chicago:20270223T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -577,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-02-25@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270225T101500
 DTEND;TZID=America/Chicago:20270225T111500
 SUMMARY:iPhone & iPad
@@ -595,7 +559,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-02-25@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270225T150000
 DTEND;TZID=America/Chicago:20270225T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -613,7 +577,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-02@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270302T160000
 DTEND;TZID=America/Chicago:20270302T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -630,7 +594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-03-04@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270304T101500
 DTEND;TZID=America/Chicago:20270304T111500
 SUMMARY:iPhone & iPad
@@ -648,7 +612,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-04@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270304T150000
 DTEND;TZID=America/Chicago:20270304T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -667,7 +631,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_homeschool_explorations_explore_space_0308-2027-03-08@coastaleventur
  es.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270308T090000
 DTEND;TZID=America/Chicago:20270308T130000
 SUMMARY:Homeschool Explorations: Mission: Explore Space at the Pensacola ME
@@ -687,7 +651,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-09@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270309T160000
 DTEND;TZID=America/Chicago:20270309T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -704,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-03-11@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270311T101500
 DTEND;TZID=America/Chicago:20270311T111500
 SUMMARY:iPhone & iPad
@@ -722,7 +686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-11@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270311T150000
 DTEND;TZID=America/Chicago:20270311T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -740,7 +704,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-16@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270316T160000
 DTEND;TZID=America/Chicago:20270316T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -757,7 +721,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-03-18@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270318T101500
 DTEND;TZID=America/Chicago:20270318T111500
 SUMMARY:iPhone & iPad
@@ -775,7 +739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-18@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270318T150000
 DTEND;TZID=America/Chicago:20270318T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -793,7 +757,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-23@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270323T160000
 DTEND;TZID=America/Chicago:20270323T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -810,7 +774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_iphone_and_ipad_0903-2027-03-25@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270325T101500
 DTEND;TZID=America/Chicago:20270325T111500
 SUMMARY:iPhone & iPad
@@ -828,7 +792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_semmes_0910-2027-03-25@coastaleventures.c
  om
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270325T150000
 DTEND;TZID=America/Chicago:20270325T170000
 SUMMARY:Chess Club for Everyone at Semmes
@@ -846,7 +810,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_lego_fun_tuesday_at_semmes_0908-2027-03-30@coastaleventures.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270330T160000
 DTEND;TZID=America/Chicago:20270330T170000
 SUMMARY:LEGO Fun Tuesday at Semmes
@@ -862,9 +826,45 @@ CATEGORIES:STEM and learning
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_iphone_and_ipad_0903-2027-04-01@coastaleventures.com
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/Chicago:20270401T101500
+DTEND;TZID=America/Chicago:20270401T111500
+SUMMARY:iPhone & iPad
+LOCATION:Niceville Senior Center\, 201 Campbell Drive\, Niceville\, FL 3257
+ 8
+DESCRIPTION:Thursdays · 10:15 AM to 11:15 AM\n\nThis class at the Nicevill
+ e Senior Center walks members through iPhone and iPad navigation\, ways to
+  optimize the device and its online safety features. It runs Thursday mid 
+ morning and repeats on multiple Thursdays.\n\nPrice: No published price\n\
+ nDetails: https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+URL:https://coastaleventures.com/events/ev-iphone-and-ipad-0903.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_chess_club_for_everyone_at_semmes_0910-2027-04-01@coastaleventures.c
+ om
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/Chicago:20270401T150000
+DTEND;TZID=America/Chicago:20270401T170000
+SUMMARY:Chess Club for Everyone at Semmes
+LOCATION:Semmes Regional Library\, 9150 Moffett Road
+DESCRIPTION:Thursdays · 3:00 PM to 5:00 PM\n\nSemmes Regional Library host
+ s a chess club open to beginners and experienced players alike\, with the 
+ official listing describing it as designed for ages 6 and up. Sessions run
+  weekly on Thursdays\, so a new player can drop in without waiting for a f
+ resh start date.\n\nPrice: No published price\n\nDetails: https://coastale
+ ventures.com/events/ev-chess-club-for-everyone-at-semmes-0910.html
+URL:https://coastaleventures.com/events/ev-chess-club-for-everyone-at-semme
+ s-0910.html
+CATEGORIES:STEM and learning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_homeschool_explorations_explore_nature_0405-2027-04-05@coastaleventu
  res.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/Chicago:20270405T090000
 DTEND;TZID=America/Chicago:20270405T130000
 SUMMARY:Homeschool Explorations: Explore Nature at the Pensacola MESS Hall
