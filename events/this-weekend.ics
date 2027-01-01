@@ -31,7 +31,7 @@ DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
  ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
  t 25 minutes from the bridge.\nPrice: Free\nArea: Pensacola Beach & Perdi
  do\nTimes: Every weekend · evenings\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
+ e on 2026-12-31\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
  tml
 LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\, 
  FL 32561
@@ -111,7 +111,7 @@ DESCRIPTION:TBS Comics Pensacola lists a weekly Pokémon session on its ga
  s alike. The gaming page does not print an entry fee\, so ask when you ca
  ll.\nPrice: not published by the venue\, so confirm before you go\nArea: 
  Pensacola\nTimes: Fridays · 7:00 PM\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/ev-tbs-pensacola-pok
+ e on 2026-12-31\nhttps://coastaleventures.com/events/ev-tbs-pensacola-pok
  emon-league.html
 LOCATION:TBS Comics Pensacola\, 6873 North 9th Ave\, Pensacola\, FL 32504
 URL:https://coastaleventures.com/events/ev-tbs-pensacola-pokemon-league.ht
@@ -155,8 +155,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_painting_with_a_twist_pensacola_pa_1003-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART:20270101T110000
-DTEND:20270101T130000
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:🎨 Painting with a Twist Pensacola: paint-and-sip\, family paint
   days and date nights (weekly program)
 DESCRIPTION:Painting with a Twist Pensacola is an artist-led paint-and-sip
@@ -187,7 +187,7 @@ DESCRIPTION:TBS Comics Fort Walton Beach hosts weekly game nights at its s
  n at 6 PM\, and Friday has Magic Commander at 6 PM and Yu-Gi-Oh at 7 PM.\
  nPrice: not published by the venue\, so confirm before you go\nArea: Dest
  in & Fort Walton\nTimes: Game nights Monday\, Tuesday\, Wednesday and Fri
- day · from 5 PM\nChecked against the venue's own page on 2026-12-14\nhtt
+ day · from 5 PM\nChecked against the venue's own page on 2026-12-31\nhtt
  ps://coastaleventures.com/events/ev-tbs-comics-fort-walton-beach-weekl-10
  05.html
 LOCATION:TBS Comics Fort Walton Beach\, 550 Mary Esther Blvd\, Fort Walton
@@ -198,8 +198,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_flora_bama_polar_bear_dip_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Flora-Bama Polar Bear Dip
 DESCRIPTION:Groups and families gather on the beach behind the Flora-Bama 
  on New Year's Day and walk into the Gulf together at noon\, many in costu
@@ -616,8 +616,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_pier_plunge_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Navarre Beach Pier Plunge
 DESCRIPTION:Windjammers hosts a free New Year's Day plunge into the Gulf a
  t noon on Friday\, January 1\, on the beach beside the Navarre Beach Fish
@@ -883,6 +883,57 @@ URL:https://coastaleventures.com/events/ev-iconic-collectibles-card-show-0
  101.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_ajs_destin_cfp_quarterfinals_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T230000
+SUMMARY:🏅 New Year's Day football on the big screen at AJ's
+DESCRIPTION:AJ's on the Destin Harbor shows the playoff quarterfinals on i
+ ts Jumbotron on January 1. The Cotton Bowl is at 11 AM\, the Peach Bowl a
+ t 3 PM and the Rose Bowl at 7 PM.\nPrice: not published by the venue\, so
+  confirm before you go\nArea: Destin & Fort Walton\nTimes: Friday 1/1 · 
+ 11:00 AM to 11:00 PM\nChecked against the venue's own page on 2026-12-31\
+ nhttps://coastaleventures.com/events/ev-ajs-destin-cfp-quarterfinals-0101
+ .html
+LOCATION:AJ's Seafood & Oyster Bar\, 116 Harbor Blvd\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-ajs-destin-cfp-quarterfinals-01
+ 01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_kazoola_new_years_day_jump_off_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270102T020000
+SUMMARY:🍷 Kulture Friday on New Year's Day at Kazoola
+DESCRIPTION:Kazoola in Mobile starts the year with three DJs in three room
+ s on Friday\, January 1\, with free bites while they last\, a champagne t
+ oast and gumbo at midnight. It is for ages 21 and up.\nPrice: from $15\nA
+ rea: Mobile & Baldwin County\nTimes: Friday 1/1 · 8:00 PM to 2:00 AM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-kazoola-new-years-day-jump-off-0101.html
+LOCATION:Kazoola Eatery\, 558 Dauphin St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-kazoola-new-years-day-jump-off-
+ 0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ttm_bucket_pull_open_mic_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T220000
+SUMMARY:🎵 New Year's Day bucket pull open mic at Talk to the Moon
+DESCRIPTION:Talk to the Moon Comedy Club starts 2027 with a free open mic 
+ on Friday\, January 1\, at 8:00 PM. Comics try out new material\, anyone 
+ can sign up online or in person\, and each gets 5-7 minutes. The room is 
+ in the back of Mathieson Brewing Company.\nPrice: Free\nArea: Pensacola\n
+ Times: Friday 1/1 · 8:00 PM\nChecked against the venue's own page on 202
+ 6-12-31\nhttps://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-
+ 0101.html
+LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
+  500 E Heinberg St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-0101.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_palafox-2027-01-02@coast-guide
 DTSTAMP:20270102T000000Z
 DTSTART:20270102T090000
@@ -1046,8 +1097,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_make_your_own_glass_hot_glass_by_a_1007-2027-01-02@coast-guide
 DTSTAMP:20270102T000000Z
-DTSTART:20270102T170000
-DTEND:20270102T210000
+DTSTART:20270102T080000
+DTEND:20270102T110000
 SUMMARY:🎨 Make Your Own Glass (hot glass\, by appointment)
 DESCRIPTION:Make Your Own Glass is a hands-on hot glass session at First C
  ity Art Center in Pensacola\, where each participant makes a piece with a
@@ -1421,14 +1472,14 @@ DTEND:20270102T140000
 SUMMARY:🎨 All ages Open Studio at Painting with a Twist Fort Walton Bea
  ch
 DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Open Studio\, 
- a two hour guided painting class\, on Saturday 1/2 from 12:00 PM to 2:00 
- PM. Open Studio is a freestyle session where each guest paints a picture 
- of their own choice\, and the studio calls it not recommended for novice 
- painters. The artist gives written instructions and minimal help. The lis
- ting is marked all ages. No alcohol is allowed in the all ages classes.\n
- Price: from $37\nArea: Destin & Fort Walton\nTimes: Saturday 1/2 · 12:00
-  PM to 2:00 PM\nChecked against the venue's own page on 2026-12-28\nhttps
- ://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
+ a two hour painting session\, on Saturday 1/2 from 12:00 PM to 2:00 PM. O
+ pen Studio is a freestyle session where each guest paints a picture of th
+ eir own choice\, and the studio calls it not recommended for novice paint
+ ers. The artist gives written instructions and minimal help. The listing 
+ is marked all ages.\nPrice: from $37\nArea: Destin & Fort Walton\nTimes: 
+ Saturday 1/2 · 12:00 PM to 2:00 PM\nChecked against the venue's own page
+  on 2026-12-31\nhttps://coastaleventures.com/events/ev-twist-fwb-open-stu
+ dio-0102.html
 LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
 URL:https://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
@@ -1675,6 +1726,124 @@ DESCRIPTION:Members of the Escambia Amateur Astronomers Association set up
 LOCATION:Big Lagoon State Park\, 12301 Gulf Beach Hwy\, Pensacola\, FL 325
  07
 URL:https://coastaleventures.com/events/ev-big-lagoon-stargazing-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_aj_bayou_slingo_live_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎵 Saturday live music with Slingo at AJ's on the Bayou
+DESCRIPTION:Slingo plays live at AJ's on the Bayou in Fort Walton Beach on
+  Saturday\, January 2. The music runs from 5 to 9 PM.\nPrice: not publish
+ ed by the venue\, so confirm before you go\nArea: Destin & Fort Walton\nT
+ imes: Saturday 1/2 · 5:00 PM to 9:00 PM\nChecked against the venue's own
+  page on 2026-12-31\nhttps://coastaleventures.com/events/ev-aj-bayou-slin
+ go-live-0102.html
+LOCATION:AJ's on the Bayou\, 200 Eglin Pkwy NE\, Fort Walton Beach\, FL 32
+ 547
+URL:https://coastaleventures.com/events/ev-aj-bayou-slingo-live-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ajs_saturday_music_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎵 Saturday night live music at AJ's Oyster Shanty
+DESCRIPTION:AJ's Oyster Shanty on Okaloosa Island lists live music every S
+ aturday evening from 5:00 PM to 9:00 PM. Austin Jennings plays on January
+  2. No cover charge is posted\, so it works as a dinner and drinks stop w
+ ith music.\nPrice: not published by the venue\, so confirm before you go\
+ nArea: Destin & Fort Walton\nTimes: Saturdays · 5:00 PM to 9:00 PM\nChec
+ ked against the venue's own page on 2026-12-31\nhttps://coastaleventures.
+ com/events/ev-ajs-saturday-music-0102.html
+LOCATION:AJ's Oyster Shanty\, 108 Santa Rosa Blvd\, Fort Walton Beach\, FL
+  32548
+URL:https://coastaleventures.com/events/ev-ajs-saturday-music-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gng_riftbound_summoner_skirmish_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T110000
+DTEND:20270102T130000
+SUMMARY:👪 Riftbound Summoner Skirmish at Gamers N Geeks
+DESCRIPTION:Gamers N Geeks in Mobile hosts a Riftbound Summoner Skirmish. 
+ Sign ups start at 10 AM and the first round is at 11 AM. Entry is $15\, a
+  deck list is required and everyone gets a participation promo while the 
+ 32 last.\nPrice: from $15\nArea: Mobile & Baldwin County\nTimes: Saturday
+  1/2 · 11:00 AM · sign ups 10 AM\nChecked against the venue's own page 
+ on 2026-12-31\nhttps://coastaleventures.com/events/ev-gng-riftbound-summo
+ ner-skirmish-0102.html
+LOCATION:Gamers N Geeks\, 5701 Moffett Rd Ste N\, Mobile\, AL 36618
+URL:https://coastaleventures.com/events/ev-gng-riftbound-summoner-skirmish
+ -0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_oceanhour_bobsikes_cleanup_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T084500
+DTEND:20270102T104500
+SUMMARY:🤝 Ocean Hour beach cleanup at Bob Sikes South
+DESCRIPTION:Ocean Hour volunteers pick up litter on Pensacola Beach on Sat
+ urday morning\, January 2. Meet at 8:45 AM in the parking lot by the Bob 
+ Sikes Fishing Pier and the Grand Marlin. Cleanup supplies are provided\, 
+ so bring closed toe shoes\, water and sunscreen.\nPrice: Free\nArea: Pens
+ acola Beach & Perdido\nTimes: Saturday 1/2 · 8:45 AM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ oceanhour-bobsikes-cleanup-0102.html
+LOCATION:Bob Sikes Fishing Pier parking lot\, 400 Pensacola Beach Blvd\, P
+ ensacola Beach\, FL 32561
+URL:https://coastaleventures.com/events/ev-oceanhour-bobsikes-cleanup-0102
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T150000
+DTEND:20270102T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_portside_cinema_weekend_movies_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T120000
+DTEND:20270102T140000
+SUMMARY:🎬 Weekend movies at Portside Cinema\, NAS Pensacola
+DESCRIPTION:Two screens show movies from noon on Saturday and Sunday\, Jan
+ uary 2 and 3. Ratings run from PG to R\, so check the title before you br
+ ing kids. Base access: military\, DoD civilians\, contractors and their d
+ ependents.\nPrice: adult $6\nArea: Pensacola\nTimes: Saturday 1/2 and Sun
+ day 1/3 · 12:00 PM (first show)\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-portside-cinema-weeke
+ nd-movies-0102.html
+LOCATION:Portside Cinema\, Saufley St\, Bldg 606\, Pensacola\, FL 32508
+URL:https://coastaleventures.com/events/ev-portside-cinema-weekend-movies-
+ 0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_portside_cinema_weekend_movies_0102-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T120000
+DTEND:20270103T140000
+SUMMARY:🎬 Weekend movies at Portside Cinema\, NAS Pensacola
+DESCRIPTION:Two screens show movies from noon on Saturday and Sunday\, Jan
+ uary 2 and 3. Ratings run from PG to R\, so check the title before you br
+ ing kids. Base access: military\, DoD civilians\, contractors and their d
+ ependents.\nPrice: adult $6\nArea: Pensacola\nTimes: Saturday 1/2 and Sun
+ day 1/3 · 12:00 PM (first show)\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-portside-cinema-weeke
+ nd-movies-0102.html
+LOCATION:Portside Cinema\, Saufley St\, Bldg 606\, Pensacola\, FL 32508
+URL:https://coastaleventures.com/events/ev-portside-cinema-weekend-movies-
+ 0102.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seville_sundaybrunch-2027-01-03@coast-guide
@@ -2098,5 +2267,21 @@ LOCATION:Pensacola Greyhound Track and Poker Room\, 951 Dog Track Rd\, Pen
  sacola\, FL 32506
 URL:https://coastaleventures.com/events/ev-house-of-cards-greyhound-0103.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_dawns_ringing_in_january_worship_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T153000
+DTEND:20270103T183000
+SUMMARY:🎵 Ringing in January worship night from Dawn's Cafe
+DESCRIPTION:Dawn's Cafe brings back the seven Christian music performers w
+ ho have led its worship nights for one free afternoon at La Sala Event Ce
+ nter. Local vendors come too\, and charcuterie and coffee are provided.\n
+ Price: Free\nArea: Gulf Breeze & Navarre\nTimes: Sunday 1/3 · 3:30 PM to
+  6:30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coa
+ staleventures.com/events/ev-dawns-ringing-in-january-worship-0103.html
+LOCATION:La Sala Event Center\, 3352 Hwy 87 S\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-dawns-ringing-in-january-worshi
+ p-0103.html
 END:VEVENT
 END:VCALENDAR

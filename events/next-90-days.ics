@@ -372,8 +372,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_painting_with_a_twist_pensacola_pa_1003-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T110000
-DTEND:20261231T130000
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:🎨 Painting with a Twist Pensacola: paint-and-sip\, family paint
   days and date nights (weekly program)
 DESCRIPTION:Painting with a Twist Pensacola is an artist-led paint-and-sip
@@ -428,7 +428,7 @@ DESCRIPTION:TBS Comics Pensacola hosts weekly game nights at its shop on N
  tar Wars Unlimited\, Digimon and Magic Commander at 7 PM.\nPrice: not pub
  lished by the venue\, so confirm before you go\nArea: Pensacola\nTimes: G
  ame nights Monday\, Wednesday and Thursday · from 5 PM\nChecked against 
- the venue's own page on 2026-12-14\nhttps://coastaleventures.com/events/e
+ the venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/e
  v-tbs-comics-pensacola-weekly-game-n-1005.html
 LOCATION:TBS Comics Pensacola\, 6895 North 9th Ave\, Pensacola\, FL 32504
 URL:https://coastaleventures.com/events/ev-tbs-comics-pensacola-weekly-gam
@@ -445,7 +445,7 @@ DESCRIPTION:The Fleet Feet Pensacola Free Run Clubs meet Tuesday and Thurs
   club\, a 1-mile walk\, a 1.8-mile run or walk\, or a 5K. Thursday offers
   a 1-mile walk\, a 1.8-mile run or walk\, a 5K or a 10K. Both are free.\n
  Price: Free\nArea: Pensacola\nTimes: Tuesdays and Thursdays · 6:15 PM\nC
- hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ hecked against the venue's own page on 2026-12-31\nhttps://coastaleventur
  es.com/events/ev-fleet-feet-pensacola-free-run-club-1006.html
 LOCATION:Fleet Feet Pensacola\, 236 West Garden Street\, Unit 1\, Pensacol
  a\, FL 32502
@@ -3316,8 +3316,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_new_years_eve_fireworks_pensacola_beach_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20270101T000000
+DTEND:20270101T020000
 SUMMARY:🥳 New Year's Eve fireworks at the Pensacola Beach Boardwalk
 DESCRIPTION:A free midnight fireworks display lights up the Santa Rosa Sou
  nd over the Pensacola Beach Boardwalk on New Year's Eve. The beach chambe
@@ -5301,8 +5301,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_nye_fireworks_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20270101T000000
+DTEND:20270101T020000
 SUMMARY:🥳 New Year's Eve fireworks over Santa Rosa Sound at Navarre Bea
  ch
 DESCRIPTION:Santa Rosa County sets off a New Year's Eve fireworks show ove
@@ -5586,6 +5586,27 @@ URL:https://coastaleventures.com/events/ev-buzz-runners-beach-buzz-1203.ht
  ml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_twist_fwb_arctic_galaxy_0101-2026-12-31@coast-guide
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T150000
+DTEND:20261231T170000
+SUMMARY:🎓 Arctic Galaxy painting class at Painting with a Twist Fort Wa
+ lton Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Arctic Galaxy\
+ , a two hour guided painting class\, on Thursday 12/31 from 3:00 PM to 5:
+ 00 PM. Online booking is closed\, so call the studio to ask about a seat.
+  Painters must be 16 or older. Guests bring their own drinks and snacks\,
+  and the studio supplies cups and bottle openers. A DIY scented candle co
+ sts $15 a seat\, and candle makers arrive 30 minutes early.\nPrice: from 
+ $37\nArea: Destin & Fort Walton\nTimes: Thursday 12/31 · 3:00 PM to 5:00
+  PM\nChecked against the venue's own page on 2026-12-31\nhttps://coastale
+ ventures.com/events/ev-twist-fwb-arctic-galaxy-0101.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-arctic-galaxy-0101.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_twist_fwb_better_together_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T100000
@@ -5596,11 +5617,11 @@ DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Better Togethe
  r\, a two hour guided painting class\, on Thursday 12/31 from 10:00 AM to
   12:00 PM. A studio artist leads the whole room through the painting step
   by step\, and no experience is needed. The class is open to all ages\, a
- nd every painter needs a paid seat. No alcohol is allowed in the all ages
-  classes.\nPrice: from $30\nArea: Destin & Fort Walton\nTimes: Thursday 1
- 2/31 · 10:00 AM to 12:00 PM\nChecked against the venue's own page on 202
- 6-12-31\nhttps://coastaleventures.com/events/ev-twist-fwb-better-together
- -1231.html
+ nd parents stay with minors. No alcohol is allowed in the all ages classe
+ s.\nPrice: from $30\nArea: Destin & Fort Walton\nTimes: Thursday 12/31 ·
+  10:00 AM to 12:00 PM\nChecked against the venue's own page on 2026-12-31
+ \nhttps://coastaleventures.com/events/ev-twist-fwb-better-together-1231.h
+ tml
 LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
 URL:https://coastaleventures.com/events/ev-twist-fwb-better-together-1231.
@@ -5754,7 +5775,7 @@ BEGIN:VEVENT
 UID:ev_fairhope_new_years_eve_celebration_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T203000
-DTEND:20261231T223000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve Celebration in Downtown Fairhope
 DESCRIPTION:Downtown Fairhope rings in 2027 on Thursday\, December 31\, wi
  th live music\, family activities\, a midnight ball drop and fireworks. F
@@ -6324,7 +6345,7 @@ BEGIN:VEVENT
 UID:ev_dauphin_island_casino_night_nye_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T183000
-DTEND:20261231T213000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve Vegas Casino Night on Dauphin Island
 DESCRIPTION:The Dauphin Island Chamber of Commerce holds its New Year's Ev
  e casino night on Thursday\, December 31\, with blackjack\, poker\, craps
@@ -6700,7 +6721,7 @@ BEGIN:VEVENT
 UID:ev_soundside_nye_party_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T180000
-DTEND:20261231T200000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve party at Soundside
 DESCRIPTION:Soundside in downtown Fort Walton Beach holds a New Year's Eve
   party from 6 PM to midnight. A $25 buffet is served from 6 to 10 PM.\nPr
@@ -6729,8 +6750,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_baytowne_nights_of_lights_1224-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
+DTSTART:20261231T180000
+DTEND:20261231T200000
 SUMMARY:🧸 Nights of Lights at Baytowne Wharf
 DESCRIPTION:A free light show plays on the village tree and the Events Pla
  za Lawn every night through December 31. There are three shows each night
@@ -6995,8 +7016,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_jacksons_steakhouse_nye_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
+DTSTART:20261231T170000
+DTEND:20261231T190000
 SUMMARY:🥳 New Year's Eve at Jackson's Steakhouse
 DESCRIPTION:Jackson's serves a special fixed price New Year's Eve menu on 
  Plaza Ferdinand with seatings at 5\, 7 and 9 PM. The three course menu is
@@ -7012,8 +7033,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_angelenas_nye_dinner_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T210000
-DTEND:20261231T230000
+DTSTART:20261231T170000
+DTEND:20261231T190000
 SUMMARY:🥳 New Year's Eve Dinner at Angelena's
 DESCRIPTION:Angelena's serves a fixed price Italian New Year's Eve dinner 
  with seatings at 5\, 7 and 9 PM. It is $125 per person before tax and tip
@@ -7198,7 +7219,7 @@ BEGIN:VEVENT
 UID:ev_st_sylvester_nye_party_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T173000
-DTEND:20261231T193000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve party at Saint Sylvester in Gulf Breeze
 DESCRIPTION:Check the venue's Facebook first. The listing says Saint Sylve
  ster in Gulf Breeze holds a New Year's Eve party from 5:30 PM on Thursday
@@ -7531,7 +7552,7 @@ BEGIN:VEVENT
 UID:ev_firehouse_wine_new_years_eve_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T183000
-DTEND:20261231T203000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve at Firehouse Wine Bar
 DESCRIPTION:A New Year's Eve party with good luck foods from around the wo
  rld\, such as champagne shrimp cocktail\, dumplings and pork empanadas. T
@@ -7562,8 +7583,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_lucky_strike_mobile_new_years_eve_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T010000
-DTEND:20261231T030000
+DTSTART:20261231T120000
+DTEND:20270101T010000
 SUMMARY:🥳 New Year's Eve bowling at Lucky Strike Mobile
 DESCRIPTION:Lucky Strike sells New Year's Eve lane packages with unlimited
   bowling\, shoes\, food and a toast. Family slots run noon to 2\, 2:30 to
@@ -7668,7 +7689,7 @@ BEGIN:VEVENT
 UID:ev_flounders_nye_cody_copeland_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T200000
-DTEND:20261231T220000
+DTEND:20270101T000000
 SUMMARY:🥳 New Year's Eve music at Flounder's with Cody Copeland
 DESCRIPTION:Flounder's Chowder House on Quietwater Beach has Cody Copeland
   playing live on New Year's Eve from 8 PM to midnight. The venue prints n
@@ -7703,8 +7724,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_crabs_noon_years_eve_beach_ball_drop_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20261231T120000
+DTEND:20261231T140000
 SUMMARY:🐚 Noon Year's Eve Beach Ball Drop at Crabs on Pensacola Beach
 DESCRIPTION:Crabs on Pensacola Beach drops beach balls at 12:00 PM sharp s
  o kids can ring in 2027 without staying up. There are children's holiday 
@@ -8066,8 +8087,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_sky_zone_new_years_eve_at_noon_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20261231T120000
+DTEND:20261231T140000
 SUMMARY:🥳 New Year's Eve at Noon at Sky Zone Pensacola
 DESCRIPTION:Sky Zone Pensacola counts down to noon on Thursday\, December 
  31\, so kids can welcome the new year at a family hour. The park's calend
@@ -8108,7 +8129,7 @@ DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
  ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
  t 25 minutes from the bridge.\nPrice: Free\nArea: Pensacola Beach & Perdi
  do\nTimes: Every weekend · evenings\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
+ e on 2026-12-31\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
  tml
 LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\, 
  FL 32561
@@ -8156,7 +8177,7 @@ DESCRIPTION:TBS Comics Pensacola lists a weekly Pokémon session on its ga
  s alike. The gaming page does not print an entry fee\, so ask when you ca
  ll.\nPrice: not published by the venue\, so confirm before you go\nArea: 
  Pensacola\nTimes: Fridays · 7:00 PM\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/ev-tbs-pensacola-pok
+ e on 2026-12-31\nhttps://coastaleventures.com/events/ev-tbs-pensacola-pok
  emon-league.html
 LOCATION:TBS Comics Pensacola\, 6873 North 9th Ave\, Pensacola\, FL 32504
 URL:https://coastaleventures.com/events/ev-tbs-pensacola-pokemon-league.ht
@@ -8210,7 +8231,7 @@ DESCRIPTION:TBS Comics Fort Walton Beach hosts weekly game nights at its s
  n at 6 PM\, and Friday has Magic Commander at 6 PM and Yu-Gi-Oh at 7 PM.\
  nPrice: not published by the venue\, so confirm before you go\nArea: Dest
  in & Fort Walton\nTimes: Game nights Monday\, Tuesday\, Wednesday and Fri
- day · from 5 PM\nChecked against the venue's own page on 2026-12-14\nhtt
+ day · from 5 PM\nChecked against the venue's own page on 2026-12-31\nhtt
  ps://coastaleventures.com/events/ev-tbs-comics-fort-walton-beach-weekl-10
  05.html
 LOCATION:TBS Comics Fort Walton Beach\, 550 Mary Esther Blvd\, Fort Walton
@@ -8221,8 +8242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_flora_bama_polar_bear_dip_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Flora-Bama Polar Bear Dip
 DESCRIPTION:Groups and families gather on the beach behind the Flora-Bama 
  on New Year's Day and walk into the Gulf together at noon\, many in costu
@@ -8474,8 +8495,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_pier_plunge_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Navarre Beach Pier Plunge
 DESCRIPTION:Windjammers hosts a free New Year's Day plunge into the Gulf a
  t noon on Friday\, January 1\, on the beach beside the Navarre Beach Fish
@@ -8651,6 +8672,57 @@ URL:https://coastaleventures.com/events/ev-iconic-collectibles-card-show-0
  101.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_ajs_destin_cfp_quarterfinals_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T110000
+DTEND:20270101T230000
+SUMMARY:🏅 New Year's Day football on the big screen at AJ's
+DESCRIPTION:AJ's on the Destin Harbor shows the playoff quarterfinals on i
+ ts Jumbotron on January 1. The Cotton Bowl is at 11 AM\, the Peach Bowl a
+ t 3 PM and the Rose Bowl at 7 PM.\nPrice: not published by the venue\, so
+  confirm before you go\nArea: Destin & Fort Walton\nTimes: Friday 1/1 · 
+ 11:00 AM to 11:00 PM\nChecked against the venue's own page on 2026-12-31\
+ nhttps://coastaleventures.com/events/ev-ajs-destin-cfp-quarterfinals-0101
+ .html
+LOCATION:AJ's Seafood & Oyster Bar\, 116 Harbor Blvd\, Destin\, FL 32541
+URL:https://coastaleventures.com/events/ev-ajs-destin-cfp-quarterfinals-01
+ 01.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_kazoola_new_years_day_jump_off_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270102T020000
+SUMMARY:🍷 Kulture Friday on New Year's Day at Kazoola
+DESCRIPTION:Kazoola in Mobile starts the year with three DJs in three room
+ s on Friday\, January 1\, with free bites while they last\, a champagne t
+ oast and gumbo at midnight. It is for ages 21 and up.\nPrice: from $15\nA
+ rea: Mobile & Baldwin County\nTimes: Friday 1/1 · 8:00 PM to 2:00 AM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-kazoola-new-years-day-jump-off-0101.html
+LOCATION:Kazoola Eatery\, 558 Dauphin St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-kazoola-new-years-day-jump-off-
+ 0101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ttm_bucket_pull_open_mic_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T220000
+SUMMARY:🎵 New Year's Day bucket pull open mic at Talk to the Moon
+DESCRIPTION:Talk to the Moon Comedy Club starts 2027 with a free open mic 
+ on Friday\, January 1\, at 8:00 PM. Comics try out new material\, anyone 
+ can sign up online or in person\, and each gets 5-7 minutes. The room is 
+ in the back of Mathieson Brewing Company.\nPrice: Free\nArea: Pensacola\n
+ Times: Friday 1/1 · 8:00 PM\nChecked against the venue's own page on 202
+ 6-12-31\nhttps://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-
+ 0101.html
+LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
+  500 E Heinberg St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-0101.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_palafox-2027-01-02@coast-guide
 DTSTAMP:20270102T000000Z
 DTSTART:20270102T090000
@@ -8772,8 +8844,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_make_your_own_glass_hot_glass_by_a_1007-2027-01-02@coast-guide
 DTSTAMP:20270102T000000Z
-DTSTART:20270102T170000
-DTEND:20270102T210000
+DTSTART:20270102T080000
+DTEND:20270102T110000
 SUMMARY:🎨 Make Your Own Glass (hot glass\, by appointment)
 DESCRIPTION:Make Your Own Glass is a hands-on hot glass session at First C
  ity Art Center in Pensacola\, where each participant makes a piece with a
@@ -9306,14 +9378,14 @@ DTEND:20270102T140000
 SUMMARY:🎨 All ages Open Studio at Painting with a Twist Fort Walton Bea
  ch
 DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Open Studio\, 
- a two hour guided painting class\, on Saturday 1/2 from 12:00 PM to 2:00 
- PM. Open Studio is a freestyle session where each guest paints a picture 
- of their own choice\, and the studio calls it not recommended for novice 
- painters. The artist gives written instructions and minimal help. The lis
- ting is marked all ages. No alcohol is allowed in the all ages classes.\n
- Price: from $37\nArea: Destin & Fort Walton\nTimes: Saturday 1/2 · 12:00
-  PM to 2:00 PM\nChecked against the venue's own page on 2026-12-28\nhttps
- ://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
+ a two hour painting session\, on Saturday 1/2 from 12:00 PM to 2:00 PM. O
+ pen Studio is a freestyle session where each guest paints a picture of th
+ eir own choice\, and the studio calls it not recommended for novice paint
+ ers. The artist gives written instructions and minimal help. The listing 
+ is marked all ages.\nPrice: from $37\nArea: Destin & Fort Walton\nTimes: 
+ Saturday 1/2 · 12:00 PM to 2:00 PM\nChecked against the venue's own page
+  on 2026-12-31\nhttps://coastaleventures.com/events/ev-twist-fwb-open-stu
+ dio-0102.html
 LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
 URL:https://coastaleventures.com/events/ev-twist-fwb-open-studio-0102.html
@@ -9720,6 +9792,188 @@ DESCRIPTION:Members of the Escambia Amateur Astronomers Association set up
 LOCATION:Big Lagoon State Park\, 12301 Gulf Beach Hwy\, Pensacola\, FL 325
  07
 URL:https://coastaleventures.com/events/ev-big-lagoon-stargazing-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_aj_bayou_slingo_live_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎵 Saturday live music with Slingo at AJ's on the Bayou
+DESCRIPTION:Slingo plays live at AJ's on the Bayou in Fort Walton Beach on
+  Saturday\, January 2. The music runs from 5 to 9 PM.\nPrice: not publish
+ ed by the venue\, so confirm before you go\nArea: Destin & Fort Walton\nT
+ imes: Saturday 1/2 · 5:00 PM to 9:00 PM\nChecked against the venue's own
+  page on 2026-12-31\nhttps://coastaleventures.com/events/ev-aj-bayou-slin
+ go-live-0102.html
+LOCATION:AJ's on the Bayou\, 200 Eglin Pkwy NE\, Fort Walton Beach\, FL 32
+ 547
+URL:https://coastaleventures.com/events/ev-aj-bayou-slingo-live-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ajs_saturday_music_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000
+DTEND:20270102T210000
+SUMMARY:🎵 Saturday night live music at AJ's Oyster Shanty
+DESCRIPTION:AJ's Oyster Shanty on Okaloosa Island lists live music every S
+ aturday evening from 5:00 PM to 9:00 PM. Austin Jennings plays on January
+  2. No cover charge is posted\, so it works as a dinner and drinks stop w
+ ith music.\nPrice: not published by the venue\, so confirm before you go\
+ nArea: Destin & Fort Walton\nTimes: Saturdays · 5:00 PM to 9:00 PM\nChec
+ ked against the venue's own page on 2026-12-31\nhttps://coastaleventures.
+ com/events/ev-ajs-saturday-music-0102.html
+LOCATION:AJ's Oyster Shanty\, 108 Santa Rosa Blvd\, Fort Walton Beach\, FL
+  32548
+URL:https://coastaleventures.com/events/ev-ajs-saturday-music-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gng_riftbound_summoner_skirmish_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T110000
+DTEND:20270102T130000
+SUMMARY:👪 Riftbound Summoner Skirmish at Gamers N Geeks
+DESCRIPTION:Gamers N Geeks in Mobile hosts a Riftbound Summoner Skirmish. 
+ Sign ups start at 10 AM and the first round is at 11 AM. Entry is $15\, a
+  deck list is required and everyone gets a participation promo while the 
+ 32 last.\nPrice: from $15\nArea: Mobile & Baldwin County\nTimes: Saturday
+  1/2 · 11:00 AM · sign ups 10 AM\nChecked against the venue's own page 
+ on 2026-12-31\nhttps://coastaleventures.com/events/ev-gng-riftbound-summo
+ ner-skirmish-0102.html
+LOCATION:Gamers N Geeks\, 5701 Moffett Rd Ste N\, Mobile\, AL 36618
+URL:https://coastaleventures.com/events/ev-gng-riftbound-summoner-skirmish
+ -0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_oceanhour_bobsikes_cleanup_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T084500
+DTEND:20270102T104500
+SUMMARY:🤝 Ocean Hour beach cleanup at Bob Sikes South
+DESCRIPTION:Ocean Hour volunteers pick up litter on Pensacola Beach on Sat
+ urday morning\, January 2. Meet at 8:45 AM in the parking lot by the Bob 
+ Sikes Fishing Pier and the Grand Marlin. Cleanup supplies are provided\, 
+ so bring closed toe shoes\, water and sunscreen.\nPrice: Free\nArea: Pens
+ acola Beach & Perdido\nTimes: Saturday 1/2 · 8:45 AM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ oceanhour-bobsikes-cleanup-0102.html
+LOCATION:Bob Sikes Fishing Pier parking lot\, 400 Pensacola Beach Blvd\, P
+ ensacola Beach\, FL 32561
+URL:https://coastaleventures.com/events/ev-oceanhour-bobsikes-cleanup-0102
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T150000
+DTEND:20270102T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T150000
+DTEND:20270109T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-16@coast-guide
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T150000
+DTEND:20270116T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T150000
+DTEND:20270123T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_delta_drifters_0102-2027-01-30@coast-guide
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T150000
+DTEND:20270130T180000
+SUMMARY:🎵 Delta Drifters live at Page & Palette
+DESCRIPTION:Delta Drifters plays live on Saturday afternoons at Page & Pal
+ ette\, the bookstore in downtown Fairhope. Brad Lawley leads the band.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Mobile
+  & Baldwin County\nTimes: Saturdays 1/2 to 1/30 · 3:00 PM to 6:00 PM\nCh
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
+ s.com/events/ev-pageandpalette-delta-drifters-0102.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-delta-drifters-0
+ 102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_portside_cinema_weekend_movies_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T120000
+DTEND:20270102T140000
+SUMMARY:🎬 Weekend movies at Portside Cinema\, NAS Pensacola
+DESCRIPTION:Two screens show movies from noon on Saturday and Sunday\, Jan
+ uary 2 and 3. Ratings run from PG to R\, so check the title before you br
+ ing kids. Base access: military\, DoD civilians\, contractors and their d
+ ependents.\nPrice: adult $6\nArea: Pensacola\nTimes: Saturday 1/2 and Sun
+ day 1/3 · 12:00 PM (first show)\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-portside-cinema-weeke
+ nd-movies-0102.html
+LOCATION:Portside Cinema\, Saufley St\, Bldg 606\, Pensacola\, FL 32508
+URL:https://coastaleventures.com/events/ev-portside-cinema-weekend-movies-
+ 0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_portside_cinema_weekend_movies_0102-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T120000
+DTEND:20270103T140000
+SUMMARY:🎬 Weekend movies at Portside Cinema\, NAS Pensacola
+DESCRIPTION:Two screens show movies from noon on Saturday and Sunday\, Jan
+ uary 2 and 3. Ratings run from PG to R\, so check the title before you br
+ ing kids. Base access: military\, DoD civilians\, contractors and their d
+ ependents.\nPrice: adult $6\nArea: Pensacola\nTimes: Saturday 1/2 and Sun
+ day 1/3 · 12:00 PM (first show)\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-portside-cinema-weeke
+ nd-movies-0102.html
+LOCATION:Portside Cinema\, Saufley St\, Bldg 606\, Pensacola\, FL 32508
+URL:https://coastaleventures.com/events/ev-portside-cinema-weekend-movies-
+ 0102.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seville_sundaybrunch-2027-01-03@coast-guide
@@ -10194,6 +10448,22 @@ LOCATION:Pensacola Greyhound Track and Poker Room\, 951 Dog Track Rd\, Pen
  sacola\, FL 32506
 URL:https://coastaleventures.com/events/ev-house-of-cards-greyhound-0103.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_dawns_ringing_in_january_worship_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T153000
+DTEND:20270103T183000
+SUMMARY:🎵 Ringing in January worship night from Dawn's Cafe
+DESCRIPTION:Dawn's Cafe brings back the seven Christian music performers w
+ ho have led its worship nights for one free afternoon at La Sala Event Ce
+ nter. Local vendors come too\, and charcuterie and coffee are provided.\n
+ Price: Free\nArea: Gulf Breeze & Navarre\nTimes: Sunday 1/3 · 3:30 PM to
+  6:30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coa
+ staleventures.com/events/ev-dawns-ringing-in-january-worship-0103.html
+LOCATION:La Sala Event Center\, 3352 Hwy 87 S\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-dawns-ringing-in-january-worshi
+ p-0103.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seville_barbingo-2027-01-04@coast-guide
@@ -10853,6 +11123,88 @@ URL:https://coastaleventures.com/events/ev-healing-waters-fly-fishing-pens
  acola-0104.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_molino_library_gadget_help_0104-2027-01-04@coast-guide
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🔬 Help for Holiday Gadgets at Molino Library
+DESCRIPTION:Got a new device as a gift and stuck on it? Stop by Molino Lib
+ rary for custom help.\nPrice: not published by the venue\, so confirm bef
+ ore you go\nTimes: Monday 1/4 and 1/11 · All day\nChecked against the ve
+ nue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-moli
+ no-library-gadget-help-0104.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-gadget-help-0104
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_gadget_help_0104-2027-01-11@coast-guide
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🔬 Help for Holiday Gadgets at Molino Library
+DESCRIPTION:Got a new device as a gift and stuck on it? Stop by Molino Lib
+ rary for custom help.\nPrice: not published by the venue\, so confirm bef
+ ore you go\nTimes: Monday 1/4 and 1/11 · All day\nChecked against the ve
+ nue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-moli
+ no-library-gadget-help-0104.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-gadget-help-0104
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_pet_snowman_0104-2027-01-04@coast-guide
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270131
+SUMMARY:👪 Adopt a Pet Snowman at Molino Library
+DESCRIPTION:Stop by Molino Library and adopt a little snowman friend. Take
+  it home and read to it all winter.\nPrice: not published by the venue\, 
+ so confirm before you go\nTimes: Monday 1/4 to Saturday 1/30 · All day\n
+ Checked against the venue's own page on 2026-12-31\nhttps://coastaleventu
+ res.com/events/ev-molino-library-pet-snowman-0104.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-pet-snowman-0104
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_lee_yankie_0104-2027-01-04@coast-guide
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T173000
+DTEND:20270104T193000
+SUMMARY:🎵 Lee Yankie live at Page & Palette
+DESCRIPTION:Lee Yankie plays live in the Book Cellar at Page & Palette\, t
+ he bookstore in downtown Fairhope. It is a Monday evening set\, from 5:30
+  to 7:30 PM.\nPrice: not published by the venue\, so confirm before you g
+ o\nArea: Mobile & Baldwin County\nTimes: Monday 1/4 · 5:30 PM to 7:30 PM
+ \nChecked against the venue's own page on 2026-12-31\nhttps://coastaleven
+ tures.com/events/ev-pageandpalette-lee-yankie-0104.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-lee-yankie-0104.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_highland_cow_0104-2027-01-04@coast-guide
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T183000
+DTEND:20270104T203000
+SUMMARY:🎓 Highland Cow painting class at Painting with a Twist Fort Wal
+ ton Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Highland Cow\,
+  a two hour guided painting class\, on Monday 1/4 from 6:30 PM to 8:30 PM
+ . A studio artist leads the whole room through the painting step by step\
+ , and no experience is needed. Painters must be 16 or older. Guests bring
+  their own drinks and snacks\, and the studio supplies cups and bottle op
+ eners. The studio lists it as a $5 off Manic Monday class.\nPrice: from $
+ 32\nArea: Destin & Fort Walton\nTimes: Monday 1/4 · 6:30 PM to 8:30 PM\n
+ Checked against the venue's own page on 2026-12-31\nhttps://coastaleventu
+ res.com/events/ev-twist-fwb-highland-cow-0104.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-highland-cow-0104.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_party_bridge_0901-2027-01-05@coast-guide
 DTSTAMP:20270105T000000Z
 DTSTART:20270105T090000
@@ -11315,7 +11667,7 @@ DESCRIPTION:Pensacola Mardi Gras runs a weekly Second Line on Tuesday even
  street are open for the rest of the evening. The dates are January 5\, 12
  \, 19 and 26 and February 2.\nPrice: not published by the venue\, so conf
  irm before you go\nArea: Pensacola\nTimes: Tuesdays 1/5 to 2/2 · 5:30 PM
- \nChecked against the venue's own page on 2026-12-14\nhttps://coastaleven
+ \nChecked against the venue's own page on 2026-12-31\nhttps://coastaleven
  tures.com/events/ev-pmg-second-line-tuesdays-0105.html
 LOCATION:Palafox Street\, downtown Pensacola\, Palafox Street\, Pensacola\
  , FL 32502
@@ -11747,6 +12099,359 @@ DESCRIPTION:Mary Gottschalk reviews The Loneliness of Sonia and Sunny by K
 LOCATION:Fairhope Public Library\, 501 Fairhope Avenue\, Fairhope\, AL 365
  32
 URL:https://coastaleventures.com/events/ev-fairhope-book-review-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-05@coast-guide
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T103000
+DTEND:20270105T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T103000
+DTEND:20270108T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T103000
+DTEND:20270112T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-15@coast-guide
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T103000
+DTEND:20270115T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-19@coast-guide
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T103000
+DTEND:20270119T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-22@coast-guide
+DTSTAMP:20270122T000000Z
+DTSTART:20270122T103000
+DTEND:20270122T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-26@coast-guide
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T103000
+DTEND:20270126T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_chair_workout_0105-2027-01-29@coast-guide
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T103000
+DTEND:20270129T123000
+SUMMARY:💪 Chair Workout at Molino Library
+DESCRIPTION:A gentle chair workout in the Molino Library auditorium on Tue
+ sday and Friday mornings. No experience is needed and all are welcome.\nP
+ rice: not published by the venue\, so confirm before you go\nTimes: Tuesd
+ ays and Fridays 1/5 to 1/29 · 10:30 AM\nChecked against the venue's own 
+ page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-library
+ -chair-workout-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-chair-workout-01
+ 05.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_fizzy_space_art_0105-2027-01-05@coast-guide
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T160000
+DTEND:20270105T180000
+SUMMARY:🔬 STEAM: Fizzy Space Art at Molino Library
+DESCRIPTION:Make planets\, stars and galaxies with fizzy reactions at Moli
+ no Library. It is an art and science session on a Tuesday at 4 PM.\nPrice
+ : not published by the venue\, so confirm before you go\nTimes: Tuesday 1
+ /5 · 4:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps:
+ //coastaleventures.com/events/ev-molino-library-fizzy-space-art-0105.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-fizzy-space-art-
+ 0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_nasp_library_quilted_tote_0105-2027-01-05@coast-guide
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T170000
+DTEND:20270105T183000
+SUMMARY:👪 Quilted Winter Tote Bag Craft at the NAS Pensacola Library
+DESCRIPTION:Decorate your own winter tote bag at the NAS Pensacola Library
+ . It is for ages 12 and up\, and you call to register. Base access: it is
+  not posted who may attend\, so ask when you call.\nPrice: not published 
+ by the venue\, so confirm before you go\nArea: Pensacola\nTimes: Tuesday 
+ 1/5 · 5:00 PM to 6:30 PM\nChecked against the venue's own page on 2026-1
+ 2-31\nhttps://coastaleventures.com/events/ev-nasp-library-quilted-tote-01
+ 05.html
+LOCATION:NAS Pensacola Library\, 250 Chambers Ave\, Bldg 634\, Pensacola\,
+  FL 32508
+URL:https://coastaleventures.com/events/ev-nasp-library-quilted-tote-0105.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-01-05@coast-guide
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T100000
+DTEND:20270105T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T100000
+DTEND:20270112T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-01-19@coast-guide
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T100000
+DTEND:20270119T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-01-26@coast-guide
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T100000
+DTEND:20270126T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-02-02@coast-guide
+DTSTAMP:20270202T000000Z
+DTSTART:20270202T100000
+DTEND:20270202T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-02-16@coast-guide
+DTSTAMP:20270216T000000Z
+DTSTART:20270216T100000
+DTEND:20270216T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-02-23@coast-guide
+DTSTAMP:20270223T000000Z
+DTSTART:20270223T100000
+DTEND:20270223T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-03-02@coast-guide
+DTSTAMP:20270302T000000Z
+DTSTART:20270302T100000
+DTEND:20270302T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-03-09@coast-guide
+DTSTAMP:20270309T000000Z
+DTSTART:20270309T100000
+DTEND:20270309T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-03-16@coast-guide
+DTSTAMP:20270316T000000Z
+DTSTART:20270316T100000
+DTEND:20270316T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-03-23@coast-guide
+DTSTAMP:20270323T000000Z
+DTSTART:20270323T100000
+DTEND:20270323T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_library_storytime_0105-2027-03-30@coast-guide
+DTSTAMP:20270330T000000Z
+DTSTART:20270330T100000
+DTEND:20270330T110000
+SUMMARY:📖 Storytime at the Orange Beach Public Library
+DESCRIPTION:Stories\, songs\, bubbles and a craft for children ages 0 to 5
+  at the Orange Beach Public Library. Caregivers stay and join in.\nPrice:
+  not published by the venue\, so confirm before you go\nArea: Orange Beac
+ h & Gulf Shores\nTimes: Tuesdays 1/5 to 3/30 · 10:00 AM to 11:00 AM\nChe
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
+ .com/events/ev-ob-library-storytime-0105.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-library-storytime-0105.html
 END:VEVENT
 BEGIN:VEVENT
 UID:nl_seville_nochetropical-2027-01-06@coast-guide
@@ -12344,7 +13049,7 @@ DESCRIPTION:Local comics try out new material on the club's stage every We
   gives each comic five minutes and caps the list at 16. The Thursday mic 
  is open to everyone who signs up. The club asks for ages 18 and up.\nPric
  e: Free\nArea: Pensacola\nTimes: Wednesdays and Thursdays · 7:00 PM\nChe
- cked against the venue's own page on 2026-12-14\nhttps://coastaleventures
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
  .com/events/ev-ttm-free-open-mics-1209.html
 LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
   500 E Heinberg St\, Pensacola\, FL 32502
@@ -12703,6 +13408,130 @@ URL:https://coastaleventures.com/events/ev-makery-king-cake-class-0106.htm
  l
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_century_library_puzzles_0106-2027-01-06@coast-guide
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:👪 Puzzle Day at Century Library
+DESCRIPTION:Jigsaw puzzles are out at Century Library every Wednesday. Sit
+  down and help solve one any time the library is open.\nPrice: not publis
+ hed by the venue\, so confirm before you go\nTimes: Wednesdays 1/6 to 1/2
+ 7 · All day\nChecked against the venue's own page on 2026-12-31\nhttps:/
+ /coastaleventures.com/events/ev-century-library-puzzles-0106.html
+LOCATION:Century Library\, 7991 N. Century Blvd.\, Century\, FL 32535
+URL:https://coastaleventures.com/events/ev-century-library-puzzles-0106.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_century_library_puzzles_0106-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:👪 Puzzle Day at Century Library
+DESCRIPTION:Jigsaw puzzles are out at Century Library every Wednesday. Sit
+  down and help solve one any time the library is open.\nPrice: not publis
+ hed by the venue\, so confirm before you go\nTimes: Wednesdays 1/6 to 1/2
+ 7 · All day\nChecked against the venue's own page on 2026-12-31\nhttps:/
+ /coastaleventures.com/events/ev-century-library-puzzles-0106.html
+LOCATION:Century Library\, 7991 N. Century Blvd.\, Century\, FL 32535
+URL:https://coastaleventures.com/events/ev-century-library-puzzles-0106.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_century_library_puzzles_0106-2027-01-20@coast-guide
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:👪 Puzzle Day at Century Library
+DESCRIPTION:Jigsaw puzzles are out at Century Library every Wednesday. Sit
+  down and help solve one any time the library is open.\nPrice: not publis
+ hed by the venue\, so confirm before you go\nTimes: Wednesdays 1/6 to 1/2
+ 7 · All day\nChecked against the venue's own page on 2026-12-31\nhttps:/
+ /coastaleventures.com/events/ev-century-library-puzzles-0106.html
+LOCATION:Century Library\, 7991 N. Century Blvd.\, Century\, FL 32535
+URL:https://coastaleventures.com/events/ev-century-library-puzzles-0106.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_century_library_puzzles_0106-2027-01-27@coast-guide
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:👪 Puzzle Day at Century Library
+DESCRIPTION:Jigsaw puzzles are out at Century Library every Wednesday. Sit
+  down and help solve one any time the library is open.\nPrice: not publis
+ hed by the venue\, so confirm before you go\nTimes: Wednesdays 1/6 to 1/2
+ 7 · All day\nChecked against the venue's own page on 2026-12-31\nhttps:/
+ /coastaleventures.com/events/ev-century-library-puzzles-0106.html
+LOCATION:Century Library\, 7991 N. Century Blvd.\, Century\, FL 32535
+URL:https://coastaleventures.com/events/ev-century-library-puzzles-0106.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_family_storytime_0106-2027-01-06@coast-guide
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T103000
+DTEND:20270106T123000
+SUMMARY:📖 Family Storytime at Molino Library
+DESCRIPTION:Stories\, songs and movement on Wednesday mornings at Molino L
+ ibrary. The library suggests it for ages 2-5 with their caregivers.\nPric
+ e: not published by the venue\, so confirm before you go\nTimes: Wednesda
+ ys 1/6 to 1/27 · 10:30 AM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-molino-library-family-story
+ time-0106.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-family-storytime
+ -0106.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_family_storytime_0106-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T103000
+DTEND:20270113T123000
+SUMMARY:📖 Family Storytime at Molino Library
+DESCRIPTION:Stories\, songs and movement on Wednesday mornings at Molino L
+ ibrary. The library suggests it for ages 2-5 with their caregivers.\nPric
+ e: not published by the venue\, so confirm before you go\nTimes: Wednesda
+ ys 1/6 to 1/27 · 10:30 AM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-molino-library-family-story
+ time-0106.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-family-storytime
+ -0106.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_family_storytime_0106-2027-01-20@coast-guide
+DTSTAMP:20270120T000000Z
+DTSTART:20270120T103000
+DTEND:20270120T123000
+SUMMARY:📖 Family Storytime at Molino Library
+DESCRIPTION:Stories\, songs and movement on Wednesday mornings at Molino L
+ ibrary. The library suggests it for ages 2-5 with their caregivers.\nPric
+ e: not published by the venue\, so confirm before you go\nTimes: Wednesda
+ ys 1/6 to 1/27 · 10:30 AM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-molino-library-family-story
+ time-0106.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-family-storytime
+ -0106.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_family_storytime_0106-2027-01-27@coast-guide
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T103000
+DTEND:20270127T123000
+SUMMARY:📖 Family Storytime at Molino Library
+DESCRIPTION:Stories\, songs and movement on Wednesday mornings at Molino L
+ ibrary. The library suggests it for ages 2-5 with their caregivers.\nPric
+ e: not published by the venue\, so confirm before you go\nTimes: Wednesda
+ ys 1/6 to 1/27 · 10:30 AM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-molino-library-family-story
+ time-0106.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-family-storytime
+ -0106.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_yoga_breeze_0903-2027-01-07@coast-guide
 DTSTAMP:20270107T000000Z
 DTSTART:20270107T083000
@@ -12890,7 +13719,7 @@ DESCRIPTION:The Pointe in Gulf Breeze hosts bingo every Thursday night\, w
  ith six rounds that start at 7 PM. The restaurant calls it crazy fun and 
  a little rowdy\, and each round's winner gets a prize. The page says it i
  s free to play.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Thursda
- ys · 7:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps:
+ ys · 7:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps:
  //coastaleventures.com/events/ev-thursday-night-bingo-the-pointe-1029.htm
  l
 LOCATION:THE POINTE restaurant\, 1255 Country Club Road\, Gulf Breeze\, FL
@@ -13314,6 +14143,159 @@ LOCATION:Fairhope Public Library\, 501 Fairhope Avenue\, Fairhope\, AL 365
  32
 URL:https://coastaleventures.com/events/ev-fairhope-alzheimers-family-talk
  -0107.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lj_schooners_open_mic_karaoke_0107-2027-01-07@coast-guide
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T180000
+DTEND:20270107T220000
+SUMMARY:🎵 Open mic and karaoke at LJ Schooners
+DESCRIPTION:LJ Schooners in Bluewater Bay runs open mic and karaoke from 6
+  PM to 10 PM on January 7\, 21 and 28. Sign ups start at 6 PM. There is n
+ one on January 14\, the night of the Orange Bowl party\, and a guest host
+  leads January 21.\nPrice: not published by the venue\, so confirm before
+  you go\nArea: Destin & Fort Walton\nTimes: Thursdays 1/7\, 1/21 and 1/28
+  · 6:00 PM to 10:00 PM\nChecked against the venue's own page on 2026-12-
+ 31\nhttps://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-
+ 0107.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-0
+ 107.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lj_schooners_open_mic_karaoke_0107-2027-01-21@coast-guide
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T180000
+DTEND:20270121T220000
+SUMMARY:🎵 Open mic and karaoke at LJ Schooners
+DESCRIPTION:LJ Schooners in Bluewater Bay runs open mic and karaoke from 6
+  PM to 10 PM on January 7\, 21 and 28. Sign ups start at 6 PM. There is n
+ one on January 14\, the night of the Orange Bowl party\, and a guest host
+  leads January 21.\nPrice: not published by the venue\, so confirm before
+  you go\nArea: Destin & Fort Walton\nTimes: Thursdays 1/7\, 1/21 and 1/28
+  · 6:00 PM to 10:00 PM\nChecked against the venue's own page on 2026-12-
+ 31\nhttps://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-
+ 0107.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-0
+ 107.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lj_schooners_open_mic_karaoke_0107-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T180000
+DTEND:20270128T220000
+SUMMARY:🎵 Open mic and karaoke at LJ Schooners
+DESCRIPTION:LJ Schooners in Bluewater Bay runs open mic and karaoke from 6
+  PM to 10 PM on January 7\, 21 and 28. Sign ups start at 6 PM. There is n
+ one on January 14\, the night of the Orange Bowl party\, and a guest host
+  leads January 21.\nPrice: not published by the venue\, so confirm before
+  you go\nArea: Destin & Fort Walton\nTimes: Thursdays 1/7\, 1/21 and 1/28
+  · 6:00 PM to 10:00 PM\nChecked against the venue's own page on 2026-12-
+ 31\nhttps://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-
+ 0107.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-open-mic-karaoke-0
+ 107.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_lego_night_0107-2027-01-07@coast-guide
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T170000
+DTEND:20270107T190000
+SUMMARY:🔬 Lego Night at Molino Library
+DESCRIPTION:Build a Lego challenge from the staff or your own creation on 
+ Thursdays at Molino Library. It suits all ages\, and there is Duplo for y
+ ounger builders.\nPrice: not published by the venue\, so confirm before y
+ ou go\nTimes: Thursdays 1/7 to 1/28 · 5:00 PM\nChecked against the venue
+ 's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-
+ library-lego-night-0107.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-lego-night-0107.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_lego_night_0107-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T170000
+DTEND:20270114T190000
+SUMMARY:🔬 Lego Night at Molino Library
+DESCRIPTION:Build a Lego challenge from the staff or your own creation on 
+ Thursdays at Molino Library. It suits all ages\, and there is Duplo for y
+ ounger builders.\nPrice: not published by the venue\, so confirm before y
+ ou go\nTimes: Thursdays 1/7 to 1/28 · 5:00 PM\nChecked against the venue
+ 's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-
+ library-lego-night-0107.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-lego-night-0107.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_lego_night_0107-2027-01-21@coast-guide
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T170000
+DTEND:20270121T190000
+SUMMARY:🔬 Lego Night at Molino Library
+DESCRIPTION:Build a Lego challenge from the staff or your own creation on 
+ Thursdays at Molino Library. It suits all ages\, and there is Duplo for y
+ ounger builders.\nPrice: not published by the venue\, so confirm before y
+ ou go\nTimes: Thursdays 1/7 to 1/28 · 5:00 PM\nChecked against the venue
+ 's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-
+ library-lego-night-0107.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-lego-night-0107.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_lego_night_0107-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T170000
+DTEND:20270128T190000
+SUMMARY:🔬 Lego Night at Molino Library
+DESCRIPTION:Build a Lego challenge from the staff or your own creation on 
+ Thursdays at Molino Library. It suits all ages\, and there is Duplo for y
+ ounger builders.\nPrice: not published by the venue\, so confirm before y
+ ou go\nTimes: Thursdays 1/7 to 1/28 · 5:00 PM\nChecked against the venue
+ 's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-molino-
+ library-lego-night-0107.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-lego-night-0107.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_wfpl_mardi_gras_craft_pensacola_0107-2027-01-07@coast-guide
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T170000
+DTEND:20270107T190000
+SUMMARY:🎊 Mardi Gras Craft at the Pensacola Library
+DESCRIPTION:Decorate your own Mardi Gras craft at the downtown Pensacola L
+ ibrary. It is on a Thursday at 5 PM.\nPrice: not published by the venue\,
+  so confirm before you go\nArea: Pensacola\nTimes: Thursday 1/7 · 5:00 P
+ M\nChecked against the venue's own page on 2026-12-31\nhttps://coastaleve
+ ntures.com/events/ev-wfpl-mardi-gras-craft-pensacola-0107.html
+LOCATION:Pensacola Library\, 239 N Spring St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-wfpl-mardi-gras-craft-pensacola
+ -0107.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_whiting_crafty_creations_jr_0107-2027-01-07@coast-guide
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T163000
+DTEND:20270107T180000
+SUMMARY:👪 Crafty Creations Jr. at Airdales\, NAS Whiting Field
+DESCRIPTION:The Tower Library runs this free crafting session at Airdales\
+ , and you can bring a friend. Call ahead for the theme and any sign up de
+ adline. Base access: it is not posted who may attend\, so ask when you ca
+ ll.\nPrice: Free\nArea: Milton & Pace\nTimes: Thursday 1/7 · 4:30 PM to 
+ 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coas
+ taleventures.com/events/ev-whiting-crafty-creations-jr-0107.html
+LOCATION:Airdales Recreation Center\, NAS Whiting Field\, 7707 Saratoga St
+ \, Bldg 1475\, Milton\, FL 32570
+URL:https://coastaleventures.com/events/ev-whiting-crafty-creations-jr-010
+ 7.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_magic_commander_nights_and_command_1009-2027-01-08@coast-guide
@@ -14073,6 +15055,68 @@ URL:https://coastaleventures.com/events/ev-ink-masters-tattoo-expo-pensaco
  la-0108.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_billes_wb_sims_0108-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T180000
+DTEND:20270108T210000
+SUMMARY:🎵 WB Sims live at Bill-E's in Fairhope
+DESCRIPTION:WB Sims plays live at Bill-E's on Highway 181 in Fairhope on F
+ riday evening. Sims calls it Pipin' Hot Country Music.\nPrice: not publis
+ hed by the venue\, so confirm before you go\nArea: Mobile & Baldwin Count
+ y\nTimes: Friday 1/8 · 6:00 PM to 9:00 PM\nChecked against the venue's o
+ wn page on 2026-12-31\nhttps://coastaleventures.com/events/ev-billes-wb-s
+ ims-0108.html
+LOCATION:Bill-E's\, 19992 AL-181\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-billes-wb-sims-0108.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_hurlburt_pilates_riptide_friday_0108-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T104500
+DTEND:20270108T114500
+SUMMARY:🏠 Free Friday Pilates at Riptide Fitness Center
+DESCRIPTION:A free Pilates class every Friday morning at Riptide Fitness C
+ enter. Base access: all valid DoD ID cardholders.\nPrice: Free\nArea: Des
+ tin & Fort Walton\nTimes: Fridays · 10:45 AM to 11:45 AM\nChecked agains
+ t the venue's own page on 2026-12-31\nhttps://coastaleventures.com/events
+ /ev-hurlburt-pilates-riptide-friday-0108.html
+LOCATION:Riptide Fitness Center\, 123 Howie Walters Rd\, Bldg 91007\, Hurl
+ burt Field\, FL 32544
+URL:https://coastaleventures.com/events/ev-hurlburt-pilates-riptide-friday
+ -0108.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_paracord_handle_0108-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T160000
+DTEND:20270108T180000
+SUMMARY:🎨 Paracord Water Bottle Handle at Molino Library
+DESCRIPTION:Make a colorful paracord handle to carry your water bottle. Br
+ ing your own bottle so the handle fits it.\nPrice: not published by the v
+ enue\, so confirm before you go\nTimes: Friday 1/8 · 4:00 PM\nChecked ag
+ ainst the venue's own page on 2026-12-31\nhttps://coastaleventures.com/ev
+ ents/ev-molino-library-paracord-handle-0108.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-paracord-handle-
+ 0108.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pageandpalette_strictly_rivers_0108-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T183000
+DTEND:20270108T203000
+SUMMARY:🎵 Strictly Rivers live at Page & Palette
+DESCRIPTION:Strictly Rivers plays live in the Book Cellar at Page & Palett
+ e\, the bookstore in downtown Fairhope. It is a Friday evening set\, from
+  6:30 to 8:30 PM.\nPrice: not published by the venue\, so confirm before 
+ you go\nArea: Mobile & Baldwin County\nTimes: Friday 1/8 · 6:30 PM to 8:
+ 30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coasta
+ leventures.com/events/ev-pageandpalette-strictly-rivers-0108.html
+LOCATION:Page & Palette\, 32 S Section St\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pageandpalette-strictly-rivers-
+ 0108.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_chess_club_for_everyone_at_moorer_0905-2027-01-09@coast-guide
 DTSTAMP:20270109T000000Z
 DTSTART:20270109T140000
@@ -14564,7 +15608,7 @@ DESCRIPTION:The Pensacola Symphony Orchestra opens the Saenger for a worki
   and some sections are stopped and retouched. General admission is $10\, 
  the doors open at 1 PM and the rehearsal starts at 1:30 PM.\nPrice: from 
  $10\nArea: Pensacola\nTimes: Saturday 1/9 · 1:30 PM · doors 1:00 PM\nCh
- ecked against the venue's own page on 2026-12-14\nhttps://coastaleventure
+ ecked against the venue's own page on 2026-12-31\nhttps://coastaleventure
  s.com/events/ev-pso-beethoven-blue-jeans-dress-rehearsal-0109.html
 LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
 URL:https://coastaleventures.com/events/ev-pso-beethoven-blue-jeans-dress-
@@ -14933,6 +15977,173 @@ URL:https://coastaleventures.com/events/ev-wfpl-plant-swap-brownsville-010
  9.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_billes_hunter_myers_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T180000
+DTEND:20270109T210000
+SUMMARY:🎵 Hunter Myers live at Bill-E's in Fairhope
+DESCRIPTION:Hunter Myers plays live at Bill-E's on Highway 181 in Fairhope
+  on Saturday evening. Come for dinner and stay for the music.\nPrice: not
+  published by the venue\, so confirm before you go\nArea: Mobile & Baldwi
+ n County\nTimes: Saturday 1/9 · 6:00 PM to 9:00 PM\nChecked against the 
+ venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-bi
+ lles-hunter-myers-0109.html
+LOCATION:Bill-E's\, 19992 AL-181\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-billes-hunter-myers-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_eglin_library_dnd_meetup_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T100000
+DTEND:20270109T120000
+SUMMARY:🎲 Dungeons & Dragons meet up at the Eglin Community Library
+DESCRIPTION:Base access: the library is on Eglin AFB\, so you need to be a
+ ble to get on base. The Eglin Community Library hosts a Dungeons & Dragon
+ s meet up led by a volunteer\, for ages 16 and up. Beginners are welcome\
+ , with game supplies and light snacks provided.\nPrice: not published by 
+ the venue\, so confirm before you go\nArea: Destin & Fort Walton\nTimes: 
+ Saturday 1/9 · 10:00 AM\nChecked against the venue's own page on 2026-12
+ -31\nhttps://coastaleventures.com/events/ev-eglin-library-dnd-meetup-0109
+ .html
+LOCATION:Eglin Community Library\, Eglin AFB\, Building 843\, Eglin AFB\, 
+ FL 32542
+URL:https://coastaleventures.com/events/ev-eglin-library-dnd-meetup-0109.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_gng_smash_bros_monthly_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T120000
+DTEND:20270109T140000
+SUMMARY:🎲 Smash Bros monthly tournament at Gamers N Geeks
+DESCRIPTION:Gamers N Geeks runs its Smash Bros monthly. Doors open at noon
+ \, Melee singles start at 1:30 PM\, Ultimate singles at 3 PM and Project+
+  singles at 4 PM. There is a $10 venue fee\, and each singles bracket cos
+ ts extra.\nPrice: from $10\nArea: Mobile & Baldwin County\nTimes: Saturda
+ y 1/9 · doors 12:00 PM · first singles 1:30 PM\nChecked against the ven
+ ue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-gng-s
+ mash-bros-monthly-0109.html
+LOCATION:Gamers N Geeks\, 5701 Moffett Rd Ste N\, Mobile\, AL 36618
+URL:https://coastaleventures.com/events/ev-gng-smash-bros-monthly-0109.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_kdld_mardi_gras_parade_dauphin_island_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T130000
+DTEND:20270109T140000
+SUMMARY:🎊 KDLD Mardi Gras parade on Dauphin Island
+DESCRIPTION:The KDLD Mardi Gras parade rolls on Dauphin Island on Saturday
+ \, January 9\, from 1:00 to 2:00 PM. The parade route runs along Bienvill
+ e Boulevard.\nPrice: not published by the venue\, so confirm before you g
+ o\nTimes: Saturday 1/9 · 1:00 PM to 2:00 PM\nChecked against the venue's
+  own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-kdld-mard
+ i-gras-parade-dauphin-island-0109.html
+LOCATION:Bienville Boulevard\, Bienville Boulevard\, Dauphin Island\, AL 3
+ 6528
+URL:https://coastaleventures.com/events/ev-kdld-mardi-gras-parade-dauphin-
+ island-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_read_with_a_dog_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T100000
+DTEND:20270109T120000
+SUMMARY:🧸 Read with a Dog at Molino Library
+DESCRIPTION:Young readers can read aloud to a visiting dog named Piper at 
+ Molino Library. Sign up at the front desk.\nPrice: not published by the v
+ enue\, so confirm before you go\nTimes: Saturday 1/9 · 10:00 AM\nChecked
+  against the venue's own page on 2026-12-31\nhttps://coastaleventures.com
+ /events/ev-molino-library-read-with-a-dog-0109.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-read-with-a-dog-
+ 0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_vision_board_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🎨 Vision Board and Journal Drop In at Molino Library
+DESCRIPTION:Drop in to make a vision board and journal for the new year. T
+ he library provides the supplies and no registration is needed.\nPrice: n
+ ot published by the venue\, so confirm before you go\nTimes: Saturday 1/9
+  · All day\nChecked against the venue's own page on 2026-12-31\nhttps://
+ coastaleventures.com/events/ev-molino-library-vision-board-0109.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-vision-board-010
+ 9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_plt_scripteasers_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T120000
+DTEND:20270109T140000
+SUMMARY:🎨 ScripTeasers script reading at Pensacola Little Theatre
+DESCRIPTION:Pensacola Little Theatre's script reading club meets for a liv
+ e table read on Saturday\, January 9\, from noon to 2 PM. You can read a 
+ part or just sit in and listen\, and you may bring a lunch or a snack.\nP
+ rice: not published by the venue\, so confirm before you go\nArea: Pensac
+ ola\nTimes: Saturday 1/9 · 12:00 PM to 2:00 PM\nChecked against the venu
+ e's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-plt-sc
+ ripteasers-0109.html
+LOCATION:Pensacola Little Theatre\, 400 South Jefferson Street\, Pensacola
+ \, FL 32502
+URL:https://coastaleventures.com/events/ev-plt-scripteasers-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ttm_dan_alten_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T180000
+DTEND:20270109T200000
+SUMMARY:🎤 Dan Alten stand-up at Talk to the Moon
+DESCRIPTION:Touring comic Dan Alten of Kentucky plays Talk to the Moon on 
+ Saturday\, January 9\, at 6:00 PM. The club is in the back of Mathieson B
+ rewing Company and asks for ages 18 and up.\nPrice: from $20\nArea: Pensa
+ cola\nTimes: Saturday 1/9 · 6:00 PM\nChecked against the venue's own pag
+ e on 2026-12-31\nhttps://coastaleventures.com/events/ev-ttm-dan-alten-010
+ 9.html
+LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
+  500 E Heinberg St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-ttm-dan-alten-0109.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_twist_fwb_wizard_magic_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T120000
+DTEND:20270109T140000
+SUMMARY:🎓 Family Wizard Magic painting class at Painting with a Twist F
+ ort Walton Beach
+DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Wizard Magic\,
+  a two hour guided painting class\, on Saturday 1/9 from noon to 2:00 PM.
+  A studio artist leads the whole room through the painting step by step\,
+  and no experience is needed. The class is open to all ages\, parents sta
+ y with minors\, and no alcohol is allowed in all ages classes.\nPrice: fr
+ om $32\nArea: Destin & Fort Walton\nTimes: Saturday 1/9 · 12:00 PM to 2:
+ 00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coasta
+ leventures.com/events/ev-twist-fwb-wizard-magic-0109.html
+LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
+ y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
+URL:https://coastaleventures.com/events/ev-twist-fwb-wizard-magic-0109.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_wfpl_eco_art_southwest_0109-2027-01-09@coast-guide
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T103000
+DTEND:20270109T123000
+SUMMARY:👪 Eco-Art Saturday at the Southwest Library
+DESCRIPTION:Turn the library's spare art supplies and other materials into
+  something new. It is while supplies last.\nPrice: not published by the v
+ enue\, so confirm before you go\nArea: Pensacola Beach & Perdido\nTimes: 
+ Saturday 1/9 · 10:30 AM\nChecked against the venue's own page on 2026-12
+ -31\nhttps://coastaleventures.com/events/ev-wfpl-eco-art-southwest-0109.h
+ tml
+LOCATION:Southwest Library\, 12248 Gulf Beach Hwy\, Pensacola\, FL 32507
+URL:https://coastaleventures.com/events/ev-wfpl-eco-art-southwest-0109.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_mobile_marathon_presented_by_infir_0110-2027-01-10@coast-guide
 DTSTAMP:20270110T000000Z
 DTSTART:20270110T073000
@@ -15108,6 +16319,39 @@ LOCATION:First Presbyterian Church\, 134 Beal Pkwy SW\, Fort Walton Beach\
  , FL 32548
 URL:https://coastaleventures.com/events/ev-firstpres-fwb-epiphany-lessons-
  carols-0110.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_billes_miguel_alonzo_0110-2027-01-10@coast-guide
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T110000
+DTEND:20270110T150000
+SUMMARY:🎵 Miguel Alonzo live at Bill-E's in Fairhope
+DESCRIPTION:Miguel Alonzo plays live at Bill-E's on Highway 181 in Fairhop
+ e. It is Sunday daytime music\, from 11 AM to 3 PM.\nPrice: not published
+  by the venue\, so confirm before you go\nArea: Mobile & Baldwin County\n
+ Times: Sunday 1/10 · 11:00 AM to 3:00 PM\nChecked against the venue's ow
+ n page on 2026-12-31\nhttps://coastaleventures.com/events/ev-billes-migue
+ l-alonzo-0110.html
+LOCATION:Bill-E's\, 19992 AL-181\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-billes-miguel-alonzo-0110.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_jersey_reveal_0110-2027-01-10@coast-guide
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T130000
+DTEND:20270110T150000
+SUMMARY:🏅 Senior Bowl Jersey Reveal at DICK'S House of Sport
+DESCRIPTION:The Senior Bowl shows off its 2027 game jerseys with a family 
+ afternoon at DICK'S House of Sport. There are inflatables\, food trucks\,
+  a DJ\, music and games for all ages.\nPrice: not published by the venue\
+ , so confirm before you go\nArea: Mobile & Baldwin County\nTimes: Sunday 
+ 1/10 · 1:00 PM to 3:00 PM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-senior-bowl-jersey-reveal-0
+ 110.html
+LOCATION:DICK'S House of Sport Mobile\, 1390 Tingle Circle\, Mobile\, AL 3
+ 6606
+URL:https://coastaleventures.com/events/ev-senior-bowl-jersey-reveal-0110.
+ html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_preschool_story_time_the_library_ages_3_5_0826-2027-01-11@coast-gui
@@ -15326,6 +16570,24 @@ URL:https://coastaleventures.com/events/ev-crescent-secret-movie-club-0111
  .html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_niceville_library_kinder_play_0111-2027-01-11@coast-guide
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T161500
+DTEND:20270111T170000
+SUMMARY:📖 Kinder Play with air dry clay at the Niceville Library
+DESCRIPTION:A storytime followed by air dry clay and sensory play for ages
+  5 and 6 only. Children take part without adult help. The library sign up
+  page says 4:15 PM\, but the city calendar says 4:30\, so call 850-279-64
+ 36 ext. 1514 to check. Sign up closes at 3:30 PM that day.\nPrice: not pu
+ blished by the venue\, so confirm before you go\nArea: Destin & Fort Walt
+ on\nTimes: Monday 1/11 · 4:15 PM to 5:00 PM\nChecked against the venue's
+  own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-niceville
+ -library-kinder-play-0111.html
+LOCATION:Niceville Public Library\, 206 Partin Dr N\, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-niceville-library-kinder-play-0
+ 111.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_preventative_health_strategies_using_herbs_a_0901-2027-01-12@coast-
  guide
 DTSTAMP:20270112T000000Z
@@ -15361,6 +16623,25 @@ DESCRIPTION:Destin Library hosts a casual writing group for adults working
 LOCATION:Destin Library: Small Conference Room\, 150 Sibert Ave\, Destin\,
   FL 32541
 URL:https://coastaleventures.com/events/ev-destin-writers-group-0915.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_craft_and_chat_the_library_0825-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T110000
+DTEND:20270112T130000
+SUMMARY:🎨 Craft & Chat @ the Library
+DESCRIPTION:Niceville Public Library hosts Craft & Chat on the second and 
+ fourth Tuesday of each month\, a two-hour gathering for crafting and conv
+ ersation. Bring your latest project\; the Friends of the Niceville Librar
+ y provide treats\, and you are welcome to pack a sack lunch.\nPrice: not 
+ published by the venue\, so confirm before you go\nArea: Destin & Fort Wa
+ lton\nTimes: Second and fourth Tuesday of the month · 11:00 AM to 1:00 P
+ M · through 1/26\nChecked against the venue's own page on 2026-12-31\nht
+ tps://coastaleventures.com/events/ev-craft-and-chat-the-library-0825.html
+LOCATION:Niceville Public Library\, 206 Partin Drive North\, Niceville\, F
+ L 32578
+URL:https://coastaleventures.com/events/ev-craft-and-chat-the-library-0825
+ .html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_fopl_book_club_pace_0908-2027-01-12@coast-guide
@@ -15445,6 +16726,70 @@ LOCATION:Florida Public Archaeology Network Coordinating Center\, 207 E Ma
  in St\, Pensacola\, FL 32502
 URL:https://coastaleventures.com/events/ev-pas-lecture-small-finds-0112.ht
  ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_century_library_wooden_keychains_0112-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎨 Make a Wooden Keychain at Century Library
+DESCRIPTION:Make your own wooden keychain at the Century Library Creation 
+ Station. Supplies are out that week while they last.\nPrice: not publishe
+ d by the venue\, so confirm before you go\nTimes: Tuesday 1/12 to Friday 
+ 1/15 · All day\nChecked against the venue's own page on 2026-12-31\nhttp
+ s://coastaleventures.com/events/ev-century-library-wooden-keychains-0112.
+ html
+LOCATION:Century Library\, 7991 N. Century Blvd.\, Century\, FL 32535
+URL:https://coastaleventures.com/events/ev-century-library-wooden-keychain
+ s-0112.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_destin_library_lego_club_0112-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T173000
+DTEND:20270112T183000
+SUMMARY:🧸 Lego Club at the Destin Library
+DESCRIPTION:The Destin Library puts out thousands of LEGOs for an evening 
+ of building. It is open to ages 6 and up\, and you can register online.\n
+ Price: not published by the venue\, so confirm before you go\nArea: Desti
+ n & Fort Walton\nTimes: Tuesday 1/12 · 5:30 PM to 6:30 PM\nChecked again
+ st the venue's own page on 2026-12-31\nhttps://coastaleventures.com/event
+ s/ev-destin-library-lego-club-0112.html
+LOCATION:Destin Library\, Calhoun Room\, 150 Sibert Ave\, Destin\, FL 3254
+ 1
+URL:https://coastaleventures.com/events/ev-destin-library-lego-club-0112.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_foil_boat_challenge_0112-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T160000
+DTEND:20270112T180000
+SUMMARY:🔬 STEAM: Aluminum Foil Boat Challenge at Molino Library
+DESCRIPTION:Build a boat from aluminum foil and see how much it can carry.
+  The one that floats with the most cargo is the goal.\nPrice: not publish
+ ed by the venue\, so confirm before you go\nTimes: Tuesday 1/12 · 4:00 P
+ M\nChecked against the venue's own page on 2026-12-31\nhttps://coastaleve
+ ntures.com/events/ev-molino-library-foil-boat-challenge-0112.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-foil-boat-challe
+ nge-0112.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_sew_puppy_plushie_0112-2027-01-12@coast-guide
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T160000
+DTEND:20270112T170000
+SUMMARY:🧸 Sew a puppy plushie at the Orange Beach Public Library
+DESCRIPTION:Children in kindergarten through 2nd grade learn the basics of
+  sewing and make a miniature puppy plushie. Registration is required.\nPr
+ ice: not published by the venue\, so confirm before you go\nArea: Orange 
+ Beach & Gulf Shores\nTimes: Tuesday 1/12 · 4:00 PM to 5:00 PM\nChecked a
+ gainst the venue's own page on 2026-12-31\nhttps://coastaleventures.com/e
+ vents/ev-ob-sew-puppy-plushie-0112.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-sew-puppy-plushie-0112.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_wonderful_wednesdays_at_west_0902-2027-01-13@coast-guide
@@ -15747,6 +17092,142 @@ DESCRIPTION:Inline speed skaters race indoors and outdoors at Weber's Skat
 LOCATION:Weber's Skate World\, 6056 Stewart St\, Milton\, FL 32570
 URL:https://coastaleventures.com/events/ev-weber-inline-challenge-0113.htm
  l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_destin_library_mod_podge_0113-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T140000
+DTEND:20270113T153000
+SUMMARY:🎨 Mod Podge journal craft afternoon at the Destin Library
+DESCRIPTION:Make collage art and decorate a Mod Podge journal or a wooden 
+ cutout at the Destin Library. It is part of the Winter Wednesdays series 
+ and is open to everyone.\nPrice: not published by the venue\, so confirm 
+ before you go\nArea: Destin & Fort Walton\nTimes: Wednesday 1/13 · 2:00 
+ PM to 3:30 PM\nChecked against the venue's own page on 2026-12-31\nhttps:
+ //coastaleventures.com/events/ev-destin-library-mod-podge-0113.html
+LOCATION:Destin Library\, Calhoun Room\, 150 Sibert Ave\, Destin\, FL 3254
+ 1
+URL:https://coastaleventures.com/events/ev-destin-library-mod-podge-0113.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_hurlburt_design_your_destiny_vision_board_0113-2027-01-13@coast-gui
+ de
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T160000
+DTEND:20270113T180000
+SUMMARY:🏠 Design Your Destiny Vision Board at the Community Center
+DESCRIPTION:Make your own vision board for the new year at the Hurlburt Fi
+ eld Community Center. You sign up first. Base access: it is not posted wh
+ o may attend\, so call (850) 884-2606 before you go.\nPrice: not publishe
+ d by the venue\, so confirm before you go\nArea: Destin & Fort Walton\nTi
+ mes: Wednesday 1/13 · 4:00 PM to 6:00 PM\nChecked against the venue's ow
+ n page on 2026-12-31\nhttps://coastaleventures.com/events/ev-hurlburt-des
+ ign-your-destiny-vision-board-0113.html
+LOCATION:Hurlburt Field Community Center\, 443 Cody Ave\, Hurlburt Field\,
+  FL 32544
+URL:https://coastaleventures.com/events/ev-hurlburt-design-your-destiny-vi
+ sion-board-0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_molino_library_rubber_duck_hunt_0113-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:👪 Rubber Duck Scavenger Hunt at Molino Library
+DESCRIPTION:Search Molino Library for hidden rubber ducks on National Rubb
+ er Duck Day. You may find one to keep.\nPrice: not published by the venue
+ \, so confirm before you go\nTimes: Wednesday 1/13 · All day\nChecked ag
+ ainst the venue's own page on 2026-12-31\nhttps://coastaleventures.com/ev
+ ents/ev-molino-library-rubber-duck-hunt-0113.html
+LOCATION:Molino Library\, 6450-A Highway 95A\, Molino\, FL 32577
+URL:https://coastaleventures.com/events/ev-molino-library-rubber-duck-hunt
+ -0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_niceville_library_resin_bookmarks_0113-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T100000
+DTEND:20270113T120000
+SUMMARY:🎓 Resin bookmark class at the Niceville Library
+DESCRIPTION:Make your own resin bookmark with glitter\, charms and flowers
+  at the Niceville Library. It is for ages 18 and up\, supplies are provid
+ ed\, and you sign up for one of three classes\, each an hour and a half. 
+ All three were nearly full on December 31.\nPrice: not published by the v
+ enue\, so confirm before you go\nArea: Destin & Fort Walton\nTimes: Wedne
+ sday 1/13 · classes at 10:00 AM\, 1:00 PM and 4:00 PM\nChecked against t
+ he venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev
+ -niceville-library-resin-bookmarks-0113.html
+LOCATION:Niceville Public Library\, 206 Partin Dr N\, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-niceville-library-resin-bookmar
+ ks-0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_lego_club_0113-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T160000
+DTEND:20270113T170000
+SUMMARY:🔬 LEGO Club at the Orange Beach Public Library
+DESCRIPTION:Kids of all ages are welcome to build a creation for the libra
+ ry's display case at the Orange Beach LEGO Club. It meets once a month on
+  a Wednesday\, January to April.\nPrice: not published by the venue\, so 
+ confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes: Wednesday
+ s 1/13\, 2/10\, 3/10 and 4/14 · 4:00 PM to 5:00 PM\nChecked against the 
+ venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-ob
+ -lego-club-0113.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-lego-club-0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_lego_club_0113-2027-02-10@coast-guide
+DTSTAMP:20270210T000000Z
+DTSTART:20270210T160000
+DTEND:20270210T170000
+SUMMARY:🔬 LEGO Club at the Orange Beach Public Library
+DESCRIPTION:Kids of all ages are welcome to build a creation for the libra
+ ry's display case at the Orange Beach LEGO Club. It meets once a month on
+  a Wednesday\, January to April.\nPrice: not published by the venue\, so 
+ confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes: Wednesday
+ s 1/13\, 2/10\, 3/10 and 4/14 · 4:00 PM to 5:00 PM\nChecked against the 
+ venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-ob
+ -lego-club-0113.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-lego-club-0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ob_lego_club_0113-2027-03-10@coast-guide
+DTSTAMP:20270310T000000Z
+DTSTART:20270310T160000
+DTEND:20270310T170000
+SUMMARY:🔬 LEGO Club at the Orange Beach Public Library
+DESCRIPTION:Kids of all ages are welcome to build a creation for the libra
+ ry's display case at the Orange Beach LEGO Club. It meets once a month on
+  a Wednesday\, January to April.\nPrice: not published by the venue\, so 
+ confirm before you go\nArea: Orange Beach & Gulf Shores\nTimes: Wednesday
+ s 1/13\, 2/10\, 3/10 and 4/14 · 4:00 PM to 5:00 PM\nChecked against the 
+ venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-ob
+ -lego-club-0113.html
+LOCATION:Orange Beach Public Library\, 26267 Canal Rd\, Orange Beach\, AL 
+ 36561
+URL:https://coastaleventures.com/events/ev-ob-lego-club-0113.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pearl_talley_farm_wine_dinner_0113-2027-01-13@coast-guide
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T183000
+DTEND:20270113T203000
+SUMMARY:💕 Talley Farm wine dinner at Pearl in Fairhope
+DESCRIPTION:Pearl serves a tasting menu paired with Talley Farm wines\, wi
+ th a wine representative there to talk about them. Tickets are $135 each 
+ and the menu was not posted yet.\nPrice: from $135\nArea: Mobile & Baldwi
+ n County\nTimes: Wednesday 1/13 · 6:30 PM to 8:30 PM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ pearl-talley-farm-wine-dinner-0113.html
+LOCATION:Pearl\, 334 Fairhope Ave\, Fairhope\, AL 36532
+URL:https://coastaleventures.com/events/ev-pearl-talley-farm-wine-dinner-0
+ 113.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_snoopy_cct-2027-01-14@coast-guide
@@ -16063,6 +17544,124 @@ DESCRIPTION:A winter 5K for runners and walkers that starts from Aderholt
 LOCATION:Aderholt Fitness Center\, 259 Tully St\, Bldg. 90517\, Hurlburt F
  ield\, FL 32544
 URL:https://coastaleventures.com/events/ev-hurlburt-polar-run-5k-0114.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_destin_library_puzzle_club_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T173000
+DTEND:20270114T190000
+SUMMARY:🏠 Puzzle Club at the Destin Library
+DESCRIPTION:Drop in any time during Puzzle Club at the Destin Library\, wi
+ th your own puzzle or one from the library collection. It is free\, for a
+ dults 18 and older.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Thur
+ sday 1/14 · 5:30 PM to 7:00 PM\nChecked against the venue's own page on 
+ 2026-12-31\nhttps://coastaleventures.com/events/ev-destin-library-puzzle-
+ club-0114.html
+LOCATION:Destin Library\, David Neal Room\, 150 Sibert Ave\, Destin\, FL 3
+ 2541
+URL:https://coastaleventures.com/events/ev-destin-library-puzzle-club-0114
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_jewish_film_mad_dog_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T140000
+DTEND:20270114T160000
+SUMMARY:🎬 Jewish Film Festival: The Mad Dog of Europe
+DESCRIPTION:The Mobile Museum of Art screens The Mad Dog of Europe\, a doc
+ umentary about an unmade 1930s Herman Mankiewicz script that warned Ameri
+ cans about Hitler. Admission is free.\nPrice: Free\nArea: Mobile & Baldwi
+ n County\nTimes: Thursday 1/14 · 2:00 PM to 4:00 PM\nChecked against the
+  venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-m
+ ma-jewish-film-mad-dog-0114.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-jewish-film-mad-dog-0114.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mustin_vision_board_workshop_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T100000
+DTEND:20270114T120000
+SUMMARY:🎓 Vision Board Workshop at Mustin Beach Club
+DESCRIPTION:Make a 2027 vision board from magazine pictures and cutouts\, 
+ with all supplies included. There is a 10 AM class for kids and a 6 PM cl
+ ass for adults that runs to 7:30. Base access: open to DoD ID cardholders
+ .\nPrice: not published by the venue\, so confirm before you go\nArea: Pe
+ nsacola\nTimes: Thursday 1/14 · kids 10:00 AM · adults 6:00 PM\nChecked
+  against the venue's own page on 2026-12-31\nhttps://coastaleventures.com
+ /events/ev-mustin-vision-board-workshop-0114.html
+LOCATION:Mustin Beach Club\, NAS Pensacola\, 450 Radford Blvd\, Bldg 253\,
+  Pensacola\, FL 32508
+URL:https://coastaleventures.com/events/ev-mustin-vision-board-workshop-01
+ 14.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_nasp_library_popup_playdate_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T100000
+DTEND:20270114T120000
+SUMMARY:📖 Pop-Up Playdate at the NAS Pensacola Library
+DESCRIPTION:Bring the little ones to the library for a free playdate with 
+ story time and snacks. Base access: open to DoD ID cardholders.\nPrice: F
+ ree\nArea: Pensacola\nTimes: Thursdays 1/14 and 1/28 · 10:00 AM to 12:00
+  PM\nChecked against the venue's own page on 2026-12-31\nhttps://coastale
+ ventures.com/events/ev-nasp-library-popup-playdate-0114.html
+LOCATION:NAS Pensacola Library\, 250 Chambers Ave\, Bldg 634\, Pensacola\,
+  FL 32508
+URL:https://coastaleventures.com/events/ev-nasp-library-popup-playdate-011
+ 4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_nasp_library_popup_playdate_0114-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T100000
+DTEND:20270128T120000
+SUMMARY:📖 Pop-Up Playdate at the NAS Pensacola Library
+DESCRIPTION:Bring the little ones to the library for a free playdate with 
+ story time and snacks. Base access: open to DoD ID cardholders.\nPrice: F
+ ree\nArea: Pensacola\nTimes: Thursdays 1/14 and 1/28 · 10:00 AM to 12:00
+  PM\nChecked against the venue's own page on 2026-12-31\nhttps://coastale
+ ventures.com/events/ev-nasp-library-popup-playdate-0114.html
+LOCATION:NAS Pensacola Library\, 250 Chambers Ave\, Bldg 634\, Pensacola\,
+  FL 32508
+URL:https://coastaleventures.com/events/ev-nasp-library-popup-playdate-011
+ 4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_niceville_library_american_girl_high_tea_0114-2027-01-14@coast-guid
+ e
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T161500
+DTEND:20270114T171500
+SUMMARY:🧸 An American Girl & Me High Tea: Kirsten
+DESCRIPTION:Children learn about the American Girl character Kirsten and h
+ er time in history\, share a snack and drink\, and make a craft. Registra
+ tion is required\, and only registered children may take part. Tell the l
+ ibrary about any allergies.\nPrice: not published by the venue\, so confi
+ rm before you go\nArea: Destin & Fort Walton\nTimes: Thursday 1/14 · 4:1
+ 5 PM to 5:15 PM\nChecked against the venue's own page on 2026-12-31\nhttp
+ s://coastaleventures.com/events/ev-niceville-library-american-girl-high-t
+ ea-0114.html
+LOCATION:Niceville Public Library\, 206 Partin Dr N\, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-niceville-library-american-girl
+ -high-tea-0114.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_silent_book_club_coastal_cat_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T180000
+DTEND:20270114T190000
+SUMMARY:📚 Curl Up and Read: Silent Book Club
+DESCRIPTION:Bring what you are already reading and read it for an hour in 
+ a lounge full of adoptable cats. There is no assigned book and no discuss
+ ion. The ticket includes a hot drink.\nPrice: from $22.04\nArea: Pensacol
+ a\nTimes: Thursday 1/14 · 6:00 PM to 7:00 PM\nChecked against the venue'
+ s own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-silent-b
+ ook-club-coastal-cat-0114.html
+LOCATION:Coastal Cat Cafe\, 1508 W Garden St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-silent-book-club-coastal-cat-01
+ 14.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_art_classes_with_eastern_shore_art_center_fa_0904-2027-01-15@coast-
@@ -16480,6 +18079,40 @@ DESCRIPTION:The Pace Library shows a family movie with snacks on the third
  icks-0115.html
 LOCATION:Pace Library\, 4750 Pace Patriot Boulevard\, Pace\, FL 32571
 URL:https://coastaleventures.com/events/ev-pace-friday-flicks-0115.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ccb_winter_oyster_fest_0115-2027-01-15@coast-guide
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T170000
+DTEND:20270115T190000
+SUMMARY:🎉 Coastal County Winter Oyster Fest
+DESCRIPTION:Coastal County Brewing holds its Winter Oyster Fest at the bre
+ wery on East Olive Road. It runs two evenings\, Friday and Saturday\, fro
+ m 5 PM.\nPrice: not published by the venue\, so confirm before you go\nAr
+ ea: Pensacola\nTimes: Friday 1/15 and Saturday 1/16 · 5:00 PM\nChecked a
+ gainst the venue's own page on 2026-12-31\nhttps://coastaleventures.com/e
+ vents/ev-ccb-winter-oyster-fest-0115.html
+LOCATION:Coastal County Brewing Company\, 3041 E Olive Rd\, Pensacola\, FL
+  32514
+URL:https://coastaleventures.com/events/ev-ccb-winter-oyster-fest-0115.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ccb_winter_oyster_fest_0115-2027-01-16@coast-guide
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T170000
+DTEND:20270116T190000
+SUMMARY:🎉 Coastal County Winter Oyster Fest
+DESCRIPTION:Coastal County Brewing holds its Winter Oyster Fest at the bre
+ wery on East Olive Road. It runs two evenings\, Friday and Saturday\, fro
+ m 5 PM.\nPrice: not published by the venue\, so confirm before you go\nAr
+ ea: Pensacola\nTimes: Friday 1/15 and Saturday 1/16 · 5:00 PM\nChecked a
+ gainst the venue's own page on 2026-12-31\nhttps://coastaleventures.com/e
+ vents/ev-ccb-winter-oyster-fest-0115.html
+LOCATION:Coastal County Brewing Company\, 3041 E Olive Rd\, Pensacola\, FL
+  32514
+URL:https://coastaleventures.com/events/ev-ccb-winter-oyster-fest-0115.htm
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_qigong_for_beginners_0912-2027-01-16@coast-guide
@@ -16976,6 +18609,57 @@ URL:https://coastaleventures.com/events/ev-seyra-youth-rodeo-milton-0116.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_blakeley_falconry_demonstration_0116-2027-01-16@coast-guide
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T080000
+DTEND:20270116T093000
+SUMMARY:🌿 Falconry demonstration at Historic Blakeley
+DESCRIPTION:A falconer takes a small group along on a guided hunt with one
+  of his raptors at Historic Blakeley. It is a real hunt\, so it is not su
+ itable for children under 12. Register to save a spot.\nPrice: from $10\n
+ Area: Mobile & Baldwin County\nTimes: Saturdays 1/16 and 2/13 · 8:00 AM 
+ to 9:30 AM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-blakeley-falconry-demonstration-0116.html
+LOCATION:Historic Blakeley State Park\, 34745 State Hwy 225\, Spanish Fort
+ \, AL 36527
+URL:https://coastaleventures.com/events/ev-blakeley-falconry-demonstration
+ -0116.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_blakeley_falconry_demonstration_0116-2027-02-13@coast-guide
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T080000
+DTEND:20270213T093000
+SUMMARY:🌿 Falconry demonstration at Historic Blakeley
+DESCRIPTION:A falconer takes a small group along on a guided hunt with one
+  of his raptors at Historic Blakeley. It is a real hunt\, so it is not su
+ itable for children under 12. Register to save a spot.\nPrice: from $10\n
+ Area: Mobile & Baldwin County\nTimes: Saturdays 1/16 and 2/13 · 8:00 AM 
+ to 9:30 AM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-blakeley-falconry-demonstration-0116.html
+LOCATION:Historic Blakeley State Park\, 34745 State Hwy 225\, Spanish Fort
+ \, AL 36527
+URL:https://coastaleventures.com/events/ev-blakeley-falconry-demonstration
+ -0116.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_peoples_parade_dauphin_island_0116-2027-01-16@coast-guide
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T130000
+DTEND:20270116T150000
+SUMMARY:🎉 People's Parade on Dauphin Island
+DESCRIPTION:The People's Parade is on Dauphin Island on Saturday\, January
+  16\, from 1:00 to 3:00 PM\, along Bienville Boulevard. Anyone who wants 
+ to join in can print an application from the town.\nPrice: not published 
+ by the venue\, so confirm before you go\nTimes: Saturday 1/16 · 1:00 PM 
+ to 3:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-peoples-parade-dauphin-island-0116.html
+LOCATION:Bienville Boulevard\, Bienville Boulevard\, Dauphin Island\, AL 3
+ 6528
+URL:https://coastaleventures.com/events/ev-peoples-parade-dauphin-island-0
+ 116.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_ice_flyers_youth_jersey_0117-2027-01-17@coast-guide
 DTSTAMP:20270117T000000Z
 DTSTART:20270117T160500
@@ -17113,7 +18797,7 @@ DESCRIPTION:Pensacola Opera's Jan Miller Studio Artists sing arias and mus
  nd eat while you listen. The set runs about 40 minutes\, so it fits insid
  e a work break or a school day off.\nPrice: Free\nArea: Pensacola\nTimes:
   Tuesday 1/19 · 12:00 PM\nChecked against the venue's own page on 2026-1
- 2-14\nhttps://coastaleventures.com/events/ev-brown-bag-opera-0119.html
+ 2-31\nhttps://coastaleventures.com/events/ev-brown-bag-opera-0119.html
 LOCATION:Pensacola Opera Center\, 75 S. Tarragona St\, Pensacola\, FL 3250
  2
 URL:https://coastaleventures.com/events/ev-brown-bag-opera-0119.html
@@ -17156,6 +18840,23 @@ DESCRIPTION:The Mobile Saenger marks 100 years with a welcome celebration\
 LOCATION:Saenger Theatre\, 6 S Joachim St\, Mobile\, AL 36602
 URL:https://coastaleventures.com/events/ev-saenger-100th-anniversary-0119.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_hummingbirds_winter_garden_0119-2027-01-19@coast-guide
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T173000
+DTEND:20270119T183000
+SUMMARY:🎓 The Winter Garden Workshop at Hummingbirds
+DESCRIPTION:Plant your own indoor botanical garden with flowering bulbs\, 
+ mosses and natural branches. All materials and light refreshments are inc
+ luded\, with 20% off gift shop items during the workshop.\nPrice: from $6
+ 5\nArea: Milton & Pace\nTimes: Tuesday 1/19 · 5:30 PM to 6:30 PM\nChecke
+ d against the venue's own page on 2026-12-31\nhttps://coastaleventures.co
+ m/events/ev-hummingbirds-winter-garden-0119.html
+LOCATION:Hummingbirds Flowers & Events\, 4861 West Spencer Field Road\, Pa
+ ce\, FL 32571
+URL:https://coastaleventures.com/events/ev-hummingbirds-winter-garden-0119
+ .html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_contemporary_fiction_book_club_0916-2027-01-20@coast-guide
@@ -17265,6 +18966,21 @@ LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
 URL:https://coastaleventures.com/events/ev-twist-fwb-turtle-palm-sunset-12
  31.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pace_steam_engine_0120-2027-01-20@coast-guide
+DTSTAMP:20270120T000000Z
+DTSTART:20270120T150000
+DTEND:20270120T160000
+SUMMARY:🔬 STEAM Engine Pace
+DESCRIPTION:Hands on science\, tech\, building\, and arts and crafts at th
+ e Pace Library. It meets on the third Wednesday of the month.\nPrice: not
+  published by the venue\, so confirm before you go\nArea: Milton & Pace\n
+ Times: Third Wednesdays · 3:00 PM to 4:00 PM\nChecked against the venue'
+ s own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-pace-ste
+ am-engine-0120.html
+LOCATION:Pace Library\, 4750 Pace Patriot Boulevard\, Pace\, FL 32571
+URL:https://coastaleventures.com/events/ev-pace-steam-engine-0120.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_novel_idea_book_club_0917-2027-01-21@coast-guide
@@ -17514,6 +19230,21 @@ DESCRIPTION:Check the venue's Facebook first. Panhandle Party leads a resi
 LOCATION:St. Michael's Brewing Company\, 2199 FL-87\, Navarre\, FL 32566
 URL:https://coastaleventures.com/events/ev-panhandle-party-resin-mosaic-st
  -michaels-0121.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mpl_landon_bryant_0121-2027-01-21@coast-guide
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T173000
+DTEND:20270121T193000
+SUMMARY:🏠 An evening with Landon Bryant at West Regional Library
+DESCRIPTION:Southern storyteller Landon Bryant speaks about his book Bless
+  Your Heart at the Friends of the Mobile Public Library annual meeting\, 
+ with questions and book signing after. It is free with an RSVP.\nPrice: F
+ ree\nArea: Mobile & Baldwin County\nTimes: Thursday 1/21 · 5:30 PM to 7:
+ 30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coasta
+ leventures.com/events/ev-mpl-landon-bryant-0121.html
+LOCATION:West Regional Library\, 5555 Grelot Road\, Mobile\, AL 36609
+URL:https://coastaleventures.com/events/ev-mpl-landon-bryant-0121.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_plt_the_outsiders_0122-2027-01-22@coast-guide
@@ -18236,6 +19967,90 @@ URL:https://coastaleventures.com/events/ev-la-sala-velvet-nights-gino-rosa
  ria-0123.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_great_pages_circus_pensacola_0123-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T150000
+DTEND:20270123T170000
+SUMMARY:🧸 The Great Pages Circus
+DESCRIPTION:The Great Pages Circus plays the Pensacola fairgrounds for one
+  weekend\, two shows on Saturday and two on Sunday. One adult ticket brin
+ gs in up to two kids ages 3 to 12.\nPrice: from $22.60\nArea: Pensacola\n
+ Times: Saturday 1/23 · 3:00 PM and 6:00 PM · Sunday 1/24 · 1:00 PM and
+  4:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coa
+ staleventures.com/events/ev-great-pages-circus-pensacola-0123.html
+LOCATION:Pensacola Interstate Fairgrounds\, 6655 Mobile Hwy\, Pensacola\, 
+ FL 32526
+URL:https://coastaleventures.com/events/ev-great-pages-circus-pensacola-01
+ 23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_great_pages_circus_pensacola_0123-2027-01-24@coast-guide
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T130000
+DTEND:20270124T150000
+SUMMARY:🧸 The Great Pages Circus
+DESCRIPTION:The Great Pages Circus plays the Pensacola fairgrounds for one
+  weekend\, two shows on Saturday and two on Sunday. One adult ticket brin
+ gs in up to two kids ages 3 to 12.\nPrice: from $22.60\nArea: Pensacola\n
+ Times: Saturday 1/23 · 3:00 PM and 6:00 PM · Sunday 1/24 · 1:00 PM and
+  4:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coa
+ staleventures.com/events/ev-great-pages-circus-pensacola-0123.html
+LOCATION:Pensacola Interstate Fairgrounds\, 6655 Mobile Hwy\, Pensacola\, 
+ FL 32526
+URL:https://coastaleventures.com/events/ev-great-pages-circus-pensacola-01
+ 23.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lj_schooners_gumbo_tasting_0123-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T160000
+DTEND:20270123T180000
+SUMMARY:🏠 Gumbo tasting at LJ Schooners
+DESCRIPTION:Try a taste of the chef's gumbo at LJ Schooners in Bluewater B
+ ay. Happy hour specials run at the same time\, 4 PM to 6 PM.\nPrice: not 
+ published by the venue\, so confirm before you go\nArea: Destin & Fort Wa
+ lton\nTimes: Saturday 1/23 · 4:00 PM to 6:00 PM\nChecked against the ven
+ ue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-lj-sc
+ hooners-gumbo-tasting-0123.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-gumbo-tasting-0123
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_salty_paws_pet_parade_dauphin_island_0123-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T100000
+DTEND:20270123T110000
+SUMMARY:👪 Salty Paws Pet Parade on Dauphin Island
+DESCRIPTION:The Salty Paws Pet Parade is on Dauphin Island on Saturday\, J
+ anuary 23\, from 10:00 to 11:00 AM. No route or entry rules are posted ye
+ t.\nPrice: not published by the venue\, so confirm before you go\nTimes: 
+ Saturday 1/23 · 10:00 AM to 11:00 AM\nChecked against the venue's own pa
+ ge on 2026-12-31\nhttps://coastaleventures.com/events/ev-salty-paws-pet-p
+ arade-dauphin-island-0123.html
+LOCATION:Dauphin Island\, Dauphin Island\, AL 36528
+URL:https://coastaleventures.com/events/ev-salty-paws-pet-parade-dauphin-i
+ sland-0123.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_semmes_camellia_festival_0123-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T100000
+DTEND:20270123T120000
+SUMMARY:🎉 Semmes Camellia Festival
+DESCRIPTION:The Semmes Woman's Club puts on this free festival for the cam
+ ellia\, Alabama's state flower. It is on a Saturday morning at the Boys &
+  Girls Clubs of South Alabama in Semmes.\nPrice: Free\nTimes: Saturday 1/
+ 23 · 10:00 AM to 12:00 PM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-semmes-camellia-festival-01
+ 23.html
+LOCATION:Boys & Girls Clubs of South Alabama\, 3810 Wulff Road\, Semmes\, 
+ AL 36575
+URL:https://coastaleventures.com/events/ev-semmes-camellia-festival-0123.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_pawdi_gras_pensacola_0124-2027-01-24@coast-guide
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T143000
@@ -18317,14 +20132,30 @@ SUMMARY:🎨 All ages Paint Your Pet at Painting with a Twist Fort Walton
 DESCRIPTION:Painting with a Twist\, Fort Walton Beach hosts Paint Your Pet
  \, a two hour class\, on Sunday 1/24 from 3:00 PM to 5:00 PM. Guests pain
  t their own pet from a photo\, and the artist helps each person along. Th
- e listing is marked all ages. No alcohol is allowed in the all ages class
- es.\nPrice: from $57\nArea: Destin & Fort Walton\nTimes: Sunday 1/24 · 3
- :00 PM to 5:00 PM\nChecked against the venue's own page on 2026-12-28\nht
- tps://coastaleventures.com/events/ev-twist-fwb-paint-your-pet-0124.html
+ e listing is marked all ages.\nPrice: from $57\nArea: Destin & Fort Walto
+ n\nTimes: Sunday 1/24 · 3:00 PM to 5:00 PM\nChecked against the venue's 
+ own page on 2026-12-28\nhttps://coastaleventures.com/events/ev-twist-fwb-
+ paint-your-pet-0124.html
 LOCATION:Painting with a Twist\, Fort Walton Beach\, 255 Miracle Strip Pkw
  y SE\, Suite B-8\, Fort Walton Beach\, FL 32548
 URL:https://coastaleventures.com/events/ev-twist-fwb-paint-your-pet-0124.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_la_sala_mahj_101_0124-2027-01-24@coast-guide
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T120000
+DTEND:20270124T140000
+SUMMARY:🎲 Mahj 101 beginner Mahjong class at La Sala
+DESCRIPTION:Mahj Manor teaches a first Mahjong class at La Sala Event Cent
+ er\, from meeting the tiles to a guided game. No experience is needed. Li
+ ght snacks are served\, a cash bar is open and the class holds 40 people.
+ \nPrice: from $65\nArea: Gulf Breeze & Navarre\nTimes: Sunday 1/24 · doo
+ rs noon\, class 1:00 to 3:00 PM\nChecked against the venue's own page on 
+ 2026-12-31\nhttps://coastaleventures.com/events/ev-la-sala-mahj-101-0124.
+ html
+LOCATION:La Sala Event Center\, 3352 Hwy 87 S\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-la-sala-mahj-101-0124.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_gs_entertainment_john_denver_0125-2027-01-25@coast-guide
@@ -18439,6 +20270,25 @@ URL:https://coastaleventures.com/events/ev-twist-fwb-lavender-beach-0125.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_lj_schooners_title_game_party_0125-2027-01-25@coast-guide
+DTSTAMP:20270125T000000Z
+DTSTART:20270125T150000
+DTEND:20270125T170000
+SUMMARY:🏅 National Championship watch party at LJ Schooners
+DESCRIPTION:LJ Schooners opens on a Monday for the college football Nation
+ al Championship on January 25\, from 3 PM until the game ends. There is a
+  large screen\, a hot dog bar\, $15 raw oysters and happy hour all day. W
+ ear a team jersey for a free 12 oz domestic draft.\nPrice: not published 
+ by the venue\, so confirm before you go\nArea: Destin & Fort Walton\nTime
+ s: Monday 1/25 · 3:00 PM to the end of the game\nChecked against the ven
+ ue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-lj-sc
+ hooners-title-game-party-0125.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-title-game-party-0
+ 125.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_the_novel_ideas_book_club_milton_0825-2027-01-26@coast-guide
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T170000
@@ -18530,6 +20380,54 @@ URL:https://coastaleventures.com/events/ev-hurlburt-classical-music-fest-0
  126.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-26@coast-guide
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T133000
+DTEND:20270126T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-27@coast-guide
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T133000
+DTEND:20270127T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T133000
+DTEND:20270128T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_saenger_price_is_right_0127-2027-01-27@coast-guide
 DTSTAMP:20270127T000000Z
 DTSTART:20270127T190000
@@ -18565,6 +20463,23 @@ LOCATION:Foley Community Library\, Canopy Hall\, 230 East Orange Ave\, Fol
  ey\, AL 36535
 URL:https://coastaleventures.com/events/ev-foley-library-pokemon-club-0127
  .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_lj_schooners_traveling_painter_0127-2027-01-27@coast-guide
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T173000
+DTEND:20270127T193000
+SUMMARY:🎨 Traveling Painter paint night at LJ Schooners
+DESCRIPTION:The Traveling Painter leads a paint night at LJ Schooners in B
+ luewater Bay. It starts at 5:30 PM\, and the painter comes back on other 
+ dates through the year.\nPrice: not published by the venue\, so confirm b
+ efore you go\nArea: Destin & Fort Walton\nTimes: Wednesday 1/27 · 5:30 P
+ M\nChecked against the venue's own page on 2026-12-31\nhttps://coastaleve
+ ntures.com/events/ev-lj-schooners-traveling-painter-0127.html
+LOCATION:LJ Schooners Dockside Restaurant & Oyster Bar\, 290 Yacht Club Dr
+ \, Niceville\, FL 32578
+URL:https://coastaleventures.com/events/ev-lj-schooners-traveling-painter-
+ 0127.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_saenger_twilight_in_concert_0128-2027-01-28@coast-guide
@@ -18873,7 +20788,7 @@ BEGIN:VEVENT
 UID:ev_emo_night_karaoke_handlebar_0129-2027-01-29@coast-guide
 DTSTAMP:20270129T000000Z
 DTSTART:20270129T210000
-DTEND:20270129T230000
+DTEND:20270130T000000
 SUMMARY:🎵 Emo Night Karaoke with a live band at The Handlebar
 DESCRIPTION:Emo Night Karaoke puts you on lead vocals with a live band beh
  ind you at The Handlebar in Pensacola on Friday\, January 29. Pick from o
@@ -18903,6 +20818,39 @@ DESCRIPTION:The Perdido Key Area Chamber holds its Mardi Gras Ball at Lill
 LOCATION:Lillian's Pizza\, 14514 Perdido Key Dr\, Pensacola\, FL 32507
 URL:https://coastaleventures.com/events/ev-perdido-key-mardi-gras-ball-012
  9.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_player_parade_0129-2027-01-29@coast-guide
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T180000
+DTEND:20270129T190000
+SUMMARY:🎊 Senior Bowl Mardi Gras Player Parade
+DESCRIPTION:Senior Bowl players ride through downtown with Mardi Gras floa
+ ts\, beads\, mascots and the New Orleans Saints Cheer Krewe. It starts at
+  the Renaissance Hotel on Royal Street and heads west along St. Francis S
+ treet past Bienville Square. It is free.\nPrice: Free\nArea: Mobile & Bal
+ dwin County\nTimes: Friday 1/29 · 6:00 PM to 7:00 PM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ senior-bowl-player-parade-0129.html
+LOCATION:Downtown Mobile\, Downtown Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-senior-bowl-player-parade-0129.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_revivalists_street_party_0129-2027-01-29@coast-guide
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T193000
+DTEND:20270129T210000
+SUMMARY:🎵 The Revivalists free Senior Bowl street party
+DESCRIPTION:The Revivalists play a free show in Mardi Gras Park for the Se
+ nior Bowl street party. It starts right after the player parade\, the nig
+ ht before the game.\nPrice: Free\nArea: Mobile & Baldwin County\nTimes: F
+ riday 1/29 · 7:30 PM to 9:00 PM\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-senior-bowl-revivalis
+ ts-street-party-0129.html
+LOCATION:Mardi Gras Park\, 109 Government St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-senior-bowl-revivalists-street-
+ party-0129.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_bigbeach_marathon-2027-01-30@coast-guide
@@ -19869,6 +21817,21 @@ DESCRIPTION:Kids ages 5 to 12 build with Build It! bricks at the Hurlburt
 LOCATION:Hurlburt Field Library\, 443 Cody Ave\, Hurlburt Field\, FL 32544
 URL:https://coastaleventures.com/events/ev-hurlburt-library-build-it-0102.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_pace_community_chess_0206-2027-02-06@coast-guide
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T100000
+DTEND:20270206T120000
+SUMMARY:🎲 Community Chess Pace
+DESCRIPTION:Chess players of all ages meet to play at the Pace Library. No
+  lessons are given\, so it helps to know the game. The library has a few 
+ chess sets and you can bring your own.\nPrice: not published by the venue
+ \, so confirm before you go\nArea: Milton & Pace\nTimes: First Saturdays 
+ · 10:00 AM to 12:00 PM\nChecked against the venue's own page on 2026-12-
+ 31\nhttps://coastaleventures.com/events/ev-pace-community-chess-0206.html
+LOCATION:Pace Library\, 4750 Pace Patriot Boulevard\, Pace\, FL 32571
+URL:https://coastaleventures.com/events/ev-pace-community-chess-0206.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_ice_flyers_ice_pirates_0207-2027-02-07@coast-guide

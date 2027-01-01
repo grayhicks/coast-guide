@@ -56,7 +56,7 @@ DESCRIPTION:The Fleet Feet Pensacola Free Run Clubs meet Tuesday and Thurs
   club\, a 1-mile walk\, a 1.8-mile run or walk\, or a 5K. Thursday offers
   a 1-mile walk\, a 1.8-mile run or walk\, a 5K or a 10K. Both are free.\n
  Price: Free\nArea: Pensacola\nTimes: Tuesdays and Thursdays · 6:15 PM\nC
- hecked against the venue's own page on 2026-12-14\nhttps://coastaleventur
+ hecked against the venue's own page on 2026-12-31\nhttps://coastaleventur
  es.com/events/ev-fleet-feet-pensacola-free-run-club-1006.html
 LOCATION:Fleet Feet Pensacola\, 236 West Garden Street\, Unit 1\, Pensacol
  a\, FL 32502
@@ -136,8 +136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_new_years_eve_fireworks_pensacola_beach_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20270101T000000
+DTEND:20270101T020000
 SUMMARY:🥳 New Year's Eve fireworks at the Pensacola Beach Boardwalk
 DESCRIPTION:A free midnight fireworks display lights up the Santa Rosa Sou
  nd over the Pensacola Beach Boardwalk on New Year's Eve. The beach chambe
@@ -154,8 +154,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_nye_fireworks_1231-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART:20270101T000000
+DTEND:20270101T020000
 SUMMARY:🥳 New Year's Eve fireworks over Santa Rosa Sound at Navarre Bea
  ch
 DESCRIPTION:Santa Rosa County sets off a New Year's Eve fireworks show ove
@@ -356,8 +356,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_baytowne_nights_of_lights_1224-2026-12-31@coast-guide
 DTSTAMP:20261231T000000Z
-DTSTART:20261231T200000
-DTEND:20261231T220000
+DTSTART:20261231T180000
+DTEND:20261231T200000
 SUMMARY:🧸 Nights of Lights at Baytowne Wharf
 DESCRIPTION:A free light show plays on the village tree and the Events Pla
  za Lawn every night through December 31. There are three shows each night
@@ -624,7 +624,7 @@ DESCRIPTION:The Shaker\, birthplace of the Bushwacker\, has live music eve
  ry weekend and never a cover. It is a classic Pensacola Beach dive\, abou
  t 25 minutes from the bridge.\nPrice: Free\nArea: Pensacola Beach & Perdi
  do\nTimes: Every weekend · evenings\nChecked against the venue's own pag
- e on 2026-12-14\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
+ e on 2026-12-31\nhttps://coastaleventures.com/events/nl-sandshaker-live.h
  tml
 LOCATION:Sandshaker Lounge\, 731 Pensacola Beach Blvd\, Pensacola Beach\, 
  FL 32561
@@ -650,8 +650,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_flora_bama_polar_bear_dip_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Flora-Bama Polar Bear Dip
 DESCRIPTION:Groups and families gather on the beach behind the Flora-Bama 
  on New Year's Day and walk into the Gulf together at noon\, many in costu
@@ -737,8 +737,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ev_navarre_beach_pier_plunge_0101-2027-01-01@coast-guide
 DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART:20270101T120000
+DTEND:20270101T140000
 SUMMARY:🐚 Navarre Beach Pier Plunge
 DESCRIPTION:Windjammers hosts a free New Year's Day plunge into the Gulf a
  t noon on Friday\, January 1\, on the beach beside the Navarre Beach Fish
@@ -751,6 +751,24 @@ DESCRIPTION:Windjammers hosts a free New Year's Day plunge into the Gulf a
 LOCATION:Windjammers on the Pier\, 8579 Gulf Blvd\, Navarre\, FL 32566
 URL:https://coastaleventures.com/events/ev-navarre-beach-pier-plunge-0101.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_ttm_bucket_pull_open_mic_0101-2027-01-01@coast-guide
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T220000
+SUMMARY:🎵 New Year's Day bucket pull open mic at Talk to the Moon
+DESCRIPTION:Talk to the Moon Comedy Club starts 2027 with a free open mic 
+ on Friday\, January 1\, at 8:00 PM. Comics try out new material\, anyone 
+ can sign up online or in person\, and each gets 5-7 minutes. The room is 
+ in the back of Mathieson Brewing Company.\nPrice: Free\nArea: Pensacola\n
+ Times: Friday 1/1 · 8:00 PM\nChecked against the venue's own page on 202
+ 6-12-31\nhttps://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-
+ 0101.html
+LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
+  500 E Heinberg St\, Pensacola\, FL 32502
+URL:https://coastaleventures.com/events/ev-ttm-bucket-pull-open-mic-0101.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_palafox-2027-01-02@coast-guide
@@ -817,6 +835,24 @@ DESCRIPTION:Members of the Escambia Amateur Astronomers Association set up
 LOCATION:Big Lagoon State Park\, 12301 Gulf Beach Hwy\, Pensacola\, FL 325
  07
 URL:https://coastaleventures.com/events/ev-big-lagoon-stargazing-0102.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_oceanhour_bobsikes_cleanup_0102-2027-01-02@coast-guide
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T084500
+DTEND:20270102T104500
+SUMMARY:🤝 Ocean Hour beach cleanup at Bob Sikes South
+DESCRIPTION:Ocean Hour volunteers pick up litter on Pensacola Beach on Sat
+ urday morning\, January 2. Meet at 8:45 AM in the parking lot by the Bob 
+ Sikes Fishing Pier and the Grand Marlin. Cleanup supplies are provided\, 
+ so bring closed toe shoes\, water and sunscreen.\nPrice: Free\nArea: Pens
+ acola Beach & Perdido\nTimes: Saturday 1/2 · 8:45 AM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ oceanhour-bobsikes-cleanup-0102.html
+LOCATION:Bob Sikes Fishing Pier parking lot\, 400 Pensacola Beach Blvd\, P
+ ensacola Beach\, FL 32561
+URL:https://coastaleventures.com/events/ev-oceanhour-bobsikes-cleanup-0102
+ .html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_disney_lorcana_league_1010-2027-01-03@coast-guide
@@ -922,6 +958,22 @@ LOCATION:Pensacola Greyhound Track and Poker Room\, 951 Dog Track Rd\, Pen
  sacola\, FL 32506
 URL:https://coastaleventures.com/events/ev-house-of-cards-greyhound-0103.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_dawns_ringing_in_january_worship_0103-2027-01-03@coast-guide
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T153000
+DTEND:20270103T183000
+SUMMARY:🎵 Ringing in January worship night from Dawn's Cafe
+DESCRIPTION:Dawn's Cafe brings back the seven Christian music performers w
+ ho have led its worship nights for one free afternoon at La Sala Event Ce
+ nter. Local vendors come too\, and charcuterie and coffee are provided.\n
+ Price: Free\nArea: Gulf Breeze & Navarre\nTimes: Sunday 1/3 · 3:30 PM to
+  6:30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coa
+ staleventures.com/events/ev-dawns-ringing-in-january-worship-0103.html
+LOCATION:La Sala Event Center\, 3352 Hwy 87 S\, Navarre\, FL 32566
+URL:https://coastaleventures.com/events/ev-dawns-ringing-in-january-worshi
+ p-0103.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_seville_barbingo-2027-01-04@coast-guide
@@ -1182,7 +1234,7 @@ DESCRIPTION:Local comics try out new material on the club's stage every We
   gives each comic five minutes and caps the list at 16. The Thursday mic 
  is open to everyone who signs up. The club asks for ages 18 and up.\nPric
  e: Free\nArea: Pensacola\nTimes: Wednesdays and Thursdays · 7:00 PM\nChe
- cked against the venue's own page on 2026-12-14\nhttps://coastaleventures
+ cked against the venue's own page on 2026-12-31\nhttps://coastaleventures
  .com/events/ev-ttm-free-open-mics-1209.html
 LOCATION:Talk to the Moon Comedy Club\, inside Mathieson Brewing Company\,
   500 E Heinberg St\, Pensacola\, FL 32502
@@ -1235,7 +1287,7 @@ DESCRIPTION:The Pointe in Gulf Breeze hosts bingo every Thursday night\, w
  ith six rounds that start at 7 PM. The restaurant calls it crazy fun and 
  a little rowdy\, and each round's winner gets a prize. The page says it i
  s free to play.\nPrice: Free\nArea: Gulf Breeze & Navarre\nTimes: Thursda
- ys · 7:00 PM\nChecked against the venue's own page on 2026-12-14\nhttps:
+ ys · 7:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps:
  //coastaleventures.com/events/ev-thursday-night-bingo-the-pointe-1029.htm
  l
 LOCATION:THE POINTE restaurant\, 1255 Country Club Road\, Gulf Breeze\, FL
@@ -1297,6 +1349,23 @@ URL:https://coastaleventures.com/events/ev-crescent-improv-workshop-0107.h
  tml
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_whiting_crafty_creations_jr_0107-2027-01-07@coast-guide
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T163000
+DTEND:20270107T180000
+SUMMARY:👪 Crafty Creations Jr. at Airdales\, NAS Whiting Field
+DESCRIPTION:The Tower Library runs this free crafting session at Airdales\
+ , and you can bring a friend. Call ahead for the theme and any sign up de
+ adline. Base access: it is not posted who may attend\, so ask when you ca
+ ll.\nPrice: Free\nArea: Milton & Pace\nTimes: Thursday 1/7 · 4:30 PM to 
+ 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coas
+ taleventures.com/events/ev-whiting-crafty-creations-jr-0107.html
+LOCATION:Airdales Recreation Center\, NAS Whiting Field\, 7707 Saratoga St
+ \, Bldg 1475\, Milton\, FL 32570
+URL:https://coastaleventures.com/events/ev-whiting-crafty-creations-jr-010
+ 7.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_magic_commander_nights_and_command_1009-2027-01-08@coast-guide
 DTSTAMP:20270108T000000Z
 DTSTART:20270108T150000
@@ -1311,6 +1380,22 @@ DESCRIPTION:Magic Commander Nights are free casual Magic: The Gathering Co
 LOCATION:GameMasters Guild\, 743 Ashley Drive\, Crestview\, FL 32536
 URL:https://coastaleventures.com/events/ev-magic-commander-nights-and-comm
  and-1009.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_hurlburt_pilates_riptide_friday_0108-2027-01-08@coast-guide
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T104500
+DTEND:20270108T114500
+SUMMARY:🏠 Free Friday Pilates at Riptide Fitness Center
+DESCRIPTION:A free Pilates class every Friday morning at Riptide Fitness C
+ enter. Base access: all valid DoD ID cardholders.\nPrice: Free\nArea: Des
+ tin & Fort Walton\nTimes: Fridays · 10:45 AM to 11:45 AM\nChecked agains
+ t the venue's own page on 2026-12-31\nhttps://coastaleventures.com/events
+ /ev-hurlburt-pilates-riptide-friday-0108.html
+LOCATION:Riptide Fitness Center\, 123 Howie Walters Rd\, Bldg 91007\, Hurl
+ burt Field\, FL 32544
+URL:https://coastaleventures.com/events/ev-hurlburt-pilates-riptide-friday
+ -0108.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_downtown_fwb_saturday_market_0912-2027-01-09@coast-guide
@@ -1512,6 +1597,71 @@ URL:https://coastaleventures.com/events/ev-hurlburt-pac-man-competition-01
  14.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_destin_library_puzzle_club_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T173000
+DTEND:20270114T190000
+SUMMARY:🏠 Puzzle Club at the Destin Library
+DESCRIPTION:Drop in any time during Puzzle Club at the Destin Library\, wi
+ th your own puzzle or one from the library collection. It is free\, for a
+ dults 18 and older.\nPrice: Free\nArea: Destin & Fort Walton\nTimes: Thur
+ sday 1/14 · 5:30 PM to 7:00 PM\nChecked against the venue's own page on 
+ 2026-12-31\nhttps://coastaleventures.com/events/ev-destin-library-puzzle-
+ club-0114.html
+LOCATION:Destin Library\, David Neal Room\, 150 Sibert Ave\, Destin\, FL 3
+ 2541
+URL:https://coastaleventures.com/events/ev-destin-library-puzzle-club-0114
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_mma_jewish_film_mad_dog_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T140000
+DTEND:20270114T160000
+SUMMARY:🎬 Jewish Film Festival: The Mad Dog of Europe
+DESCRIPTION:The Mobile Museum of Art screens The Mad Dog of Europe\, a doc
+ umentary about an unmade 1930s Herman Mankiewicz script that warned Ameri
+ cans about Hitler. Admission is free.\nPrice: Free\nArea: Mobile & Baldwi
+ n County\nTimes: Thursday 1/14 · 2:00 PM to 4:00 PM\nChecked against the
+  venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-m
+ ma-jewish-film-mad-dog-0114.html
+LOCATION:Mobile Museum of Art\, 4850 Museum Drive\, Mobile\, AL 36608
+URL:https://coastaleventures.com/events/ev-mma-jewish-film-mad-dog-0114.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_nasp_library_popup_playdate_0114-2027-01-14@coast-guide
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T100000
+DTEND:20270114T120000
+SUMMARY:📖 Pop-Up Playdate at the NAS Pensacola Library
+DESCRIPTION:Bring the little ones to the library for a free playdate with 
+ story time and snacks. Base access: open to DoD ID cardholders.\nPrice: F
+ ree\nArea: Pensacola\nTimes: Thursdays 1/14 and 1/28 · 10:00 AM to 12:00
+  PM\nChecked against the venue's own page on 2026-12-31\nhttps://coastale
+ ventures.com/events/ev-nasp-library-popup-playdate-0114.html
+LOCATION:NAS Pensacola Library\, 250 Chambers Ave\, Bldg 634\, Pensacola\,
+  FL 32508
+URL:https://coastaleventures.com/events/ev-nasp-library-popup-playdate-011
+ 4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_nasp_library_popup_playdate_0114-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T100000
+DTEND:20270128T120000
+SUMMARY:📖 Pop-Up Playdate at the NAS Pensacola Library
+DESCRIPTION:Bring the little ones to the library for a free playdate with 
+ story time and snacks. Base access: open to DoD ID cardholders.\nPrice: F
+ ree\nArea: Pensacola\nTimes: Thursdays 1/14 and 1/28 · 10:00 AM to 12:00
+  PM\nChecked against the venue's own page on 2026-12-31\nhttps://coastale
+ ventures.com/events/ev-nasp-library-popup-playdate-0114.html
+LOCATION:NAS Pensacola Library\, 250 Chambers Ave\, Bldg 634\, Pensacola\,
+  FL 32508
+URL:https://coastaleventures.com/events/ev-nasp-library-popup-playdate-011
+ 4.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_fwb_library_arbor_day_free_trees_0115-2027-01-15@coast-guide
 DTSTAMP:20270115T000000Z
 DTSTART:20270115T100000
@@ -1702,7 +1852,7 @@ DESCRIPTION:Pensacola Opera's Jan Miller Studio Artists sing arias and mus
  nd eat while you listen. The set runs about 40 minutes\, so it fits insid
  e a work break or a school day off.\nPrice: Free\nArea: Pensacola\nTimes:
   Tuesday 1/19 · 12:00 PM\nChecked against the venue's own page on 2026-1
- 2-14\nhttps://coastaleventures.com/events/ev-brown-bag-opera-0119.html
+ 2-31\nhttps://coastaleventures.com/events/ev-brown-bag-opera-0119.html
 LOCATION:Pensacola Opera Center\, 75 S. Tarragona St\, Pensacola\, FL 3250
  2
 URL:https://coastaleventures.com/events/ev-brown-bag-opera-0119.html
@@ -1796,6 +1946,21 @@ URL:https://coastaleventures.com/events/ev-foley-third-thursday-welcome-sn
  owbirds-0121.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_mpl_landon_bryant_0121-2027-01-21@coast-guide
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T173000
+DTEND:20270121T193000
+SUMMARY:🏠 An evening with Landon Bryant at West Regional Library
+DESCRIPTION:Southern storyteller Landon Bryant speaks about his book Bless
+  Your Heart at the Friends of the Mobile Public Library annual meeting\, 
+ with questions and book signing after. It is free with an RSVP.\nPrice: F
+ ree\nArea: Mobile & Baldwin County\nTimes: Thursday 1/21 · 5:30 PM to 7:
+ 30 PM\nChecked against the venue's own page on 2026-12-31\nhttps://coasta
+ leventures.com/events/ev-mpl-landon-bryant-0121.html
+LOCATION:West Regional Library\, 5555 Grelot Road\, Mobile\, AL 36609
+URL:https://coastaleventures.com/events/ev-mpl-landon-bryant-0121.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_kids_and_kritters_parade_pensacola_beach_0123-2027-01-23@coast-guid
  e
 DTSTAMP:20270123T000000Z
@@ -1834,6 +1999,23 @@ URL:https://coastaleventures.com/events/ev-pma-preschool-art-storytime-012
  3.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_semmes_camellia_festival_0123-2027-01-23@coast-guide
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T100000
+DTEND:20270123T120000
+SUMMARY:🎉 Semmes Camellia Festival
+DESCRIPTION:The Semmes Woman's Club puts on this free festival for the cam
+ ellia\, Alabama's state flower. It is on a Saturday morning at the Boys &
+  Girls Clubs of South Alabama in Semmes.\nPrice: Free\nTimes: Saturday 1/
+ 23 · 10:00 AM to 12:00 PM\nChecked against the venue's own page on 2026-
+ 12-31\nhttps://coastaleventures.com/events/ev-semmes-camellia-festival-01
+ 23.html
+LOCATION:Boys & Girls Clubs of South Alabama\, 3810 Wulff Road\, Semmes\, 
+ AL 36575
+URL:https://coastaleventures.com/events/ev-semmes-camellia-festival-0123.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_pawdi_gras_pensacola_0124-2027-01-24@coast-guide
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T143000
@@ -1869,6 +2051,54 @@ URL:https://coastaleventures.com/events/ev-hurlburt-classical-music-fest-0
  126.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-26@coast-guide
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T133000
+DTEND:20270126T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-27@coast-guide
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T133000
+DTEND:20270127T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_open_practices_0126-2027-01-28@coast-guide
+DTSTAMP:20270128T000000Z
+DTSTART:20270128T133000
+DTEND:20270128T180000
+SUMMARY:🏅 Senior Bowl open practices
+DESCRIPTION:Watch the Senior Bowl teams practice for free. The National te
+ am is on the field from 1:30 to 3:30 PM and the American team from 4 to 6
+  PM\, Tuesday through Thursday. Parking is free too.\nPrice: Free\nArea: 
+ Mobile & Baldwin County\nTimes: Tuesday 1/26 to Thursday 1/28 · 1:30 PM 
+ to 6:00 PM\nChecked against the venue's own page on 2026-12-31\nhttps://c
+ oastaleventures.com/events/ev-senior-bowl-open-practices-0126.html
+LOCATION:Hancock Whitney Stadium\, 500 Stadium Drive\, Mobile\, AL 36688
+URL:https://coastaleventures.com/events/ev-senior-bowl-open-practices-0126
+ .html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev_ecmaf_fwb_civic_0128-2027-01-28@coast-guide
 DTSTAMP:20270128T000000Z
 DTSTART:20270128T180000
@@ -1902,6 +2132,39 @@ LOCATION:Crosspoint Church\, Niceville campus\, 519 Helms St\, Niceville\,
   FL 32578
 URL:https://coastaleventures.com/events/ev-ecmaf-crosspoint-niceville-0129
  .html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_player_parade_0129-2027-01-29@coast-guide
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T180000
+DTEND:20270129T190000
+SUMMARY:🎊 Senior Bowl Mardi Gras Player Parade
+DESCRIPTION:Senior Bowl players ride through downtown with Mardi Gras floa
+ ts\, beads\, mascots and the New Orleans Saints Cheer Krewe. It starts at
+  the Renaissance Hotel on Royal Street and heads west along St. Francis S
+ treet past Bienville Square. It is free.\nPrice: Free\nArea: Mobile & Bal
+ dwin County\nTimes: Friday 1/29 · 6:00 PM to 7:00 PM\nChecked against th
+ e venue's own page on 2026-12-31\nhttps://coastaleventures.com/events/ev-
+ senior-bowl-player-parade-0129.html
+LOCATION:Downtown Mobile\, Downtown Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-senior-bowl-player-parade-0129.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev_senior_bowl_revivalists_street_party_0129-2027-01-29@coast-guide
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T193000
+DTEND:20270129T210000
+SUMMARY:🎵 The Revivalists free Senior Bowl street party
+DESCRIPTION:The Revivalists play a free show in Mardi Gras Park for the Se
+ nior Bowl street party. It starts right after the player parade\, the nig
+ ht before the game.\nPrice: Free\nArea: Mobile & Baldwin County\nTimes: F
+ riday 1/29 · 7:30 PM to 9:00 PM\nChecked against the venue's own page on
+  2026-12-31\nhttps://coastaleventures.com/events/ev-senior-bowl-revivalis
+ ts-street-party-0129.html
+LOCATION:Mardi Gras Park\, 109 Government St\, Mobile\, AL 36602
+URL:https://coastaleventures.com/events/ev-senior-bowl-revivalists-street-
+ party-0129.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev_audubon_small_bird_photography_program_0204-2027-02-04@coast-guide
