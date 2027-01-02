@@ -3,7 +3,7 @@
    plus a version.txt probe it deliberately never caches (see the note in the fetch handler).
    Nothing here reports anything anywhere, which is a product guarantee, not an implementation
    detail — gate_pwa.js asserts it against this file. */
-const CACHE = "gca-2eab55b47fee1bec";
+const CACHE = "gca-9957608bd3022afb";
 
  
 self.addEventListener("install", e => {
@@ -13,7 +13,9 @@ self.addEventListener("install", e => {
       if (!res || !res.ok) throw new Error("precache: index.html " + (res && res.status));
       /* put() twice off ONE response — clone before the body is consumed by the first put */
       return c.put("./index.html", res.clone()).then(() => c.put("./", res));
-    }).then(() => c.add("./app-2eab55b47fee1bec.js")).then(() => c.add("./data-2eab55b47fee1bec.js")).then(() => c.add(new Request("./app.webmanifest", { cache: "reload" })))
+    }).then(() => c.add("./app-9957608bd3022afb.js")).then(() => c.add("./data-9957608bd3022afb.js")).then(() => c.add(new Request("./app.webmanifest", { cache: "reload" })))
+      /* the emblems and the card back's shield, saved for offline with the rest; one that fails never holds the build back (J142, R-981) */
+      .then(() => Promise.all(["./emb-adventure-b0c1838d.webp","./emb-animals-c5eda292.webp","./emb-any-7481604e.webp","./emb-beach-6dad4baa.webp","./emb-boat-e67c4220.webp","./emb-deals-7e538585.webp","./emb-festival-a75cc2e6.webp","./emb-film-2cc3553f.webp","./emb-fireworks-4edb25de.webp","./emb-fishing-0e9fd70a.webp","./emb-flight-6242d68b.webp","./emb-food-91d1de07.webp","./emb-games-63cdb3c1.webp","./emb-heritage-b7ab605f.webp","./emb-holiday-f219bb26.webp","./emb-kids-0d2b09aa.webp","./emb-learn-bb02a10f.webp","./emb-market-933fe77c.webp","./emb-music-86d42b39.webp","./emb-night-cb56fffd.webp","./emb-painting-5a30817d.webp","./emb-parks-c537f2a8.webp","./emb-services-b8f4ad01.webp","./emb-shops-d3267e9d.webp","./emb-sports-fe915ac8.webp","./emb-theatre-7652203e.webp","./emb-water-4f3094d0.webp","./mark-eadb22be.webp"].map(f => c.add(f).catch(() => {}))))
   ).then(() => self.skipWaiting()));
 });
 
@@ -88,7 +90,7 @@ self.addEventListener("fetch", e => {
      worker -- see the note above. And NO BACKTICKS in this comment: it lives inside the worker's
      own template literal, which is CLAUDE.md law 1 one layer down. */
   if (/flick-lab\.html$/.test(url.pathname)) return;
-  /* GCA-999: the one-file download (app/offline.html) is a download, not the app. Never cached here. */
+  /* R-1030: app/offline.html is only a small page that sends an old link to the home page. Straight to the network, never the app. */
   if (/offline\.html$/.test(url.pathname)) return;
    
   if (/(app\.webmanifest|icon[\w-]*\.(png|svg))$/.test(url.pathname)) {

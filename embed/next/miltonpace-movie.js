@@ -1,0 +1,1 @@
+ceNext(["\u003cli data-d=\"2027-01-15 150000\">\u003cb>\u003ca href=\"https://coastaleventures.com/events/ev-pace-friday-flicks-0115.html\" target=\"_top\" rel=\"noopener\">Friday Flicks Pace\u003c/a>\u003c/b>\u003cspan class=\"m\">FRI 1/15 &middot; Third Fridays · 3:00 PM to 5:00 PM &middot; Pace Library &middot; No published price\u003c/span>\u003c/li>"]);

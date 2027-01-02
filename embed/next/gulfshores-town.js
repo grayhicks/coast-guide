@@ -1,0 +1,1 @@
+ceNext(["\u003cli data-d=\"2027-01-12 090000\">\u003cb>\u003ca href=\"https://coastaleventures.com/events/ev-foley-snowbird-coffee-0112.html\" target=\"_top\" rel=\"noopener\">Foley Snowbird Coffee\u003c/a>\u003c/b>\u003cspan class=\"m\">TUE 1/12 &middot; Tuesday 1/12 · 9:00 AM to 12:00 PM &middot; Foley Civic Center &middot; No published price\u003c/span>\u003c/li>"]);

@@ -1,0 +1,1 @@
+ceNext(["\u003cli data-d=\"2027-01-07 160000\">\u003cb>\u003ca href=\"https://coastaleventures.com/events/ev-labartory-at-navarre-library-1105.html\" target=\"_top\" rel=\"noopener\">labARTory at Navarre Library\u003c/a>\u003c/b>\u003cspan class=\"m\">THU 1/7 &middot; Thursday 1/7 · 4 PM-5:30 PM &middot; Navarre Library &middot; No published price\u003c/span>\u003c/li>"]);
